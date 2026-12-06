@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420">
+  <defs>
+    <linearGradient id="badgeBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#152422"/>
+      <stop offset="100%" stop-color="#142a1f"/>
+    </linearGradient>
+    <linearGradient id="safeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1b3d26"/>
+      <stop offset="100%" stop-color="#122b1b"/>
+    </linearGradient>
+    <linearGradient id="cautionGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3d3118"/>
+      <stop offset="100%" stop-color="#261e0f"/>
+    </linearGradient>
+    <linearGradient id="toxicGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3d1b1b"/>
+      <stop offset="100%" stop-color="#261212"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Panel -->
+  <rect x="0" y="0" width="900" height="420" rx="24" fill="url(#badgeBg)"/>
+  <rect x="2" y="2" width="896" height="416" rx="22" fill="none" stroke="#2d4a3e" stroke-width="2"/>
+
+  <!-- Header with Dog Emblem & Leaf Motif -->
+  <g transform="translate(40, 24)">
+    <!-- Labradoodle Head Icon -->
+    <g transform="translate(18, 6)">
+      <!-- Head base -->
+      <circle cx="26" cy="24" r="20" fill="#d49359"/>
+      <!-- Floppy doodle ear -->
+      <path d="M14,14 C6,18 4,38 12,44 C18,48 20,32 18,22 Z" fill="#ad6d37"/>
+      <!-- Muzzle -->
+      <ellipse cx="36" cy="28" rx="12" ry="9" fill="#faebd7"/>
+      <!-- Nose -->
+      <ellipse cx="43" cy="26" rx="4.5" ry="3.5" fill="#1e293b"/>
+      <!-- Eye -->
+      <circle cx="30" cy="18" r="3" fill="#1e293b"/>
+      <circle cx="31" cy="17" r="1" fill="#ffffff"/>
+      <!-- Tiny green botanical leaf by ear -->
+      <path d="M22,6 C16,-4 32,-10 38,0 C42,10 30,12 22,6 Z" fill="#4caf6a"/>
+      <path d="M22,6 Q30,-2 38,0" stroke="#8fb996" stroke-width="1.2" fill="none"/>
+    </g>
+
+    <!-- Badge Title and Subtitle -->
+    <text x="86" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="900" fill="#f8fafc">Dog-Safe Garden Guide</text>
+    <text x="86" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#8fb996">Plant Safety &amp; Pet Protection Standards</text>
+  </g>
+
+  <!-- 3 Legend Category Cards (Stacked vertically, full width 820) -->
+
+  <!-- CARD 1: SAFE (Green) -->
+  <g transform="translate(40, 96)">
+    <rect x="0" y="0" width="820" height="90" rx="14" fill="url(#safeGrad)" stroke="#4caf6a" stroke-width="2"/>
+    <!-- Status Icon Circle -->
+    <circle cx="48" cy="45" r="26" fill="#4caf6a"/>
+    <!-- Checkmark icon -->
+    <path d="M38,46 L45,53 L58,37" stroke="#0f172a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    
+    <text x="96" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#4caf6a">SAFE TO PLANT</text>
+    <text x="280" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f8fafc">Pet-friendly anywhere in the yard</text>
+    <text x="96" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#cbd5e1">Non-toxic foliage and petals. Safe for open borders, lawn edges, and ground-level pots.</text>
+  </g>
+
+  <!-- CARD 2: CAUTION (Amber) -->
+  <g transform="translate(40, 200)">
+    <rect x="0" y="0" width="820" height="90" rx="14" fill="url(#cautionGrad)" stroke="#f6c445" stroke-width="2"/>
+    <!-- Status Icon Circle -->
+    <circle cx="48" cy="45" r="26" fill="#f6c445"/>
+    <!-- Exclamation Point -->
+    <rect x="45.5" y="30" width="5" height="18" rx="2.5" fill="#0f172a"/>
+    <circle cx="48" cy="56" r="3.2" fill="#0f172a"/>
+
+    <text x="96" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#f6c445">KEEP OUT OF REACH</text>
+    <text x="350" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f8fafc">Mild upset, sharp thorns, or rich oils</text>
+    <text x="96" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#cbd5e1">Elevate onto raised planters, tables, or fenced beds. Avoid direct chewing by curious pups.</text>
+  </g>
+
+  <!-- CARD 3: TOXIC (Red) -->
+  <g transform="translate(40, 304)">
+    <rect x="0" y="0" width="820" height="90" rx="14" fill="url(#toxicGrad)" stroke="#e75480" stroke-width="2"/>
+    <!-- Status Icon Circle -->
+    <circle cx="48" cy="45" r="26" fill="#e75480"/>
+    <!-- Cross / X icon -->
+    <path d="M38,35 L58,55 M58,35 L38,55" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+
+    <text x="96" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#e75480">TOXIC: DO NOT PLANT</text>
+    <text x="375" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f8fafc">Hazardous to canine health</text>
+    <text x="96" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#cbd5e1">Never bring into front or back garden. Immediate toxic risk if ingested or chewed.</text>
+  </g>
+</svg>
