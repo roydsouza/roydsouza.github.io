@@ -40,12 +40,33 @@
       border-radius: 2px;
       background: #d6aa5c;
     }
+    .links {
+      margin-top: 2.2rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      justify-content: center;
+    }
+    .links a {
+      color: #f4f1ea;
+      text-decoration: none;
+      font-size: 1.1rem;
+      padding: 0.55rem 1.2rem;
+      border: 1px solid rgba(214, 170, 92, 0.7);
+      border-radius: 999px;
+      background: rgba(15, 26, 43, 0.35);
+      transition: background 0.15s ease;
+    }
+    .links a:hover { background: rgba(214, 170, 92, 0.25); }
   </style>
 </head>
 <body>
   <header class="banner">
     <h1>Roy Peter D'Souza</h1>
     <div class="rule" aria-hidden="true"></div>
+    <nav class="links">
+      <a href="/collatz/">🌀 Collatz</a>
+    </nav>
   </header>
 </body>
 </html>
