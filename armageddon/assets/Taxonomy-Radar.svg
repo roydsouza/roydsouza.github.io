@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560">
+  <defs>
+    <linearGradient id="radarBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080c18"/>
+      <stop offset="50%" stop-color="#0e1326"/>
+      <stop offset="100%" stop-color="#141832"/>
+    </linearGradient>
+    <radialGradient id="radarGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7c5cff" stop-opacity="0.12"/>
+      <stop offset="60%" stop-color="#22d3ee" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0b0f1e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background Panel -->
+  <rect x="0" y="0" width="1200" height="560" rx="24" fill="url(#radarBg)"/>
+  <rect x="2" y="2" width="1196" height="556" rx="22" fill="none" stroke="#252448" stroke-width="2"/>
+  <rect x="0" y="0" width="1200" height="560" rx="24" fill="url(#radarGlow)"/>
+
+  <!-- Title & Subtitle Header -->
+  <text x="600" y="44" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="900" fill="#f8fafc" letter-spacing="1">Taxonomy Radar: The Living Field Map</text>
+  <text x="600" y="74" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#22d3ee">Four Speed-Tier Wedges · Heat Re-rated Monthly · 11 Fields + Pinned Nexus</text>
+
+  <!-- Four Speed Tier Category Cards (2x2 Grid) -->
+  <!-- Top-Left: HYPERSONIC -->
+  <g transform="translate(36, 100)">
+    <rect x="0" y="0" width="550" height="150" rx="14" fill="#141830" stroke="#7c5cff" stroke-width="2"/>
+    <text x="20" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#7c5cff">⚡ HYPERSONIC (MOVES WEEKLY)</text>
+    
+    <!-- Item 1: Frontier Models -->
+    <circle cx="28" cy="62" r="8" fill="#ff6b35"/>
+    <text x="46" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#f8fafc">Frontier Models</text>
+    <text x="320" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#ff6b35">🔥🔥🔥</text>
+
+    <!-- Item 2: Agents -->
+    <circle cx="28" cy="98" r="8" fill="#ff6b35"/>
+    <text x="46" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#f8fafc">Agents</text>
+    <text x="320" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#ff6b35">🔥🔥🔥</text>
+
+    <!-- Item 3: RSI (Hub) -->
+    <circle cx="28" cy="132" r="8" fill="#ff6b35"/>
+    <text x="46" y="137" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#f8fafc">Recursive Self-Improvement (Hub)</text>
+    <text x="450" y="137" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#ff6b35">🔥🔥🔥</text>
+  </g>
+
+  <!-- Top-Right: CAPITAL-CONSTRAINED -->
+  <g transform="translate(614, 100)">
+    <rect x="0" y="0" width="550" height="150" rx="14" fill="#141830" stroke="#ffc145" stroke-width="2"/>
+    <text x="20" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#ffc145">🏭 CAPITAL-CONSTRAINED (MONTHLY / QTR)</text>
+    
+    <!-- Item 1: Compute & Energy -->
+    <circle cx="28" cy="62" r="8" fill="#ff6b35"/>
+    <text x="46" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#f8fafc">Compute and Energy</text>
+    <text x="350" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#ff6b35">🔥🔥🔥</text>
+
+    <!-- Item 2: Quantum Computing -->
+    <circle cx="28" cy="98" r="8" fill="#ffc145"/>
+    <text x="46" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#f8fafc">Quantum Computing</text>
+    <text x="350" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffc145">🔥🔥</text>
+
+    <!-- Item 3: Robotics -->
+    <circle cx="28" cy="132" r="8" fill="#ffc145"/>
+    <text x="46" y="137" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#f8fafc">Robotics &amp; Embodied AI</text>
+    <text x="350" y="137" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffc145">🔥🔥</text>
+  </g>
+
+  <!-- Bottom-Left: TRANSLATIONAL -->
+  <g transform="translate(36, 268)">
+    <rect x="0" y="0" width="550" height="150" rx="14" fill="#141830" stroke="#22d3ee" stroke-width="2"/>
+    <text x="20" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#22d3ee">🧪 TRANSLATIONAL (6–18 MONTHS)</text>
+    
+    <!-- Item 1: Science & Math -->
+    <circle cx="28" cy="62" r="8" fill="#ffc145"/>
+    <text x="46" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#f8fafc">AI for Science and Math</text>
+    <text x="370" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffc145">🔥🔥</text>
+
+    <!-- Item 2: Biology & Medicine -->
+    <circle cx="28" cy="98" r="8" fill="#ffc145"/>
+    <text x="46" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#f8fafc">AI for Biology and Medicine</text>
+    <text x="370" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffc145">🔥🔥</text>
+
+    <!-- Item 3: Human Enhancement / BCI -->
+    <circle cx="28" cy="132" r="8" fill="#22d3ee"/>
+    <text x="46" y="137" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#f8fafc">Human Enhancement &amp; BCI</text>
+    <text x="370" y="137" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#22d3ee">🔥</text>
+  </g>
+
+  <!-- Bottom-Right: INSTITUTIONAL -->
+  <g transform="translate(614, 268)">
+    <rect x="0" y="0" width="550" height="150" rx="14" fill="#141830" stroke="#34d399" stroke-width="2"/>
+    <text x="20" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#34d399">🏛️ INSTITUTIONAL (YEARS)</text>
+    
+    <!-- Item 1: Work & Economy -->
+    <circle cx="28" cy="62" r="8" fill="#ffc145"/>
+    <text x="46" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#f8fafc">Work and the Economy</text>
+    <text x="350" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffc145">🔥🔥</text>
+
+    <!-- Item 2: Governance & Policy -->
+    <circle cx="28" cy="98" r="8" fill="#ffc145"/>
+    <text x="46" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#f8fafc">Governance and Policy</text>
+    <text x="350" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffc145">🔥🔥</text>
+
+    <!-- Item 3: Lifecycle Rule -->
+    <text x="20" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#94a3b8">Adoption, regulation &amp; public policy</text>
+  </g>
+
+  <!-- Bottom Strip: PINNED HOME TURF + HEAT LEGEND -->
+  <g transform="translate(36, 436)">
+    <!-- Left: Pinned Domain -->
+    <rect x="0" y="0" width="620" height="96" rx="14" fill="#18132e" stroke="#f472b6" stroke-width="2"/>
+    <text x="24" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="900" fill="#f472b6">📌 PINNED CROSS-CUTTING (ROY'S HOME TURF)</text>
+    <text x="24" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#f8fafc">AI × Crypto × Quantum × DeFi</text>
+    <text x="24" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="500" fill="#94a3b8">Tracked across all sectors regardless of individual heat</text>
+
+    <!-- Right: Heat Legend Box -->
+    <g transform="translate(640, 0)">
+      <rect x="0" y="0" width="488" height="96" rx="14" fill="#141a2e" stroke="#252448" stroke-width="1.5"/>
+      <text x="24" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#cbd5e1">HEAT SCALE (MONTHLY RE-RATED)</text>
+      
+      <circle cx="28" cy="64" r="8" fill="#ff6b35"/>
+      <text x="44" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#ff6b35">🔥🔥🔥 Monthly</text>
+
+      <circle cx="218" cy="64" r="8" fill="#ffc145"/>
+      <text x="234" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#ffc145">🔥🔥 Yearly</text>
+
+      <circle cx="376" cy="64" r="8" fill="#22d3ee"/>
+      <text x="392" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#22d3ee">🔥 Slow</text>
+    </g>
+  </g>
+</svg>

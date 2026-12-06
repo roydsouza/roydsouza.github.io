@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 400" width="1600" height="400">
+  <defs>
+    <linearGradient id="taxBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080e1c"/>
+      <stop offset="50%" stop-color="#0b1326"/>
+      <stop offset="100%" stop-color="#141a35"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="400" rx="24" fill="url(#taxBg)"/>
+  <rect x="2" y="2" width="1596" height="396" rx="22" fill="none" stroke="#252448" stroke-width="2"/>
+
+  <!-- Background Topology / Graph Network (Right half) -->
+  <g transform="translate(1120, 200)" opacity="0.6">
+    <!-- Links -->
+    <line x1="-200" y1="-80" x2="-80" y2="40" stroke="#22d3ee" stroke-width="2"/>
+    <line x1="-80" y1="40" x2="80" y2="-40" stroke="#7c5cff" stroke-width="2.5"/>
+    <line x1="80" y1="-40" x2="220" y2="60" stroke="#34d399" stroke-width="2"/>
+    <line x1="-80" y1="40" x2="120" y2="110" stroke="#f472b6" stroke-width="2"/>
+    <line x1="80" y1="-40" x2="160" y2="-110" stroke="#ffc145" stroke-width="2"/>
+    <line x1="-200" y1="-80" x2="-60" y2="-120" stroke="#7c5cff" stroke-width="1.5"/>
+    <line x1="-60" y1="-120" x2="80" y2="-40" stroke="#ff6b35" stroke-width="2"/>
+    <line x1="120" y1="110" x2="220" y2="60" stroke="#22d3ee" stroke-width="1.5"/>
+
+    <!-- Nodes with halos -->
+    <!-- AI Core -->
+    <circle cx="80" cy="-40" r="28" fill="#7c5cff" fill-opacity="0.3"/>
+    <circle cx="80" cy="-40" r="16" fill="#7c5cff"/>
+    <!-- Crypto -->
+    <circle cx="-80" cy="40" r="22" fill="#22d3ee" fill-opacity="0.3"/>
+    <circle cx="-80" cy="40" r="13" fill="#22d3ee"/>
+    <!-- Quantum -->
+    <circle cx="160" cy="-110" r="20" fill="#ffc145" fill-opacity="0.3"/>
+    <circle cx="160" cy="-110" r="12" fill="#ffc145"/>
+    <!-- Biotech / Life -->
+    <circle cx="220" cy="60" r="24" fill="#34d399" fill-opacity="0.3"/>
+    <circle cx="220" cy="60" r="14" fill="#34d399"/>
+    <!-- Energy -->
+    <circle cx="-200" cy="-80" r="22" fill="#ff6b35" fill-opacity="0.3"/>
+    <circle cx="-200" cy="-80" r="13" fill="#ff6b35"/>
+    <!-- Social / Governance -->
+    <circle cx="120" cy="110" r="20" fill="#f472b6" fill-opacity="0.3"/>
+    <circle cx="120" cy="110" r="11" fill="#f472b6"/>
+    <!-- Foundation -->
+    <circle cx="-60" cy="-120" r="18" fill="#7c5cff" fill-opacity="0.2"/>
+    <circle cx="-60" cy="-120" r="10" fill="#cbd5e1"/>
+  </g>
+
+  <!-- Typography -->
+  <text x="100" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="64" font-weight="900" fill="#f8fafc" letter-spacing="2">THE MAP</text>
+  <text x="104" y="195" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#22d3ee">Domain Taxonomy &amp; Knowledge Architecture</text>
+  <text x="104" y="240" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#cbd5e1">Tracing the interdependent frontiers reshaping civilizations, capital, and code.</text>
+
+  <!-- Tags Pill Row -->
+  <g transform="translate(104, 280)">
+    <rect x="0" y="0" width="130" height="36" rx="10" fill="#141a33" stroke="#22d3ee" stroke-width="1.5"/>
+    <text x="65" y="24" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#22d3ee">COMPUTE</text>
+
+    <rect x="146" y="0" width="130" height="36" rx="10" fill="#141a33" stroke="#7c5cff" stroke-width="1.5"/>
+    <text x="211" y="24" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#7c5cff">ENERGY</text>
+
+    <rect x="292" y="0" width="130" height="36" rx="10" fill="#141a33" stroke="#34d399" stroke-width="1.5"/>
+    <text x="357" y="24" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#34d399">BIOTECH</text>
+
+    <rect x="438" y="0" width="130" height="36" rx="10" fill="#141a33" stroke="#ffc145" stroke-width="1.5"/>
+    <text x="503" y="24" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffc145">LEDGERS</text>
+
+    <rect x="584" y="0" width="130" height="36" rx="10" fill="#141a33" stroke="#f472b6" stroke-width="1.5"/>
+    <text x="649" y="24" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#f472b6">POLITY</text>
+  </g>
+</svg>

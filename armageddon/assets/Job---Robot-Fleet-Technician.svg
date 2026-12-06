@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 400" width="1600" height="400">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090e18"/>
+      <stop offset="60%" stop-color="#121824"/>
+      <stop offset="100%" stop-color="#0e2330"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Frame Background -->
+  <rect x="0" y="0" width="1600" height="400" rx="24" fill="url(#bgGrad)"/>
+  <rect x="2" y="2" width="1596" height="396" rx="22" fill="none" stroke="#1a4154" stroke-width="2"/>
+
+  <!-- Left: Group Classification Badge -->
+  <g transform="translate(100, 52)">
+    <rect x="0" y="0" width="340" height="36" rx="10" fill="#132d3d" stroke="#22d3ee" stroke-width="1.5"/>
+    <circle cx="20" cy="18" r="5" fill="#22d3ee"/>
+    <text x="36" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" fill="#67e8f9" letter-spacing="1">EMERGING ROLES · FRONTIER</text>
+  </g>
+
+  <!-- Title &amp; Subtitle Hierarchy -->
+  <text x="100" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="900" fill="#f8fafc" letter-spacing="1.5">ROBOT FLEET TECHNICIAN</text>
+  <text x="104" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="700" fill="#22d3ee">Humanoid Calibration · Kinematic Servicing · Physical Teleop</text>
+  <text x="104" y="238" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="400" fill="#cbd5e1">Servicing physical robotics, industrial arms, and warehouse embodied swarms.</text>
+
+  <!-- Key Pillars / Action Tags (Two Pillars at bottom left) -->
+  <g transform="translate(104, 276)">
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="340" height="46" rx="10" fill="#14182b" stroke="#22d3ee" stroke-width="1.5"/>
+      <circle cx="24" cy="23" r="6" fill="#22d3ee"/>
+      <text x="44" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="700" fill="#22d3ee">KINEMATIC HEALTH</text>
+    </g>
+    <g transform="translate(364, 0)">
+      <rect x="0" y="0" width="340" height="46" rx="10" fill="#14182b" stroke="#cbd5e1" stroke-width="1.5"/>
+      <circle cx="24" cy="23" r="6" fill="#cbd5e1"/>
+      <text x="44" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="700" fill="#f8fafc">PHYSICAL TELEOP</text>
+    </g>
+  </g>
+
+  <!-- Right: Custom Visual Narrative Motif -->
+  
+        <!-- Technician with tablet beside humanoid robot &amp; warehouse arm -->
+        <g transform="translate(1330, 200)" opacity="0.85">
+          <circle cx="0" cy="0" r="140" fill="none" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.4"/>
+          <rect x="-80" y="45" width="40" height="15" rx="3" fill="#475569"/>
+          <line x1="-60" y1="45" x2="-45" y2="-10" stroke="#ffc145" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="-45" cy="-10" r="6" fill="#f8fafc"/>
+          <line x1="-45" y1="-10" x2="-15" y2="-35" stroke="#ffc145" stroke-width="5" stroke-linecap="round"/>
+          <g transform="translate(45, 10)">
+            <rect x="-18" y="-45" width="36" height="34" rx="8" fill="#1e293b" stroke="#22d3ee" stroke-width="2.5"/>
+            <line x1="-10" y1="-28" x2="10" y2="-28" stroke="#22d3ee" stroke-width="4" stroke-linecap="round"/>
+            <path d="M-22,25 C-22,-5 22,-5 22,25" fill="#334155"/>
+          </g>
+          <rect x="-10" y="5" width="22" height="30" rx="3" fill="#132d3d" stroke="#34d399" stroke-width="2"/>
+          <circle cx="1" cy="20" r="3" fill="#34d399"/>
+        </g>
+        
+</svg>

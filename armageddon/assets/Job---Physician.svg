@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 400" width="1600" height="400">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090e18"/>
+      <stop offset="60%" stop-color="#121824"/>
+      <stop offset="100%" stop-color="#1e142e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Frame Background -->
+  <rect x="0" y="0" width="1600" height="400" rx="24" fill="url(#bgGrad)"/>
+  <rect x="2" y="2" width="1596" height="396" rx="22" fill="none" stroke="#3b2259" stroke-width="2"/>
+
+  <!-- Left: Group Classification Badge -->
+  <g transform="translate(100, 52)">
+    <rect x="0" y="0" width="340" height="36" rx="10" fill="#241638" stroke="#a855f7" stroke-width="1.5"/>
+    <circle cx="20" cy="18" r="5" fill="#a855f7"/>
+    <text x="36" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" fill="#c084fc" letter-spacing="1">CHANGING SHAPE · HYBRID</text>
+  </g>
+
+  <!-- Title &amp; Subtitle Hierarchy -->
+  <text x="100" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="900" fill="#f8fafc" letter-spacing="1.5">PHYSICIAN &amp; CLINICIAN</text>
+  <text x="104" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="700" fill="#a855f7">Diagnostic Partnership · Patient Healing · Algorithmic Triangulation</text>
+  <text x="104" y="238" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="400" fill="#cbd5e1">Balancing multimodal foundational diagnostic models with compassionate human care.</text>
+
+  <!-- Key Pillars / Action Tags (Two Pillars at bottom left) -->
+  <g transform="translate(104, 276)">
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="340" height="46" rx="10" fill="#14182b" stroke="#a855f7" stroke-width="1.5"/>
+      <circle cx="24" cy="23" r="6" fill="#a855f7"/>
+      <text x="44" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="700" fill="#a855f7">CLINICAL INTUITION</text>
+    </g>
+    <g transform="translate(364, 0)">
+      <rect x="0" y="0" width="420" height="46" rx="10" fill="#14182b" stroke="#cbd5e1" stroke-width="1.5"/>
+      <circle cx="24" cy="23" r="6" fill="#cbd5e1"/>
+      <text x="44" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="700" fill="#f8fafc">MULTIMODAL DIAGNOSIS</text>
+    </g>
+  </g>
+
+  <!-- Right: Custom Visual Narrative Motif -->
+  
+        <!-- Stethoscope curling around glowing medical waveform -->
+        <g transform="translate(1330, 200)" opacity="0.85">
+          <circle cx="0" cy="0" r="140" fill="none" stroke="#a855f7" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.4"/>
+          <path d="M-80,0 L-40,0 L-25,-40 L-10,50 L5,-20 L20,10 L35,0 L80,0" fill="none" stroke="#34d399" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="-10" cy="50" r="5" fill="#34d399"/>
+          <path d="M-45,-60 C-45,-10 -15,50 30,50 C65,50 65,10 65,-20" fill="none" stroke="#f8fafc" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="65" cy="-25" r="18" fill="#1e1936" stroke="#a855f7" stroke-width="4"/>
+          <circle cx="65" cy="-25" r="8" fill="#a855f7"/>
+          <circle cx="-45" cy="-60" r="6" fill="#a855f7"/>
+          <circle cx="-15" cy="-60" r="6" fill="#a855f7"/>
+          <path d="M-45,-60 Q-30,-75 -15,-60" fill="none" stroke="#f8fafc" stroke-width="4"/>
+        </g>
+        
+</svg>

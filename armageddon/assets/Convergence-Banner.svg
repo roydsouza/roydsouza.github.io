@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 400" width="1600" height="400">
+  <defs>
+    <linearGradient id="convBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080c18"/>
+      <stop offset="50%" stop-color="#121029"/>
+      <stop offset="100%" stop-color="#1a1435"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="400" rx="24" fill="url(#convBg)"/>
+  <rect x="2" y="2" width="1596" height="396" rx="22" fill="none" stroke="#2c2852" stroke-width="2"/>
+
+  <!-- Four-Way Orbital Nexus Graphic (Right side) -->
+  <g transform="translate(1300, 200)" opacity="0.75">
+    <ellipse cx="0" cy="0" rx="140" ry="50" fill="none" stroke="#7c5cff" stroke-width="2" transform="rotate(-30)"/>
+    <ellipse cx="0" cy="0" rx="140" ry="50" fill="none" stroke="#22d3ee" stroke-width="2" transform="rotate(30)"/>
+    <ellipse cx="0" cy="0" rx="140" ry="50" fill="none" stroke="#ffc145" stroke-width="2" transform="rotate(90)"/>
+
+    <circle cx="0" cy="0" r="32" fill="#7c5cff" fill-opacity="0.3"/>
+    <circle cx="0" cy="0" r="18" fill="#f8fafc"/>
+    <circle cx="0" cy="0" r="8" fill="#ff6b35"/>
+
+    <g transform="translate(-110, -60)">
+      <circle cx="0" cy="0" r="14" fill="#7c5cff"/>
+      <circle cx="0" cy="0" r="22" fill="#7c5cff" fill-opacity="0.2"/>
+    </g>
+    <g transform="translate(110, -60)">
+      <circle cx="0" cy="0" r="14" fill="#22d3ee"/>
+      <circle cx="0" cy="0" r="22" fill="#22d3ee" fill-opacity="0.2"/>
+    </g>
+    <g transform="translate(0, 120)">
+      <circle cx="0" cy="0" r="14" fill="#ffc145"/>
+      <circle cx="0" cy="0" r="22" fill="#ffc145" fill-opacity="0.2"/>
+    </g>
+    <g transform="translate(0, -120)">
+      <circle cx="0" cy="0" r="14" fill="#34d399"/>
+      <circle cx="0" cy="0" r="22" fill="#34d399" fill-opacity="0.2"/>
+    </g>
+  </g>
+
+  <!-- Typography -->
+  <text x="100" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="64" font-weight="900" fill="#f8fafc" letter-spacing="2">CONVERGENCE</text>
+  <text x="104" y="195" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#ffc145">AI × Crypto × Quantum × DeFi</text>
+  <text x="104" y="240" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#cbd5e1">The exponential combinatorial explosion where four distinct revolutions fuse into one.</text>
+
+  <!-- 4 Interactive Domain Pills (Width 200 each, ample breathing room) -->
+  <g transform="translate(104, 280)">
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="195" height="44" rx="10" fill="#141a33" stroke="#7c5cff" stroke-width="1.5"/>
+      <text x="97" y="28" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#7c5cff">ARTIFICIAL AGENTS</text>
+    </g>
+
+    <g transform="translate(210, 0)">
+      <rect x="0" y="0" width="195" height="44" rx="10" fill="#141a33" stroke="#22d3ee" stroke-width="1.5"/>
+      <text x="97" y="28" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#22d3ee">PROOF &amp; CONSENSUS</text>
+    </g>
+
+    <g transform="translate(420, 0)">
+      <rect x="0" y="0" width="195" height="44" rx="10" fill="#141a33" stroke="#ffc145" stroke-width="1.5"/>
+      <text x="97" y="28" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffc145">QUANTUM COMPUTE</text>
+    </g>
+
+    <g transform="translate(630, 0)">
+      <rect x="0" y="0" width="215" height="44" rx="10" fill="#141a33" stroke="#34d399" stroke-width="1.5"/>
+      <text x="107" y="28" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#34d399">AUTONOMOUS CAPITAL</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 400" width="1600" height="400">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090e18"/>
+      <stop offset="60%" stop-color="#121824"/>
+      <stop offset="100%" stop-color="#261510"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Frame Background -->
+  <rect x="0" y="0" width="1600" height="400" rx="24" fill="url(#bgGrad)"/>
+  <rect x="2" y="2" width="1596" height="396" rx="22" fill="none" stroke="#4d2218" stroke-width="2"/>
+
+  <!-- Left: Group Classification Badge -->
+  <g transform="translate(100, 52)">
+    <rect x="0" y="0" width="340" height="36" rx="10" fill="#2b1612" stroke="#ff6b35" stroke-width="1.5"/>
+    <circle cx="20" cy="18" r="5" fill="#ff6b35"/>
+    <text x="36" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" fill="#ff8c5a" letter-spacing="1">MOST EXPOSED · TIER 1</text>
+  </g>
+
+  <!-- Title &amp; Subtitle Hierarchy -->
+  <text x="100" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="900" fill="#f8fafc" letter-spacing="1.5">TRANSLATOR AND INTERPRETER</text>
+  <text x="104" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="700" fill="#ff6b35">Cross-Cultural Nuance · High-Stakes Diplomacy · Deep Context</text>
+  <text x="104" y="238" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="400" fill="#cbd5e1">Cultural stewardship and contextual resonance bridging multilingual intelligence.</text>
+
+  <!-- Key Pillars / Action Tags (Two Pillars at bottom left) -->
+  <g transform="translate(104, 276)">
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="340" height="46" rx="10" fill="#14182b" stroke="#ff6b35" stroke-width="1.5"/>
+      <circle cx="24" cy="23" r="6" fill="#ff6b35"/>
+      <text x="44" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="700" fill="#ff6b35">CULTURAL FIDELITY</text>
+    </g>
+    <g transform="translate(364, 0)">
+      <rect x="0" y="0" width="390" height="46" rx="10" fill="#14182b" stroke="#cbd5e1" stroke-width="1.5"/>
+      <circle cx="24" cy="23" r="6" fill="#cbd5e1"/>
+      <text x="44" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="700" fill="#f8fafc">REAL-TIME MEDIATION</text>
+    </g>
+  </g>
+
+  <!-- Right: Custom Visual Narrative Motif -->
+  
+        <!-- Glowing script bridge motif -->
+        <g transform="translate(1330, 200)" opacity="0.85">
+          <circle cx="0" cy="0" r="140" fill="none" stroke="#ff6b35" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.4"/>
+          <g transform="translate(-60, -20)">
+            <rect x="-35" y="-25" width="70" height="50" rx="14" fill="#1a1c2e" stroke="#ff6b35" stroke-width="2.5"/>
+            <text x="0" y="8" font-family="system-ui, sans-serif" font-size="28" font-weight="900" fill="#f8fafc" text-anchor="middle">A</text>
+          </g>
+          <g transform="translate(60, 20)">
+            <rect x="-35" y="-25" width="70" height="50" rx="14" fill="#1a1c2e" stroke="#22d3ee" stroke-width="2.5"/>
+            <text x="0" y="8" font-family="system-ui, sans-serif" font-size="28" font-weight="900" fill="#22d3ee" text-anchor="middle">文</text>
+          </g>
+          <path d="M-25,-20 C20,-40 -20,20 25,20" fill="none" stroke="#ffc145" stroke-width="5" stroke-linecap="round"/>
+          <path d="M-25,-20 C20,-40 -20,20 25,20" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 5"/>
+          <circle cx="0" cy="0" r="28" fill="#ff6b35" fill-opacity="0.2"/>
+          <circle cx="0" cy="0" r="10" fill="#ffc145"/>
+        </g>
+        
+</svg>

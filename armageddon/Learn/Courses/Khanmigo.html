@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><title>Khanmigo</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Armageddon"/><meta property="og:title" content="Khanmigo"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Khanmigo"/><meta name="twitter:description" content="🏠 Dashboard Back to Artificial Intelligence 0009 Neural Networks and Deep Learning Creating a study plan for Neural Networks and Deep Learning is a fantastic step towards understanding modern AI, particularly in the realm of Adversarial AI."/><meta property="og:description" content="🏠 Dashboard Back to Artificial Intelligence 0009 Neural Networks and Deep Learning Creating a study plan for Neural Networks and Deep Learning is a fantastic step towards understanding modern AI, particularly in the realm of Adversarial AI."/><meta property="og:image:alt" content="🏠 Dashboard Back to Artificial Intelligence 0009 Neural Networks and Deep Learning Creating a study plan for Neural Networks and Deep Learning is a fantastic step towards understanding modern AI, particularly in the realm of Adversarial AI."/><meta property="og:image" content="https://roydsouza.github.io/armageddon/static/og-image.png"/><meta property="og:image:url" content="https://roydsouza.github.io/armageddon/static/og-image.png"/><meta name="twitter:image" content="https://roydsouza.github.io/armageddon/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="roydsouza.github.io/armageddon"/><meta property="og:url" content="https://roydsouza.github.io/armageddon/Learn/Courses/Khanmigo"/><meta property="twitter:url" content="https://roydsouza.github.io/armageddon/Learn/Courses/Khanmigo"/><link rel="icon" href="../../static/icon.png"/><meta name="description" content="🏠 Dashboard Back to Artificial Intelligence 0009 Neural Networks and Deep Learning Creating a study plan for Neural Networks and Deep Learning is a fantastic step towards understanding modern AI, particularly in the realm of Adversarial AI."/><meta name="generator" content="Quartz"/><link href="../../index.css" rel="stylesheet" type="text/css" spa-preserve/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  padding: 2rem;
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiL1VzZXJzL3Jkcy9yZXBvcy9naXRodWIuY29tL3JveWRzb3V6YS92YXVsdC1zaXRlcy9xdWFydHovY29tcG9uZW50cy9zdHlsZXMiLCJzb3VyY2VzIjpbIm1lcm1haWQuaW5saW5lLnNjc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTtFQUNBOztBQUdGO0VBQ0U7OztBQUtGO0VBQ0U7RUFDQTs7O0FBSUo7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7O0FBR0Y7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTs7QUFHRjtFQUNFO0VBQ0E7O0FBSUo7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFOztBQUdGO0VBQ0U7O0FBSUY7RUFDRTtFQUNBO0VBQ0EiLCJzb3VyY2VzQ29udGVudCI6WyIuZXhwYW5kLWJ1dHRvbiB7XG4gIHBvc2l0aW9uOiBhYnNvbHV0ZTtcbiAgZGlzcGxheTogZmxleDtcbiAgZmxvYXQ6IHJpZ2h0O1xuICBwYWRkaW5nOiAwLjRyZW07XG4gIG1hcmdpbjogMC4zcmVtO1xuICByaWdodDogMDsgLy8gTk9URTogcmlnaHQgd2lsbCBiZSBzZXQgaW4gbWVybWFpZC5pbmxpbmUudHNcbiAgY29sb3I6IHZhcigtLWdyYXkpO1xuICBib3JkZXItY29sb3I6IHZhcigtLWRhcmspO1xuICBiYWNrZ3JvdW5kLWNvbG9yOiB2YXIoLS1saWdodCk7XG4gIGJvcmRlcjogMXB4IHNvbGlkO1xuICBib3JkZXItcmFkaXVzOiA1cHg7XG4gIG9wYWNpdHk6IDA7XG4gIHRyYW5zaXRpb246IDAuMnM7XG5cbiAgJiA+IHN2ZyB7XG4gICAgZmlsbDogdmFyKC0tbGlnaHQpO1xuICAgIGZpbHRlcjogY29udHJhc3QoMC4zKTtcbiAgfVxuXG4gICY6aG92ZXIge1xuICAgIGN1cnNvcjogcG9pbnRlcjtcbiAgICBib3JkZXItY29sb3I6IHZhcigtLXNlY29uZGFyeSk7XG4gIH1cblxuICAmOmZvY3VzIHtcbiAgICBvdXRsaW5lOiAwO1xuICB9XG59XG5cbnByZSB7XG4gICY6aG92ZXIgPiAuZXhwYW5kLWJ1dHRvbiB7XG4gICAgb3BhY2l0eTogMTtcbiAgICB0cmFuc2l0aW9uOiAwLjJzO1xuICB9XG59XG5cbiNtZXJtYWlkLWNvbnRhaW5lciB7XG4gIHBvc2l0aW9uOiBmaXhlZDtcbiAgY29udGFpbjogbGF5b3V0O1xuICB6LWluZGV4OiA5OTk7XG4gIGxlZnQ6IDA7XG4gIHRvcDogMDtcbiAgd2lkdGg6IDEwMHZ3O1xuICBoZWlnaHQ6IDEwMHZoO1xuICBvdmVyZmxvdzogaGlkZGVuO1xuICBkaXNwbGF5OiBub25lO1xuICBiYWNrZHJvcC1maWx0ZXI6IGJsdXIoNHB4KTtcbiAgYmFja2dyb3VuZDogcmdiYSgwLCAwLCAwLCAwLjUpO1xuXG4gICYuYWN0aXZlIHtcbiAgICBkaXNwbGF5OiBpbmxpbmUtYmxvY2s7XG4gIH1cblxuICAmID4gI21lcm1haWQtc3BhY2Uge1xuICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgYmFja2dyb3VuZC1jb2xvcjogdmFyKC0tbGlnaHQpO1xuICAgIGJvcmRlci1yYWRpdXM6IDVweDtcbiAgICBwb3NpdGlvbjogZml4ZWQ7XG4gICAgdG9wOiA1MCU7XG4gICAgbGVmdDogNTAlO1xuICAgIHRyYW5zZm9ybTogdHJhbnNsYXRlKC01MCUsIC01MCUpO1xuICAgIGhlaWdodDogODB2aDtcbiAgICB3aWR0aDogODB2dztcbiAgICBvdmVyZmxvdzogaGlkZGVuO1xuXG4gICAgJiA+IC5tZXJtYWlkLWNvbnRlbnQge1xuICAgICAgcGFkZGluZzogMnJlbTtcbiAgICAgIHBvc2l0aW9uOiByZWxhdGl2ZTtcbiAgICAgIHRyYW5zZm9ybS1vcmlnaW46IDAgMDtcbiAgICAgIHRyYW5zaXRpb246IHRyYW5zZm9ybSAwLjFzIGVhc2U7XG4gICAgICBvdmVyZmxvdzogdmlzaWJsZTtcbiAgICAgIG1pbi1oZWlnaHQ6IDIwMHB4O1xuICAgICAgbWluLXdpZHRoOiAyMDBweDtcblxuICAgICAgcHJlIHtcbiAgICAgICAgbWFyZ2luOiAwO1xuICAgICAgICBib3JkZXI6IG5vbmU7XG4gICAgICB9XG5cbiAgICAgIHN2ZyB7XG4gICAgICAgIG1heC13aWR0aDogbm9uZTtcbiAgICAgICAgaGVpZ2h0OiBhdXRvO1xuICAgICAgfVxuICAgIH1cblxuICAgICYgPiAubWVybWFpZC1jb250cm9scyB7XG4gICAgICBwb3NpdGlvbjogYWJzb2x1dGU7XG4gICAgICBib3R0b206IDIwcHg7XG4gICAgICByaWdodDogMjBweDtcbiAgICAgIGRpc3BsYXk6IGZsZXg7XG4gICAgICBnYXA6IDhweDtcbiAgICAgIHBhZGRpbmc6IDhweDtcbiAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0KTtcbiAgICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICBib3JkZXItcmFkaXVzOiA2cHg7XG4gICAgICBib3gtc2hhZG93OiAwIDJweCA0cHggcmdiYSgwLCAwLCAwLCAwLjEpO1xuICAgICAgei1pbmRleDogMjtcblxuICAgICAgLm1lcm1haWQtY29udHJvbC1idXR0b24ge1xuICAgICAgICBkaXNwbGF5OiBmbGV4O1xuICAgICAgICBhbGlnbi1pdGVtczogY2VudGVyO1xuICAgICAgICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjtcbiAgICAgICAgd2lkdGg6IDMycHg7XG4gICAgICAgIGhlaWdodDogMzJweDtcbiAgICAgICAgcGFkZGluZzogMDtcbiAgICAgICAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHQpO1xuICAgICAgICBjb2xvcjogdmFyKC0tZGFyayk7XG4gICAgICAgIGJvcmRlci1yYWRpdXM6IDRweDtcbiAgICAgICAgY3Vyc29yOiBwb2ludGVyO1xuICAgICAgICBmb250LXNpemU6IDE2cHg7XG4gICAgICAgIGZvbnQtZmFtaWx5OiB2YXIoLS1ib2R5Rm9udCk7XG4gICAgICAgIHRyYW5zaXRpb246IGFsbCAwLjJzIGVhc2U7XG5cbiAgICAgICAgJjpob3ZlciB7XG4gICAgICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgICAgfVxuXG4gICAgICAgICY6YWN0aXZlIHtcbiAgICAgICAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZVkoMXB4KTtcbiAgICAgICAgfVxuXG4gICAgICAgIC8vIFN0eWxlIHRoZSByZXNldCBidXR0b24gZGlmZmVyZW50bHlcbiAgICAgICAgJjpudGgtY2hpbGQoMikge1xuICAgICAgICAgIHdpZHRoOiBhdXRvO1xuICAgICAgICAgIHBhZGRpbmc6IDAgMTJweDtcbiAgICAgICAgICBmb250LXNpemU6IDE0cHg7XG4gICAgICAgIH1cbiAgICAgIH1cbiAgICB9XG4gIH1cbn1cbiJdfQ== */</style><script src="../../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch("../../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://roydsouza.github.io/armageddon/index.xml"/></head><body data-slug="Learn/Courses/Khanmigo"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="../..">Armageddon</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-137"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-137" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../Learn/">Learn</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../Learn/Courses/">Courses</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>Khanmigo</a></div></nav><h1 class="article-title">Khanmigo</h1><p show-comma="true" class="content-meta"><time datetime="2026-12-06T01:23:49.631Z">Dec 05, 2026</time><span>15 min read</span></p></div></div><article class="popover-hint"><p>🏠 <a href="../../" class="internal alias" data-slug="index">Dashboard</a></p>
+<p>Back to <a href="../../Learn/How-AI-Works/Artificial-Intelligence" class="internal alias" data-slug="Learn/How-AI-Works/Artificial-Intelligence">Artificial Intelligence</a></p>
+<p><u> 0009 Neural Networks and Deep Learning</u>
+Creating a study plan for Neural Networks and Deep Learning is a fantastic step towards understanding modern AI, particularly in the realm of Adversarial AI. Here’s a structured plan to guide your learning journey:</p>
+<h3 id="1-introduction-to-neural-networks">1. <strong>Introduction to Neural Networks</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#1-introduction-to-neural-networks" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Basic concepts of artificial neural networks.</li>
+<li>Understanding perceptrons and activation functions.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Grasp the foundational principles of neural networks.</li>
+<li><strong>Duration:</strong> 2 weeks.</li>
+</ul>
+<h3 id="2-diving-into-deep-learning">2. <strong>Diving into Deep Learning</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#2-diving-into-deep-learning" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Introduction to deep neural networks.</li>
+<li>Layers in deep learning (e.g., convolutional layers, recurrent layers).</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Understand the structure and functioning of deep neural networks.</li>
+<li><strong>Duration:</strong> 3 weeks.</li>
+</ul>
+<h3 id="3-backpropagation-and-training">3. <strong>Backpropagation and Training</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#3-backpropagation-and-training" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Understanding backpropagation and gradient descent.</li>
+<li>Training neural networks and addressing overfitting.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Learn how neural networks are trained and optimized.</li>
+<li><strong>Duration:</strong> 3 weeks.</li>
+</ul>
+<h3 id="4-convolutional-neural-networks-cnns">4. <strong>Convolutional Neural Networks (CNNs)</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#4-convolutional-neural-networks-cnns" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Architecture of CNNs.</li>
+<li>Applications in image recognition and processing.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Explore CNNs and their applications in computer vision.</li>
+<li><strong>Duration:</strong> 4 weeks.</li>
+</ul>
+<h3 id="5-recurrent-neural-networks-rnns-and-lstms">5. <strong>Recurrent Neural Networks (RNNs) and LSTMs</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#5-recurrent-neural-networks-rnns-and-lstms" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Structure and applications of RNNs and LSTMs.</li>
+<li>Dealing with sequence data (e.g., time series, natural language).</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Understand RNNs and LSTMs for handling sequential data.</li>
+<li><strong>Duration:</strong> 4 weeks.</li>
+</ul>
+<h3 id="6-advanced-topics-and-applications">6. <strong>Advanced Topics and Applications</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#6-advanced-topics-and-applications" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Autoencoders, Generative Adversarial Networks (GANs).</li>
+<li>Applications of deep learning in various fields.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Delve into advanced deep learning architectures and their real-world applications.</li>
+<li><strong>Duration:</strong> 4 weeks.</li>
+</ul>
+<h3 id="resources">Resources:<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#resources" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Online Courses:</strong> Platforms like Coursera, edX, and Udacity offer specialized courses in neural networks and deep learning.
+<ul>
+<li>Look for courses by Andrew Ng, Geoffrey Hinton, or other renowned experts in the field.</li>
+</ul>
+</li>
+<li><strong>Books:</strong> “Deep Learning” by Ian Goodfellow, Yoshua Bengio, and Aaron Courville is a comprehensive resource.</li>
+<li><strong>Khan Academy:</strong> While Khan Academy offers foundational knowledge in math and programming, you might need more specialized resources for advanced topics in neural networks and deep learning.</li>
+</ul>
+<h3 id="suggested-approach">Suggested Approach:<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#suggested-approach" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Study Time:</strong> Dedicate 1-2 hours of study per day.</li>
+<li><strong>Hands-On Practice:</strong> Implement neural networks using programming languages like Python. Frameworks like TensorFlow or PyTorch are widely used.</li>
+<li><strong>Project-Based Learning:</strong> Apply your knowledge by working on real-world projects or datasets.</li>
+</ul>
+<p>This plan is a guideline and can be adjusted based on your learning pace and interests. Neural networks and deep learning are vast fields, and continuous learning and practice are key to mastering them. Would you like recommendations on specific courses or books to start with?</p>
+<p><u> 0008 Optimization Theory and Information Theory </u>
+Studying Optimization Theory and Information Theory is crucial for a deeper understanding of Adversarial Artificial Intelligence, as these subjects provide essential tools for designing and analyzing AI algorithms. Here’s a structured study plan to guide you through these complex but fascinating areas:</p>
+<h3 id="optimization-theory">Optimization Theory<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#optimization-theory" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<h4 id="1-introduction-to-optimization-theory">1. <strong>Introduction to Optimization Theory</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#1-introduction-to-optimization-theory" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Basic concepts of optimization.</li>
+<li>Types of optimization problems: linear, non-linear, convex, etc.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Understand the fundamental concepts and types of optimization problems.</li>
+<li><strong>Duration:</strong> 2 weeks.</li>
+</ul>
+<h4 id="2-linear-optimization">2. <strong>Linear Optimization</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#2-linear-optimization" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Linear programming.</li>
+<li>Simplex method.</li>
+<li>Duality theory.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Master linear optimization techniques.</li>
+<li><strong>Duration:</strong> 3 weeks.</li>
+</ul>
+<h4 id="3-non-linear-optimization">3. <strong>Non-Linear Optimization</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#3-non-linear-optimization" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Unconstrained optimization.</li>
+<li>Constrained optimization.</li>
+<li>Lagrange multipliers.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Learn about solving non-linear optimization problems.</li>
+<li><strong>Duration:</strong> 4 weeks.</li>
+</ul>
+<h4 id="4-advanced-optimization-techniques">4. <strong>Advanced Optimization Techniques</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#4-advanced-optimization-techniques" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Stochastic optimization.</li>
+<li>Metaheuristic algorithms (e.g., Genetic Algorithms, Simulated Annealing).</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Explore advanced and specialized optimization methods.</li>
+<li><strong>Duration:</strong> 4 weeks.</li>
+</ul>
+<h3 id="information-theory">Information Theory<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#information-theory" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<h4 id="1-basics-of-information-theory">1. <strong>Basics of Information Theory</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#1-basics-of-information-theory" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Introduction to information theory.</li>
+<li>Entropy, information gain.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Understand the basic concepts of information theory.</li>
+<li><strong>Duration:</strong> 2 weeks.</li>
+</ul>
+<h4 id="2-coding-theory">2. <strong>Coding Theory</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#2-coding-theory" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Data compression.</li>
+<li>Error detection and correction codes.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Learn about the application of information theory in coding.</li>
+<li><strong>Duration:</strong> 3 weeks.</li>
+</ul>
+<h4 id="3-information-theory-in-communications">3. <strong>Information Theory in Communications</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#3-information-theory-in-communications" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Channel capacity.</li>
+<li>The Noisy Channel Coding Theorem.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Understand the role of information theory in communication systems.</li>
+<li><strong>Duration:</strong> 3 weeks.</li>
+</ul>
+<h4 id="4-applications-in-machine-learning-and-ai">4. <strong>Applications in Machine Learning and AI</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#4-applications-in-machine-learning-and-ai" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Information theory in machine learning models.</li>
+<li>Application in AI and Adversarial AI scenarios.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Apply information theory concepts in AI, particularly in adversarial contexts.</li>
+<li><strong>Duration:</strong> 3 weeks.</li>
+</ul>
+<h3 id="resources-1">Resources:<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#resources-1" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Online Courses and Textbooks:</strong> For these specialized topics, you might need to look beyond Khan Academy. Online platforms like Coursera, edX, and textbooks on these subjects can be invaluable resources.</li>
+<li><strong>Research Papers:</strong> For the latest in the field, especially in applying these theories to Adversarial AI, reading current research papers can be very helpful.</li>
+</ul>
+<h3 id="suggested-approach-1">Suggested Approach:<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#suggested-approach-1" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Study Time:</strong> Dedicate 1-2 hours per day for study.</li>
+<li><strong>Practical Application:</strong> Try to apply the theories in practical scenarios, possibly coding simulations or analyzing AI models.</li>
+<li><strong>Discussion and Collaboration:</strong> Engage with online communities or study groups to deepen your understanding.</li>
+</ul>
+<p>This plan is a guideline and can be adjusted according to your pace and depth of interest. Would you like assistance in finding specific online courses or textbooks for these topics?</p>
+<p><u> 0007 Study Plan for Discrete Mathematics</u>
+Creating a study plan for Discrete Mathematics is an excellent approach to deepening your understanding of concepts that are particularly relevant to Adversarial AI. Discrete Mathematics forms the backbone of algorithmic thinking and computational models, which are essential in AI. Here’s a suggested plan:</p>
+<h3 id="1-introduction-to-discrete-mathematics">1. <strong>Introduction to Discrete Mathematics</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#1-introduction-to-discrete-mathematics" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Sets, relations, and functions.</li>
+<li>Basic logic: propositions, truth tables, logical equivalence.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Get familiar with the foundational elements of discrete mathematics.</li>
+<li><strong>Duration:</strong> 2 weeks.</li>
+</ul>
+<h3 id="2-combinatorics-and-counting">2. <strong>Combinatorics and Counting</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#2-combinatorics-and-counting" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Permutations and combinations.</li>
+<li>Basic counting principles: addition rule, multiplication rule.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Understand the principles of counting and their applications.</li>
+<li><strong>Duration:</strong> 2 weeks.</li>
+</ul>
+<h3 id="3-graph-theory">3. <strong>Graph Theory</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#3-graph-theory" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Introduction to graphs, trees, and networks.</li>
+<li>Graph traversal algorithms (like BFS and DFS).</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Learn about graph structures and algorithms, crucial in AI for data structuring and algorithms.</li>
+<li><strong>Duration:</strong> 3 weeks.</li>
+</ul>
+<h3 id="4-boolean-algebra-and-logic-gates">4. <strong>Boolean Algebra and Logic Gates</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#4-boolean-algebra-and-logic-gates" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Boolean functions, truth tables, and binary operations.</li>
+<li>Introduction to logic gates and circuit design.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Understand the basics of Boolean algebra, essential for AI logic and circuit design.</li>
+<li><strong>Duration:</strong> 2 weeks.</li>
+</ul>
+<h3 id="5-number-theory-and-cryptography">5. <strong>Number Theory and Cryptography</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#5-number-theory-and-cryptography" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Basic number theory: divisibility, prime numbers, modular arithmetic.</li>
+<li>Introduction to cryptography, which is essential in understanding security aspects of AI.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Explore the number theory underpinning modern cryptography.</li>
+<li><strong>Duration:</strong> 3 weeks.</li>
+</ul>
+<h3 id="6-algorithm-design-and-analysis">6. <strong>Algorithm Design and Analysis</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#6-algorithm-design-and-analysis" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Basic algorithm strategies (like divide and conquer, greedy algorithms).</li>
+<li>Complexity analysis (Big O notation).</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Learn how to design and analyze algorithms, a key skill in AI.</li>
+<li><strong>Duration:</strong> 4 weeks.</li>
+</ul>
+<h3 id="resources-2">Resources:<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#resources-2" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Khan Academy Courses:</strong> While Khan Academy offers excellent resources in many areas of mathematics, their offerings in discrete mathematics are more limited. However, you can find related topics under algorithms, computer science, and mathematics courses. Would you like me to find specific related resources?</li>
+</ul>
+<h3 id="suggested-approach-2">Suggested Approach:<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#suggested-approach-2" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Study Time:</strong> Aim for 1-2 hours of study per day.</li>
+<li><strong>Practice:</strong> Engage in problem-solving and practical exercises.</li>
+<li><strong>Real-World Applications:</strong> Try to connect the theoretical concepts with practical AI applications, focusing on adversarial scenarios.</li>
+</ul>
+<p>This plan can be adjusted based on your pace and understanding. Discrete mathematics is vast and rich, and its principles are fundamental in computer science and AI. Let me know if you’d like any specific resources or if there’s a particular area in this plan you wish to focus on first.</p>
+<p><u>0006 Study Plan for Probability and Statistics</u>
+Certainly! A strong foundation in Statistics and Probability is essential for understanding the intricacies of Adversarial Artificial Intelligence. Let’s outline a study plan focusing on the key concepts you’ll need:</p>
+<h3 id="1-introduction-to-statistics-understanding-the-basics">1. <strong>Introduction to Statistics: Understanding the Basics</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#1-introduction-to-statistics-understanding-the-basics" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Types of data: categorical and numerical.</li>
+<li>Measures of central tendency: mean, median, mode.</li>
+<li>Measures of dispersion: range, variance, standard deviation.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Get comfortable with basic statistical concepts and data description.</li>
+<li><strong>Duration:</strong> 2 weeks.</li>
+</ul>
+<h3 id="2-probability-fundamentals">2. <strong>Probability Fundamentals</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#2-probability-fundamentals" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Basic probability concepts: probability axioms, independent and dependent events.</li>
+<li>Conditional probability.</li>
+<li>Bayes’ theorem.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Understand the foundational principles of probability theory.</li>
+<li><strong>Duration:</strong> 3 weeks.</li>
+</ul>
+<h3 id="3-random-variables-and-distributions">3. <strong>Random Variables and Distributions</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#3-random-variables-and-distributions" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Discrete and continuous random variables.</li>
+<li>Common probability distributions (e.g., Binomial, Poisson, Normal).</li>
+<li>Expected value and variance of random variables.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Learn about different types of random variables and key probability distributions.</li>
+<li><strong>Duration:</strong> 3 weeks.</li>
+</ul>
+<h3 id="4-statistical-inference">4. <strong>Statistical Inference</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#4-statistical-inference" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Sampling distributions and the Central Limit Theorem.</li>
+<li>Confidence intervals.</li>
+<li>Hypothesis testing.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Understand how to draw conclusions from data using statistical techniques.</li>
+<li><strong>Duration:</strong> 4 weeks.</li>
+</ul>
+<h3 id="5-advanced-topics-in-statistics">5. <strong>Advanced Topics in Statistics</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#5-advanced-topics-in-statistics" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Regression analysis.</li>
+<li>ANOVA (Analysis of Variance).</li>
+<li>Non-parametric methods.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Explore more complex statistical methods that are useful in AI.</li>
+<li><strong>Duration:</strong> 4 weeks.</li>
+</ul>
+<h3 id="6-practical-applications-in-ai">6. <strong>Practical Applications in AI</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#6-practical-applications-in-ai" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Statistical methods in machine learning.</li>
+<li>Data exploration and visualization techniques.</li>
+<li>Real-world applications in AI, focusing on adversarial scenarios.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Apply statistical concepts in AI and machine learning contexts.</li>
+<li><strong>Duration:</strong> 3 weeks.</li>
+</ul>
+<h3 id="resources-3">Resources:<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#resources-3" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Khan Academy’s Statistics and Probability Courses:</strong> These courses cover a wide range of topics from basic to advanced levels. Would you like specific recommendations from these courses?</li>
+</ul>
+<h3 id="suggested-approach-3">Suggested Approach:<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#suggested-approach-3" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Study Time:</strong> Aim for 1-2 hours of study per day.</li>
+<li><strong>Practice:</strong> Regularly solve problems and exercises.</li>
+<li><strong>Real-World Connections:</strong> Try to relate theoretical concepts with AI applications, especially in adversarial contexts.</li>
+</ul>
+<p>This plan can be adjusted according to your pace and understanding. Let me know if you’d like to start with specific resources from Khan Academy, or if you have any particular areas in this plan that you’d like to focus on first.</p>
+<p><u> 0005 Study Plan for Calculus</u>
+Certainly! Calculus is another foundational element in understanding many machine learning and AI concepts. A structured study plan will help you grasp these essential calculus concepts. Here’s a suggested plan:</p>
+<h3 id="1-introduction-to-calculus-understanding-the-basics">1. <strong>Introduction to Calculus: Understanding the Basics</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#1-introduction-to-calculus-understanding-the-basics" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Limits and continuity.</li>
+<li>Derivatives: concept and basic rules.</li>
+<li>Basic integration.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Get comfortable with the fundamental ideas of calculus.</li>
+<li><strong>Duration:</strong> 3 weeks.</li>
+</ul>
+<h3 id="2-exploring-derivatives">2. <strong>Exploring Derivatives</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#2-exploring-derivatives" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Chain rule, product rule, and quotient rule.</li>
+<li>Higher-order derivatives.</li>
+<li>Applications of derivatives in real-world scenarios.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Deepen your understanding of how derivatives function and their practical uses.</li>
+<li><strong>Duration:</strong> 3 weeks.</li>
+</ul>
+<h3 id="3-diving-into-integrals">3. <strong>Diving into Integrals</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#3-diving-into-integrals" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Techniques of integration (substitution, integration by parts).</li>
+<li>Definite and indefinite integrals.</li>
+<li>Applications of integration in calculating areas and volumes.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Learn how to solve more complex integration problems.</li>
+<li><strong>Duration:</strong> 4 weeks.</li>
+</ul>
+<h3 id="4-advanced-topics-in-calculus">4. <strong>Advanced Topics in Calculus</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#4-advanced-topics-in-calculus" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Sequences and series, including convergence tests.</li>
+<li>Multivariable calculus (partial derivatives, gradient, divergence, curl).</li>
+<li>Differential equations basics.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Tackle advanced calculus topics that are particularly relevant in machine learning and AI.</li>
+<li><strong>Duration:</strong> 6 weeks.</li>
+</ul>
+<h3 id="5-practical-applications-and-problem-solving">5. <strong>Practical Applications and Problem Solving</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#5-practical-applications-and-problem-solving" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Applying calculus in optimization problems.</li>
+<li>Understanding calculus in the context of machine learning algorithms.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Apply calculus concepts to real-world problems, especially in AI.</li>
+<li><strong>Duration:</strong> 4 weeks.</li>
+</ul>
+<h3 id="resources-4">Resources:<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#resources-4" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Khan Academy’s Calculus Courses:</strong> These courses cover a wide range of topics from basic to advanced calculus. Would you like specific recommendations from these courses?</li>
+</ul>
+<h3 id="suggested-approach-4">Suggested Approach:<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#suggested-approach-4" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Study Time:</strong> Aim for 1-2 hours of study per day.</li>
+<li><strong>Practice:</strong> Regularly solve practice problems and exercises.</li>
+<li><strong>Real-World Connections:</strong> Try to relate theoretical concepts with AI applications.</li>
+</ul>
+<p>This plan is flexible and can be adapted based on your progress and understanding. Let me know if you’d like to begin with some specific resources from Khan Academy, or if you have any specific areas in this plan that you’d like to focus on first.</p>
+<p><u> 0004 Yes, please find me Khan Academy resources</u>
+Here are some specific resources from Khan Academy that will help you get started with Linear Algebra:</p>
+<ol>
+<li>
+<p><strong>Linear Algebra Course</strong></p>
+<ul>
+<li>Description: Covers vectors, matrices, transformations, and more.</li>
+<li><a href="https://www.khanacademy.org/math/linear-algebra?utm_source=openai&amp;utm_medium=referral&amp;utm_campaign=gpt-cstutor" class="external">Linear Algebra Course on Khan Academy<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+</ul>
+</li>
+<li>
+<p><strong>Selected Videos:</strong></p>
+<ul>
+<li><a href="https://www.khanacademy.org/math/linear-algebra/vectors-and-spaces/vectors/v/vector-introduction-linear-algebra?utm_source=openai&amp;utm_medium=referral&amp;utm_campaign=gpt-cstutor" class="external">Vector Intro for Linear Algebra<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>: Introduction to vectors.</li>
+<li><a href="https://www.khanacademy.org/math/linear-algebra/matrix-transformations/linear-transformations/v/linear-transformations?utm_source=openai&amp;utm_medium=referral&amp;utm_campaign=gpt-cstutor" class="external">Linear Transformations<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>: Understanding linear transformations.</li>
+<li><a href="https://www.khanacademy.org/math/linear-algebra/vectors-and-spaces/subspace-basis/v/linear-subspaces?utm_source=openai&amp;utm_medium=referral&amp;utm_campaign=gpt-cstutor" class="external">Linear Subspaces<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>: Introduction to linear subspaces of Rn.</li>
+<li><a href="https://www.khanacademy.org/math/linear-algebra/vectors-and-spaces/linear-independence/v/more-on-linear-independence?utm_source=openai&amp;utm_medium=referral&amp;utm_campaign=gpt-cstutor" class="external">More on Linear Independence<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>: More examples determining linear dependence or independence.</li>
+<li><a href="https://www.khanacademy.org/math/linear-algebra/vectors-and-spaces/linear-combinations/v/linear-combinations-and-span?utm_source=openai&amp;utm_medium=referral&amp;utm_campaign=gpt-cstutor" class="external">Linear Combinations and Span<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>: Understanding linear combinations and spans of vectors.</li>
+</ul>
+</li>
+</ol>
+<p>These resources should provide a solid foundation in Linear Algebra. As you progress through these materials, remember to practice regularly and try to relate the concepts to real-world scenarios, especially in AI contexts. How does this plan sound to you? Would you like to delve into any of these topics right now?</p>
+<p><u>0003 Let’s start with Linear Algebra. Please give me a study plan.</u>
+Great choice to start with Linear Algebra! It’s fundamental for understanding many concepts in machine learning and AI. Let’s outline a study plan for Linear Algebra:</p>
+<h3 id="1-getting-started-understanding-the-basics">1. <strong>Getting Started: Understanding the Basics</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#1-getting-started-understanding-the-basics" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Scalars, vectors, matrices, and tensors.</li>
+<li>Basic matrix operations (addition, multiplication).</li>
+<li>Linear combinations, spans, and bases.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Familiarize yourself with the basic elements and operations of linear algebra.</li>
+<li><strong>Duration:</strong> 2 weeks.</li>
+</ul>
+<h3 id="2-diving-deeper-systems-of-linear-equations">2. <strong>Diving Deeper: Systems of Linear Equations</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#2-diving-deeper-systems-of-linear-equations" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Solving linear systems using Gaussian elimination.</li>
+<li>Understanding matrix inverses.</li>
+<li>Application in solving linear equations.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Learn to solve linear equations, a fundamental skill in linear algebra.</li>
+<li><strong>Duration:</strong> 2 weeks.</li>
+</ul>
+<h3 id="3-vector-spaces-and-subspaces">3. <strong>Vector Spaces and Subspaces</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#3-vector-spaces-and-subspaces" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Vector spaces and subspaces.</li>
+<li>Basis and dimension.</li>
+<li>Linear independence.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Understand the concept of vector spaces, a key idea in linear algebra.</li>
+<li><strong>Duration:</strong> 3 weeks.</li>
+</ul>
+<h3 id="4-eigenvalues-and-eigenvectors">4. <strong>Eigenvalues and Eigenvectors</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#4-eigenvalues-and-eigenvectors" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Definition and calculation of eigenvalues and eigenvectors.</li>
+<li>Diagonalization of a matrix.</li>
+<li>Applications in machine learning.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Grasp these crucial concepts that are used extensively in advanced AI.</li>
+<li><strong>Duration:</strong> 3 weeks.</li>
+</ul>
+<h3 id="5-advanced-topics">5. <strong>Advanced Topics</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#5-advanced-topics" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Singular value decomposition.</li>
+<li>Orthogonality and least squares.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Explore more advanced topics that are particularly relevant to machine learning.</li>
+<li><strong>Duration:</strong> 4 weeks.</li>
+</ul>
+<h3 id="6-practical-applications">6. <strong>Practical Applications</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#6-practical-applications" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Topics:</strong>
+<ul>
+<li>Application of linear algebra in machine learning algorithms.</li>
+<li>Real-world data manipulation using linear algebra.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> Apply your knowledge in practical scenarios, solidifying your understanding.</li>
+<li><strong>Duration:</strong> 3 weeks.</li>
+</ul>
+<h3 id="resources-5">Resources:<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#resources-5" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Khan Academy’s Linear Algebra Course:</strong> This is a great starting point for beginners and covers most of the topics mentioned above. Would you like me to find specific resources from Khan Academy for you?</li>
+</ul>
+<h3 id="suggested-approach-5">Suggested Approach:<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#suggested-approach-5" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Study Time:</strong> Aim for consistent study periods, approximately 1-2 hours per day.</li>
+<li><strong>Practice Problems:</strong> Regularly solve exercises to reinforce concepts.</li>
+<li><strong>Real-World Connections:</strong> Try to connect theoretical concepts with practical applications in AI.</li>
+</ul>
+<p>Remember, this is a flexible plan and can be adjusted based on your pace of learning and understanding. How does this plan sound to you? Would you like to start with some specific resources from Khan Academy or any other specific area in this plan?</p>
+<p><u>0002 I’d like to start with Mathematics. Please give me a study plan to learn sufficient mathematics for coming up to speed with Adversarial Artificial Intelligence</u></p>
+<p>Creating a study plan for mathematics to prepare for Adversarial Artificial Intelligence is a great step! Given the complexity and depth of mathematics required, it’s important to approach this systematically. Let’s outline a plan, focusing on key areas of mathematics relevant to AI:</p>
+<ol>
+<li>
+<p><strong>Basic Mathematics Review:</strong></p>
+<ul>
+<li><strong>Topics:</strong> Arithmetic, basic algebra, and geometry.</li>
+<li><strong>Purpose:</strong> Ensures a solid foundation for more advanced topics.</li>
+<li><strong>Question:</strong> Are you comfortable with these basics, or would you like to spend some time reviewing them?</li>
+</ul>
+</li>
+<li>
+<p><strong>Statistics and Probability:</strong></p>
+<ul>
+<li><strong>Topics:</strong> Descriptive statistics, probability theory, distributions, hypothesis testing.</li>
+<li><strong>Purpose:</strong> Essential for understanding data-driven aspects of AI.</li>
+<li><strong>Question:</strong> How familiar are you with these concepts?</li>
+</ul>
+</li>
+<li>
+<p><strong>Linear Algebra:</strong></p>
+<ul>
+<li><strong>Topics:</strong> Matrices, vectors, eigenvalues and eigenvectors, linear transformations.</li>
+<li><strong>Purpose:</strong> Fundamental for understanding machine learning algorithms.</li>
+<li><strong>Question:</strong> What is your current level of understanding or experience with linear algebra?</li>
+</ul>
+</li>
+<li>
+<p><strong>Calculus:</strong></p>
+<ul>
+<li><strong>Topics:</strong> Limits, derivatives, integrals, partial derivatives.</li>
+<li><strong>Purpose:</strong> Crucial for understanding optimization in machine learning.</li>
+<li><strong>Question:</strong> Do you have any background in calculus, and how comfortable are you with these topics?</li>
+</ul>
+</li>
+<li>
+<p><strong>Discrete Mathematics:</strong></p>
+<ul>
+<li><strong>Topics:</strong> Logic, set theory, graph theory, combinatorics.</li>
+<li><strong>Purpose:</strong> Important for algorithmic thinking and understanding computational models.</li>
+<li><strong>Question:</strong> Have you studied any discrete mathematics before?</li>
+</ul>
+</li>
+<li>
+<p><strong>Additional Topics (Optional):</strong></p>
+<ul>
+<li><strong>Topics:</strong> Optimization theory, information theory.</li>
+<li><strong>Purpose:</strong> Provides a deeper understanding of advanced AI concepts.</li>
+<li><strong>Question:</strong> Would you be interested in exploring these areas once you’ve covered the basics?</li>
+</ul>
+</li>
+</ol>
+<p>Based on your responses to these questions, we can tailor the study plan to fit your current knowledge and learning needs. Remember, it’s important to progress at a pace that’s comfortable for you, ensuring a thorough understanding of each topic before moving on to the next.</p>
+<p>Once you’ve given me some insight into your current level in these areas, we can start detailing resources, such as Khan Academy courses, and a more structured timeline. What are your thoughts on these areas?</p>
+<p><u>0001 I’d like to learn Adversarial Artificial Intelligence, but need to understand what I need to learn as prerequisites</u></p>
+<p>That’s a fascinating area to explore! Adversarial Artificial Intelligence (AI), especially in the context of machine learning, is quite advanced and involves understanding both the strengths and weaknesses of AI systems. To prepare yourself for this journey, let’s consider the foundational knowledge you’ll need.</p>
+<ol>
+<li>
+<p><strong>Basic Understanding of AI and Machine Learning:</strong> Have you been introduced to the basic concepts of AI and machine learning? What do you know about these topics so far?</p>
+</li>
+<li>
+<p><strong>Programming Skills:</strong> Adversarial AI often involves programming, particularly in languages like Python. How comfortable are you with programming, and do you have any experience with Python or another programming language?</p>
+</li>
+<li>
+<p><strong>Mathematics:</strong> A good grasp of mathematics, especially statistics, probability, linear algebra, and calculus, is crucial. How would you rate your math skills in these areas?</p>
+</li>
+<li>
+<p><strong>Deep Learning:</strong> Since adversarial AI techniques often target neural networks, understanding deep learning concepts is important. Have you had any exposure to neural networks or deep learning?</p>
+</li>
+<li>
+<p><strong>Security and Ethics:</strong> Adversarial AI also touches on cybersecurity and ethical considerations. Do you have any background or interest in these areas?</p>
+</li>
+</ol>
+<p>Reflecting on these questions can help us identify where you might need to begin or focus your learning. Let me know your thoughts on these areas, and we can discuss the best way to proceed!</p></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-30" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#1-introduction-to-neural-networks" data-for="1-introduction-to-neural-networks">1. Introduction to Neural Networks</a></li><li class="depth-0"><a href="#2-diving-into-deep-learning" data-for="2-diving-into-deep-learning">2. Diving into Deep Learning</a></li><li class="depth-0"><a href="#3-backpropagation-and-training" data-for="3-backpropagation-and-training">3. Backpropagation and Training</a></li><li class="depth-0"><a href="#4-convolutional-neural-networks-cnns" data-for="4-convolutional-neural-networks-cnns">4. Convolutional Neural Networks (CNNs)</a></li><li class="depth-0"><a href="#5-recurrent-neural-networks-rnns-and-lstms" data-for="5-recurrent-neural-networks-rnns-and-lstms">5. Recurrent Neural Networks (RNNs) and LSTMs</a></li><li class="depth-0"><a href="#6-advanced-topics-and-applications" data-for="6-advanced-topics-and-applications">6. Advanced Topics and Applications</a></li><li class="depth-0"><a href="#resources" data-for="resources">Resources:</a></li><li class="depth-0"><a href="#suggested-approach" data-for="suggested-approach">Suggested Approach:</a></li><li class="depth-0"><a href="#optimization-theory" data-for="optimization-theory">Optimization Theory</a></li><li class="depth-0"><a href="#information-theory" data-for="information-theory">Information Theory</a></li><li class="depth-0"><a href="#resources-1" data-for="resources-1">Resources:</a></li><li class="depth-0"><a href="#suggested-approach-1" data-for="suggested-approach-1">Suggested Approach:</a></li><li class="depth-0"><a href="#1-introduction-to-discrete-mathematics" data-for="1-introduction-to-discrete-mathematics">1. Introduction to Discrete Mathematics</a></li><li class="depth-0"><a href="#2-combinatorics-and-counting" data-for="2-combinatorics-and-counting">2. Combinatorics and Counting</a></li><li class="depth-0"><a href="#3-graph-theory" data-for="3-graph-theory">3. Graph Theory</a></li><li class="depth-0"><a href="#4-boolean-algebra-and-logic-gates" data-for="4-boolean-algebra-and-logic-gates">4. Boolean Algebra and Logic Gates</a></li><li class="depth-0"><a href="#5-number-theory-and-cryptography" data-for="5-number-theory-and-cryptography">5. Number Theory and Cryptography</a></li><li class="depth-0"><a href="#6-algorithm-design-and-analysis" data-for="6-algorithm-design-and-analysis">6. Algorithm Design and Analysis</a></li><li class="depth-0"><a href="#resources-2" data-for="resources-2">Resources:</a></li><li class="depth-0"><a href="#suggested-approach-2" data-for="suggested-approach-2">Suggested Approach:</a></li><li class="depth-0"><a href="#1-introduction-to-statistics-understanding-the-basics" data-for="1-introduction-to-statistics-understanding-the-basics">1. Introduction to Statistics: Understanding the Basics</a></li><li class="depth-0"><a href="#2-probability-fundamentals" data-for="2-probability-fundamentals">2. Probability Fundamentals</a></li><li class="depth-0"><a href="#3-random-variables-and-distributions" data-for="3-random-variables-and-distributions">3. Random Variables and Distributions</a></li><li class="depth-0"><a href="#4-statistical-inference" data-for="4-statistical-inference">4. Statistical Inference</a></li><li class="depth-0"><a href="#5-advanced-topics-in-statistics" data-for="5-advanced-topics-in-statistics">5. Advanced Topics in Statistics</a></li><li class="depth-0"><a href="#6-practical-applications-in-ai" data-for="6-practical-applications-in-ai">6. Practical Applications in AI</a></li><li class="depth-0"><a href="#resources-3" data-for="resources-3">Resources:</a></li><li class="depth-0"><a href="#suggested-approach-3" data-for="suggested-approach-3">Suggested Approach:</a></li><li class="depth-0"><a href="#1-introduction-to-calculus-understanding-the-basics" data-for="1-introduction-to-calculus-understanding-the-basics">1. Introduction to Calculus: Understanding the Basics</a></li><li class="depth-0"><a href="#2-exploring-derivatives" data-for="2-exploring-derivatives">2. Exploring Derivatives</a></li><li class="depth-0"><a href="#3-diving-into-integrals" data-for="3-diving-into-integrals">3. Diving into Integrals</a></li><li class="depth-0"><a href="#4-advanced-topics-in-calculus" data-for="4-advanced-topics-in-calculus">4. Advanced Topics in Calculus</a></li><li class="depth-0"><a href="#5-practical-applications-and-problem-solving" data-for="5-practical-applications-and-problem-solving">5. Practical Applications and Problem Solving</a></li><li class="depth-0"><a href="#resources-4" data-for="resources-4">Resources:</a></li><li class="depth-0"><a href="#suggested-approach-4" data-for="suggested-approach-4">Suggested Approach:</a></li><li class="depth-0"><a href="#1-getting-started-understanding-the-basics" data-for="1-getting-started-understanding-the-basics">1. Getting Started: Understanding the Basics</a></li><li class="depth-0"><a href="#2-diving-deeper-systems-of-linear-equations" data-for="2-diving-deeper-systems-of-linear-equations">2. Diving Deeper: Systems of Linear Equations</a></li><li class="depth-0"><a href="#3-vector-spaces-and-subspaces" data-for="3-vector-spaces-and-subspaces">3. Vector Spaces and Subspaces</a></li><li class="depth-0"><a href="#4-eigenvalues-and-eigenvectors" data-for="4-eigenvalues-and-eigenvectors">4. Eigenvalues and Eigenvectors</a></li><li class="depth-0"><a href="#5-advanced-topics" data-for="5-advanced-topics">5. Advanced Topics</a></li><li class="depth-0"><a href="#6-practical-applications" data-for="6-practical-applications">6. Practical Applications</a></li><li class="depth-0"><a href="#resources-5" data-for="resources-5">Resources:</a></li><li class="depth-0"><a href="#suggested-approach-5" data-for="suggested-approach-5">Suggested Approach:</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="../../Learn/How-AI-Works/Artificial-Intelligence-Study" class="internal">Artificial Intelligence Study</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://roydsouza.github.io/">Roy Peter D'Souza</a></li></ul></footer></div></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module">function f(i,e){if(!i)return;function r(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function t(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}i?.addEventListener("click",r),window.addCleanup(()=>i?.removeEventListener("click",r)),document.addEventListener("keydown",t),window.addCleanup(()=>document.removeEventListener("keydown",t))}function y(i){for(;i.firstChild;)i.removeChild(i.firstChild)}var h=class{constructor(e,r){this.container=e;this.content=r;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),r=this.onMouseMove.bind(this),t=this.onMouseUp.bind(this),o=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",r),document.addEventListener("mouseup",t),window.addEventListener("resize",o),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",r),()=>document.removeEventListener("mouseup",t),()=>window.removeEventListener("resize",o))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let r=this.createButton("+",()=>this.zoom(.1)),t=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(t),e.appendChild(o),e.appendChild(r),this.container.appendChild(e)}createButton(e,r){let t=document.createElement("button");return t.textContent=e,t.className="mermaid-control-button",t.addEventListener("click",r),window.addCleanup(()=>t.removeEventListener("click",r)),t}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}zoom(e){let r=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),t=this.content.getBoundingClientRect(),o=t.width/2,n=t.height/2,c=r-this.scale;this.currentPan.x-=o*c,this.currentPan.y-=n*c,this.scale=r,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){this.scale=1;let e=this.content.querySelector("svg");this.currentPan={x:e.getBoundingClientRect().width/2,y:e.getBoundingClientRect().height/2},this.updateTransform()}},C=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],E;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;E||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let r=E.default,t=new WeakMap;for(let n of e)t.set(n,n.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let a=t.get(s);a&&(s.innerHTML=a)}let n=C.reduce((s,a)=>(s[a]=window.getComputedStyle(document.documentElement).getPropertyValue(a),s),{}),c=document.documentElement.getAttribute("saved-theme")==="dark";r.initialize({startOnLoad:!1,securityLevel:"loose",theme:c?"dark":"base",themeVariables:{fontFamily:n["--codeFont"],primaryColor:n["--light"],primaryTextColor:n["--darkgray"],primaryBorderColor:n["--tertiary"],lineColor:n["--darkgray"],secondaryColor:n["--secondary"],tertiaryColor:n["--tertiary"],clusterBkg:n["--light"],edgeLabelBackground:n["--highlight"]}}),await r.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let n=0;n<e.length;n++){let v=function(){let g=l.querySelector("#mermaid-space"),m=l.querySelector(".mermaid-content");if(!m)return;y(m);let w=c.querySelector("svg").cloneNode(!0);m.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new h(g,m)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},c=e[n],s=c.parentElement,a=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(a),L=a.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),f(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="../../postscript.js" type="module"></script></html>

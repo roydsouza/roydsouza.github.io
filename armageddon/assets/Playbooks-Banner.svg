@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 400" width="1600" height="400">
+  <defs>
+    <linearGradient id="playBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090e18"/>
+      <stop offset="50%" stop-color="#121824"/>
+      <stop offset="100%" stop-color="#142623"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="400" rx="24" fill="url(#playBg)"/>
+  <rect x="2" y="2" width="1596" height="396" rx="22" fill="none" stroke="#233a38" stroke-width="2"/>
+
+  <!-- Warm Human / Community Hearth Silhouette (Right side) -->
+  <g transform="translate(1320, 200)" opacity="0.65">
+    <circle cx="0" cy="0" r="140" fill="none" stroke="#34d399" stroke-width="1.5" stroke-dasharray="6 8"/>
+    <circle cx="0" cy="0" r="100" fill="none" stroke="#ffc145" stroke-width="2"/>
+    <circle cx="0" cy="0" r="60" fill="none" stroke="#f472b6" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="24" fill="#34d399" fill-opacity="0.3"/>
+    <circle cx="0" cy="0" r="10" fill="#34d399"/>
+
+    <path d="M-80,-40 L0,-110 L80,-40" fill="none" stroke="#ffc145" stroke-width="4" stroke-linecap="round"/>
+    
+    <circle cx="0" cy="20" r="12" fill="#f8fafc"/>
+    <path d="M-22,65 C-22,42 22,42 22,65" fill="#f8fafc"/>
+    <circle cx="-42" cy="30" r="10" fill="#cbd5e1"/>
+    <path d="M-60,70 C-60,50 -24,50 -24,70" fill="#cbd5e1"/>
+    <circle cx="42" cy="30" r="10" fill="#cbd5e1"/>
+    <path d="M24,70 C24,50 60,50 60,70" fill="#cbd5e1"/>
+  </g>
+
+  <!-- Typography -->
+  <text x="100" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="64" font-weight="900" fill="#f8fafc" letter-spacing="2">PLAYBOOKS</text>
+  <text x="104" y="195" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#34d399">Practical Agency: People, Home, and Community</text>
+  <text x="104" y="240" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#cbd5e1">Grounding profound macro disruptions into personal resilience, warmth, and sovereignty.</text>
+
+  <!-- 3 Resilience Pillars (Width 250 each, gap 24, total 800) -->
+  <g transform="translate(104, 280)">
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="250" height="44" rx="10" fill="#142122" stroke="#34d399" stroke-width="1.5"/>
+      <circle cx="24" cy="22" r="6" fill="#34d399"/>
+      <text x="44" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#34d399">HOME RESILIENCE</text>
+    </g>
+
+    <g transform="translate(274, 0)">
+      <rect x="0" y="0" width="250" height="44" rx="10" fill="#142122" stroke="#ffc145" stroke-width="1.5"/>
+      <circle cx="24" cy="22" r="6" fill="#ffc145"/>
+      <text x="44" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffc145">LOCAL MUTUAL AID</text>
+    </g>
+
+    <g transform="translate(548, 0)">
+      <rect x="0" y="0" width="250" height="44" rx="10" fill="#142122" stroke="#f472b6" stroke-width="1.5"/>
+      <circle cx="24" cy="22" r="6" fill="#f472b6"/>
+      <text x="44" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#f472b6">TACTICAL AGENCY</text>
+    </g>
+  </g>
+</svg>

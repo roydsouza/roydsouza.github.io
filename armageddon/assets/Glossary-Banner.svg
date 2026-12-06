@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 400" width="1600" height="400">
+  <defs>
+    <linearGradient id="glossBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080c18"/>
+      <stop offset="50%" stop-color="#101228"/>
+      <stop offset="100%" stop-color="#181534"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="400" rx="24" fill="url(#glossBg)"/>
+  <rect x="2" y="2" width="1596" height="396" rx="22" fill="none" stroke="#252448" stroke-width="2"/>
+
+  <!-- Lexicon / Codex / Geometric Matrix Graphic (Right side) -->
+  <g transform="translate(1320, 200)" opacity="0.65">
+    <!-- Isometric Book / Data Codex -->
+    <!-- Center spine -->
+    <line x1="0" y1="-120" x2="0" y2="100" stroke="#7c5cff" stroke-width="3"/>
+    <!-- Left Leaf -->
+    <path d="M0,-120 C-60,-100 -120,-110 -150,-90 L-150,90 C-120,70 -60,80 0,100 Z" fill="#141a35" stroke="#22d3ee" stroke-width="2"/>
+    <!-- Right Leaf -->
+    <path d="M0,-120 C60,-100 120,-110 150,-90 L150,90 C120,70 60,80 0,100 Z" fill="#141a35" stroke="#7c5cff" stroke-width="2"/>
+    
+    <!-- Code / Typography lines across open pages -->
+    <line x1="-120" y1="-50" x2="-30" y2="-40" stroke="#22d3ee" stroke-width="2" opacity="0.6"/>
+    <line x1="-130" y1="-15" x2="-30" y2="-5" stroke="#22d3ee" stroke-width="2" opacity="0.6"/>
+    <line x1="-110" y1="20" x2="-30" y2="30" stroke="#22d3ee" stroke-width="2" opacity="0.6"/>
+    <line x1="-125" y1="55" x2="-40" y2="65" stroke="#22d3ee" stroke-width="2" opacity="0.6"/>
+
+    <line x1="30" y1="-40" x2="120" y2="-50" stroke="#7c5cff" stroke-width="2" opacity="0.6"/>
+    <line x1="30" y1="-5" x2="130" y2="-15" stroke="#7c5cff" stroke-width="2" opacity="0.6"/>
+    <line x1="30" y1="30" x2="110" y2="20" stroke="#7c5cff" stroke-width="2" opacity="0.6"/>
+    <line x1="40" y1="65" x2="125" y2="55" stroke="#7c5cff" stroke-width="2" opacity="0.6"/>
+
+    <!-- Key Symbol / Rosetta glyph hovering above -->
+    <circle cx="0" cy="-145" r="16" fill="#0b0f1e" stroke="#ffc145" stroke-width="2"/>
+    <circle cx="0" cy="-145" r="5" fill="#ffc145"/>
+  </g>
+
+  <!-- Typography -->
+  <text x="100" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="64" font-weight="900" fill="#f8fafc" letter-spacing="2">GLOSSARY</text>
+  <text x="104" y="195" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#7c5cff">The Rosetta Stone of the Next Era</text>
+  <text x="104" y="240" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#cbd5e1">Defining the foundational vocabulary, concepts, and mental models shaping tomorrow.</text>
+
+  <!-- Key Concept Tags Row -->
+  <g transform="translate(104, 280)">
+    <rect x="0" y="0" width="150" height="40" rx="10" fill="#141a33" stroke="#7c5cff" stroke-width="1.5"/>
+    <text x="75" y="26" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#7c5cff">DEFINITIONS</text>
+
+    <rect x="166" y="0" width="150" height="40" rx="10" fill="#141a33" stroke="#22d3ee" stroke-width="1.5"/>
+    <text x="241" y="26" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#22d3ee">MENTAL MODELS</text>
+
+    <rect x="332" y="0" width="150" height="40" rx="10" fill="#141a33" stroke="#ffc145" stroke-width="1.5"/>
+    <text x="407" y="26" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffc145">ACRONYMS</text>
+
+    <rect x="498" y="0" width="150" height="40" rx="10" fill="#141a33" stroke="#34d399" stroke-width="1.5"/>
+    <text x="573" y="26" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#34d399">TAXONOMY</text>
+  </g>
+</svg>

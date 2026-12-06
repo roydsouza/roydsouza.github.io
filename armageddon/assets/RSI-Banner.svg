@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 400" width="1600" height="400">
+  <defs>
+    <linearGradient id="rsiBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090a18"/>
+      <stop offset="50%" stop-color="#120e28"/>
+      <stop offset="100%" stop-color="#241033"/>
+    </linearGradient>
+    <linearGradient id="spiralGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c5cff" stop-opacity="0.3"/>
+      <stop offset="40%" stop-color="#22d3ee"/>
+      <stop offset="70%" stop-color="#ff6b35"/>
+      <stop offset="100%" stop-color="#ffc145"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="400" rx="24" fill="url(#rsiBg)"/>
+  <rect x="2" y="2" width="1596" height="396" rx="22" fill="none" stroke="#331c48" stroke-width="2"/>
+
+  <!-- Tightening and Rising Helix / Vortex Loop (Right half) -->
+  <g transform="translate(1260, 210)">
+    <ellipse cx="0" cy="110" rx="220" ry="48" fill="none" stroke="#7c5cff" stroke-width="2" opacity="0.3"/>
+    <ellipse cx="0" cy="60" rx="160" ry="36" fill="none" stroke="#22d3ee" stroke-width="2.5" opacity="0.5"/>
+    <ellipse cx="0" cy="10" rx="110" ry="26" fill="none" stroke="#34d399" stroke-width="3" opacity="0.7"/>
+    <ellipse cx="0" cy="-40" rx="65" ry="16" fill="none" stroke="#ff6b35" stroke-width="3.5" opacity="0.85"/>
+    <ellipse cx="0" cy="-90" rx="28" ry="8" fill="none" stroke="#ffc145" stroke-width="4"/>
+
+    <line x1="0" y1="140" x2="0" y2="-150" stroke="#ffc145" stroke-width="2" stroke-dasharray="4 6" opacity="0.6"/>
+    <circle cx="0" cy="-90" r="8" fill="#ffc145"/>
+    <circle cx="0" cy="-90" r="22" fill="#ffc145" fill-opacity="0.25"/>
+
+    <path d="M-180,90 Q-200,0 -80,-50 Q0,-70 0,-90" fill="none" stroke="url(#spiralGrad)" stroke-width="4.5" stroke-linecap="round"/>
+    <polygon points="-5,-85 0,-98 5,-85" fill="#ffc145"/>
+  </g>
+
+  <!-- Typography -->
+  <text x="100" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="900" fill="#f8fafc" letter-spacing="2">RECURSIVE SELF-IMPROVEMENT</text>
+  <text x="104" y="195" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#f472b6">The loop that tightens and rises.</text>
+  <text x="104" y="240" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#cbd5e1">When models help build better models, the gap between leaps shrinks. How far? That's the question.</text>
+
+  <!-- Metric Badges Row (3 distinct, well-spaced, wider chips) -->
+  <g transform="translate(104, 280)">
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="220" height="44" rx="10" fill="#1b122e" stroke="#7c5cff" stroke-width="1.5"/>
+      <text x="110" y="28" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#7c5cff">CODE CREATING CODE</text>
+    </g>
+
+    <g transform="translate(244, 0)">
+      <rect x="0" y="0" width="220" height="44" rx="10" fill="#1b122e" stroke="#22d3ee" stroke-width="1.5"/>
+      <text x="110" y="28" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#22d3ee">AUTONOMOUS SEARCH</text>
+    </g>
+
+    <g transform="translate(488, 0)">
+      <rect x="0" y="0" width="220" height="44" rx="10" fill="#1b122e" stroke="#ffc145" stroke-width="1.5"/>
+      <text x="110" y="28" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffc145">FEEDBACK ACCELERATION</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><title>Monthly Digest 2026-11</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Armageddon"/><meta property="og:title" content="Monthly Digest 2026-11"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Monthly Digest 2026-11"/><meta name="twitter:description" content="🌌 Armageddon › 📡 Signals › Monthly Digest 2026-11 🗞️ Monthly Digest: November 2026 (the first one, and late) In brief The first monthly digest, two days late."/><meta property="og:description" content="🌌 Armageddon › 📡 Signals › Monthly Digest 2026-11 🗞️ Monthly Digest: November 2026 (the first one, and late) In brief The first monthly digest, two days late."/><meta property="og:image:alt" content="🌌 Armageddon › 📡 Signals › Monthly Digest 2026-11 🗞️ Monthly Digest: November 2026 (the first one, and late) In brief The first monthly digest, two days late."/><meta property="og:image" content="https://roydsouza.github.io/armageddon/static/og-image.png"/><meta property="og:image:url" content="https://roydsouza.github.io/armageddon/static/og-image.png"/><meta name="twitter:image" content="https://roydsouza.github.io/armageddon/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="roydsouza.github.io/armageddon"/><meta property="og:url" content="https://roydsouza.github.io/armageddon/Signals/Monthly-Digest-2026-11"/><meta property="twitter:url" content="https://roydsouza.github.io/armageddon/Signals/Monthly-Digest-2026-11"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="🌌 Armageddon › 📡 Signals › Monthly Digest 2026-11 🗞️ Monthly Digest: November 2026 (the first one, and late) In brief The first monthly digest, two days late."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" spa-preserve/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  padding: 2rem;
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiL1VzZXJzL3Jkcy9yZXBvcy9naXRodWIuY29tL3JveWRzb3V6YS92YXVsdC1zaXRlcy9xdWFydHovY29tcG9uZW50cy9zdHlsZXMiLCJzb3VyY2VzIjpbIm1lcm1haWQuaW5saW5lLnNjc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTtFQUNBOztBQUdGO0VBQ0U7OztBQUtGO0VBQ0U7RUFDQTs7O0FBSUo7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7O0FBR0Y7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTs7QUFHRjtFQUNFO0VBQ0E7O0FBSUo7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFOztBQUdGO0VBQ0U7O0FBSUY7RUFDRTtFQUNBO0VBQ0EiLCJzb3VyY2VzQ29udGVudCI6WyIuZXhwYW5kLWJ1dHRvbiB7XG4gIHBvc2l0aW9uOiBhYnNvbHV0ZTtcbiAgZGlzcGxheTogZmxleDtcbiAgZmxvYXQ6IHJpZ2h0O1xuICBwYWRkaW5nOiAwLjRyZW07XG4gIG1hcmdpbjogMC4zcmVtO1xuICByaWdodDogMDsgLy8gTk9URTogcmlnaHQgd2lsbCBiZSBzZXQgaW4gbWVybWFpZC5pbmxpbmUudHNcbiAgY29sb3I6IHZhcigtLWdyYXkpO1xuICBib3JkZXItY29sb3I6IHZhcigtLWRhcmspO1xuICBiYWNrZ3JvdW5kLWNvbG9yOiB2YXIoLS1saWdodCk7XG4gIGJvcmRlcjogMXB4IHNvbGlkO1xuICBib3JkZXItcmFkaXVzOiA1cHg7XG4gIG9wYWNpdHk6IDA7XG4gIHRyYW5zaXRpb246IDAuMnM7XG5cbiAgJiA+IHN2ZyB7XG4gICAgZmlsbDogdmFyKC0tbGlnaHQpO1xuICAgIGZpbHRlcjogY29udHJhc3QoMC4zKTtcbiAgfVxuXG4gICY6aG92ZXIge1xuICAgIGN1cnNvcjogcG9pbnRlcjtcbiAgICBib3JkZXItY29sb3I6IHZhcigtLXNlY29uZGFyeSk7XG4gIH1cblxuICAmOmZvY3VzIHtcbiAgICBvdXRsaW5lOiAwO1xuICB9XG59XG5cbnByZSB7XG4gICY6aG92ZXIgPiAuZXhwYW5kLWJ1dHRvbiB7XG4gICAgb3BhY2l0eTogMTtcbiAgICB0cmFuc2l0aW9uOiAwLjJzO1xuICB9XG59XG5cbiNtZXJtYWlkLWNvbnRhaW5lciB7XG4gIHBvc2l0aW9uOiBmaXhlZDtcbiAgY29udGFpbjogbGF5b3V0O1xuICB6LWluZGV4OiA5OTk7XG4gIGxlZnQ6IDA7XG4gIHRvcDogMDtcbiAgd2lkdGg6IDEwMHZ3O1xuICBoZWlnaHQ6IDEwMHZoO1xuICBvdmVyZmxvdzogaGlkZGVuO1xuICBkaXNwbGF5OiBub25lO1xuICBiYWNrZHJvcC1maWx0ZXI6IGJsdXIoNHB4KTtcbiAgYmFja2dyb3VuZDogcmdiYSgwLCAwLCAwLCAwLjUpO1xuXG4gICYuYWN0aXZlIHtcbiAgICBkaXNwbGF5OiBpbmxpbmUtYmxvY2s7XG4gIH1cblxuICAmID4gI21lcm1haWQtc3BhY2Uge1xuICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgYmFja2dyb3VuZC1jb2xvcjogdmFyKC0tbGlnaHQpO1xuICAgIGJvcmRlci1yYWRpdXM6IDVweDtcbiAgICBwb3NpdGlvbjogZml4ZWQ7XG4gICAgdG9wOiA1MCU7XG4gICAgbGVmdDogNTAlO1xuICAgIHRyYW5zZm9ybTogdHJhbnNsYXRlKC01MCUsIC01MCUpO1xuICAgIGhlaWdodDogODB2aDtcbiAgICB3aWR0aDogODB2dztcbiAgICBvdmVyZmxvdzogaGlkZGVuO1xuXG4gICAgJiA+IC5tZXJtYWlkLWNvbnRlbnQge1xuICAgICAgcGFkZGluZzogMnJlbTtcbiAgICAgIHBvc2l0aW9uOiByZWxhdGl2ZTtcbiAgICAgIHRyYW5zZm9ybS1vcmlnaW46IDAgMDtcbiAgICAgIHRyYW5zaXRpb246IHRyYW5zZm9ybSAwLjFzIGVhc2U7XG4gICAgICBvdmVyZmxvdzogdmlzaWJsZTtcbiAgICAgIG1pbi1oZWlnaHQ6IDIwMHB4O1xuICAgICAgbWluLXdpZHRoOiAyMDBweDtcblxuICAgICAgcHJlIHtcbiAgICAgICAgbWFyZ2luOiAwO1xuICAgICAgICBib3JkZXI6IG5vbmU7XG4gICAgICB9XG5cbiAgICAgIHN2ZyB7XG4gICAgICAgIG1heC13aWR0aDogbm9uZTtcbiAgICAgICAgaGVpZ2h0OiBhdXRvO1xuICAgICAgfVxuICAgIH1cblxuICAgICYgPiAubWVybWFpZC1jb250cm9scyB7XG4gICAgICBwb3NpdGlvbjogYWJzb2x1dGU7XG4gICAgICBib3R0b206IDIwcHg7XG4gICAgICByaWdodDogMjBweDtcbiAgICAgIGRpc3BsYXk6IGZsZXg7XG4gICAgICBnYXA6IDhweDtcbiAgICAgIHBhZGRpbmc6IDhweDtcbiAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0KTtcbiAgICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICBib3JkZXItcmFkaXVzOiA2cHg7XG4gICAgICBib3gtc2hhZG93OiAwIDJweCA0cHggcmdiYSgwLCAwLCAwLCAwLjEpO1xuICAgICAgei1pbmRleDogMjtcblxuICAgICAgLm1lcm1haWQtY29udHJvbC1idXR0b24ge1xuICAgICAgICBkaXNwbGF5OiBmbGV4O1xuICAgICAgICBhbGlnbi1pdGVtczogY2VudGVyO1xuICAgICAgICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjtcbiAgICAgICAgd2lkdGg6IDMycHg7XG4gICAgICAgIGhlaWdodDogMzJweDtcbiAgICAgICAgcGFkZGluZzogMDtcbiAgICAgICAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHQpO1xuICAgICAgICBjb2xvcjogdmFyKC0tZGFyayk7XG4gICAgICAgIGJvcmRlci1yYWRpdXM6IDRweDtcbiAgICAgICAgY3Vyc29yOiBwb2ludGVyO1xuICAgICAgICBmb250LXNpemU6IDE2cHg7XG4gICAgICAgIGZvbnQtZmFtaWx5OiB2YXIoLS1ib2R5Rm9udCk7XG4gICAgICAgIHRyYW5zaXRpb246IGFsbCAwLjJzIGVhc2U7XG5cbiAgICAgICAgJjpob3ZlciB7XG4gICAgICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgICAgfVxuXG4gICAgICAgICY6YWN0aXZlIHtcbiAgICAgICAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZVkoMXB4KTtcbiAgICAgICAgfVxuXG4gICAgICAgIC8vIFN0eWxlIHRoZSByZXNldCBidXR0b24gZGlmZmVyZW50bHlcbiAgICAgICAgJjpudGgtY2hpbGQoMikge1xuICAgICAgICAgIHdpZHRoOiBhdXRvO1xuICAgICAgICAgIHBhZGRpbmc6IDAgMTJweDtcbiAgICAgICAgICBmb250LXNpemU6IDE0cHg7XG4gICAgICAgIH1cbiAgICAgIH1cbiAgICB9XG4gIH1cbn1cbiJdfQ== */</style><script src="../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://roydsouza.github.io/armageddon/index.xml"/></head><body data-slug="Signals/Monthly-Digest-2026-11"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">Armageddon</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-228"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-228" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../Signals/">Signals</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>Monthly Digest 2026 11</a></div></nav><h1 class="article-title">Monthly Digest 2026-11</h1><p show-comma="true" class="content-meta"><time datetime="2026-12-06T01:23:49.653Z">Dec 05, 2026</time><span>8 min read</span></p></div></div><article class="popover-hint"><p>🌌 <a href="../" class="internal alias" data-slug="index">Armageddon</a> › 📡 <a href="../Signals/Signals" class="internal" data-slug="Signals/Signals">Signals</a> › Monthly Digest 2026-11</p>
+<h1 id="️-monthly-digest-november-2026-the-first-one-and-late">🗞️ Monthly Digest: November 2026 (the first one, and late)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#️-monthly-digest-november-2026-the-first-one-and-late" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<blockquote class="callout abstract" data-callout="abstract">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>In brief </p></div>
+                  
+                </div>
+<div class="callout-content">
+<p><strong>The first monthly digest, two days late.</strong> In the seven weeks since the vault’s baseline (16 October), <strong>three beliefs moved</strong>: the AI-improves-AI loop got its first independent measurement (about 1.9× at one lab), the stablecoin market <em>shrank</em> about 7% after the largest crypto theft on record, and Go’s post-quantum crypto module won its US government certificate, which looks like our first bet resolving. <strong>Most beliefs held:</strong> no closed research loop, METR’s yardstick still maxed out, no US DNA-screening rule. <strong>The advice change:</strong> a new red flag in <a href="../Playbooks/Digital-Safety" class="internal alias" data-slug="Playbooks/Digital-Safety">Digital Safety</a> for requests to <em>sign</em> or <em>approve</em> anything in a crypto wallet. <strong>What we owe:</strong> a skipped November beat, sixteen field pages unswept since mid-October, and three standing debts.</p>
+</div>
+</blockquote>
+<blockquote class="callout risk" data-callout="risk">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>🔴 A missed beat, logged honestly </p></div>
+                  
+                </div>
+<div class="callout-content">
+<p>The <a href="../Compass/Plan" class="internal" data-slug="Compass/Plan">Plan</a> puts a digest on the <strong>first Monday of each month</strong>. <strong>Monday 2 November passed with neither a digest nor a kick-off</strong>, and the Roadmap’s 30 November deadline passed too. This digest covers the whole gap (16 October → 2 December). The next beat is <strong>Monday 7 December</strong>. → the red row is in <a href="../Signals/Signals" class="internal" data-slug="Signals/Signals">Signals</a></p>
+</div>
+</blockquote>
+<hr/>
+<h2 id="-1-beliefs-that-changed">🔄 1. Beliefs that changed<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-1-beliefs-that-changed" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>#</th><th>Belief</th><th>Before (16 Oct)</th><th>Now (2 Dec)</th><th>Evidence</th><th>Label</th></tr></thead><tbody><tr><td>1</td><td><strong>Is AI measurably speeding up AI research?</strong></td><td>Uplift shown, no independent rate</td><td>METR, from inside Anthropic: progress at “an estimated 1.9x the pre-October 2025 rate”[1]</td><td>Independent evaluator, with its own caveat that it “could be explained by overfitting to the benchmark distribution”[1]</td><td>✅ one independent line; 🟡 until a second</td></tr><tr><td>2</td><td><strong>Do labs treat self-improvement as a live risk?</strong></td><td>In frameworks, not in launch notes</td><td>OpenAI calls GPT-6.2 Astra its “first externally released model to meet the High threshold for AI Self-improvement”[2]</td><td>A lab grading its own model</td><td>🟡</td></tr><tr><td>3</td><td><strong>Is the stablecoin market still growing?</strong></td><td>~$302B and rising</td><td><strong>~$281B, down ~7%</strong>: from $301.8B on 16 October to $280.6B on 2 December[6]</td><td>DefiLlama’s daily series</td><td>✅</td></tr><tr><td>4</td><td><strong>How big is the theft risk at the biggest venues?</strong></td><td>Bybit’s ~$1.5B (February 2025) was the record (DeFi primer ↗)</td><td>Binance, 29 October: “approximately $6.4 billion, the largest theft in crypto history”[5]</td><td>Chainalysis</td><td>✅ (one analytics firm; the loss is not disputed)</td></tr><tr><td>5</td><td><strong>Is post-quantum crypto reaching certified products?</strong></td><td>Go’s ML-DSA module “Pending Review”</td><td>Go says module v1.26.0 “is covered by CMVP Certificate #5581”;[7] NIST lists #5581 as an Active certificate for the Go Cryptographic Module, validated 13 November, with ML-DSA among its algorithms[8]</td><td>Vendor page plus the government register</td><td>✅ (see bet ARM-05 below)</td></tr><tr><td>6</td><td><strong>When do the EU’s strict “high-risk” rules bite?</strong></td><td>August 2026 in older plans</td><td>High-risk rules for Annex III systems now start <strong>2 December 2027</strong>;[4] the ban on AI-generated intimate imagery and child abuse material applies from <strong>2 December 2026</strong>[4]</td><td>The implementation timeline</td><td>✅ (secondary tracker of the official text)</td></tr></tbody></table></div>
+<p><strong>What moved in the heat map:</strong> nothing formally. Heat is re-rated at the January Conclave, and the field pages it rests on haven’t been swept (see §4). → <a href="../Taxonomy/Taxonomy" class="internal" data-slug="Taxonomy/Taxonomy">Taxonomy</a></p>
+<h2 id="-2-beliefs-that-held">🧱 2. Beliefs that held<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-2-beliefs-that-held" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Belief</th><th>Still true?</th><th>Why we think so</th></tr></thead><tbody><tr><td><strong>No closed research loop at any frontier lab</strong> (the RSI ladder’s rung 3)</td><td>✅ held</td><td>Neither METR’s report nor OpenAI’s launch claims one; OpenAI’s research report says humans remain central. → <a href="../Taxonomy/Recursive-Self-Improvement" class="internal alias" data-slug="Taxonomy/Recursive-Self-Improvement">Recursive Self-Improvement</a></td></tr><tr><td><strong>No RSI watchlist indicator has moved</strong> (W1–W8, Gene 6)</td><td>✅ held</td><td>1.9× is far below W3’s 10× bar, and a lab’s self-assessment can’t move a W-indicator under the standing rule</td></tr><tr><td><strong>METR’s yardstick is maxed out</strong></td><td>✅ held</td><td>Its page still warns “measurements above 16 hrs are unreliable with our current task suite”;[3] no successor suite yet, so ARM-01 has no new reading</td></tr><tr><td><strong>No US DNA-synthesis screening rule</strong></td><td>✅ held</td><td>A Federal Register search for “nucleic acid synthesis” since 1 October returns nothing[9]</td></tr><tr><td><strong>Taiwan and the chip chokepoint</strong></td><td>not re-checked</td><td>No re-check this pass; no shock reported in the sources read for this digest</td></tr></tbody></table></div>
+<h2 id="-3-the-bets-a-mid-course-look">🎯 3. The bets: a mid-course look<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-3-the-bets-a-mid-course-look" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><em>No bet resolves before February 2027. These are readings, not scores. Scoring rules: <a href="../Forecasts/Prediction-Log" class="internal alias" data-slug="Forecasts/Prediction-Log">Prediction Log</a>.</em></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Bet</th><th>Question</th><th>Prob.</th><th>Reading now</th><th>Direction</th></tr></thead><tbody><tr><td><strong>ARM-05</strong></td><td>Go Cryptographic Module v1.26.0 gets an Active CMVP certificate</td><td>0.70</td><td><strong>Looks resolved YES:</strong> certificate #5581 is Active and lists ML-DSA, and Go names v1.26.0 as covered.[7][8] But the NIST page we fetched doesn’t print the version number, and the bet requires a certificate “explicitly covering v1.26.0”.</td><td>⏫ <strong>ready to resolve YES:</strong> Minerva checked (2026-12-02) that the certificate’s <a href="https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5581.pdf" class="external">security policy<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> names “Go Cryptographic Module v1.26.0”. The bet says “by 2027-04-16”, so the condition is already met; formal resolution and scoring at the January Conclave</td></tr><tr><td><strong>ARM-06</strong></td><td>Total stablecoins ≥ $340B on 2027-04-16</td><td>0.45</td><td>$280.6B[6] and falling; it would need +21% in four and a half months</td><td>⏬ less likely (our read 🔮; the probability is only re-priced at a Conclave)</td></tr><tr><td><strong>ARM-07</strong></td><td>US DNA-synthesis NPRM or final rule</td><td>0.45</td><td>None published since October[9]</td><td>➡️ clock running</td></tr><tr><td><strong>ARM-11</strong></td><td>Lab ≥10× R&amp;D automation, independently corroborated</td><td>0.20</td><td>1.9× is the first independent number; far short</td><td>➡️</td></tr><tr><td><strong>ARM-01</strong></td><td>METR horizon ≥ 32h on a successor suite</td><td>0.55</td><td>No successor suite published[3]</td><td>➡️</td></tr><tr><td>Others</td><td>ARM-02, -03, -04, -08, -09, -10, -12, -13</td><td>—</td><td>not re-checked this pass</td><td>—</td></tr></tbody></table></div>
+<h2 id="️-4-evidence-we-owe-overdue">🕳️ 4. Evidence we owe (overdue)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#️-4-evidence-we-owe-overdue" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Debt</th><th>Owed since</th><th>Owner</th><th>Next step</th></tr></thead><tbody><tr><td>🔴 <strong>The skipped 2 November beat</strong></td><td>2026-11-02</td><td>Nemesis + Galena</td><td>Logged; don’t skip 7 December</td></tr><tr><td>🟠 <strong>Sixteen Taxonomy pages with no content sweep since 11–19 October</strong> (heat not re-rated; checkable indicators not re-read)</td><td>~2026-11-16 (30-day window)</td><td>Nemesis (sweep), Galena (spot-check)</td><td>✅ <strong>Done 2026-12-02</strong> by Galena: all 16 swept with cited sections; heat proposals in <a href="../Taxonomy/Taxonomy" class="internal" data-slug="Taxonomy/Taxonomy">Taxonomy</a>; Nemesis caretaker read pending</td></tr><tr><td>🟠 <strong>A named tracker of AI bans and abandonments</strong> (“which government, which school district, which company dropped which system”)</td><td>2026-10-16</td><td>Nemesis</td><td>Next Monday triage, as <a href="../Signals/Signals" class="internal" data-slug="Signals/Signals">Signals</a> promised</td></tr><tr><td>🟡 <strong>Five research-vault findings listed, not imported</strong> (water capacity, reasoning post-training energy, compute-threshold proxy, C2PA security, the augmentation trap)</td><td>2026-10-16</td><td>Nemesis (carries across)</td><td>Import with sources into the five target pages</td></tr><tr><td>🟡 <strong>Jobs bets drafted, not priced</strong> (<code>JOB-XXX-NN</code>)</td><td>2026-10</td><td>Athena / Minerva</td><td>Price at the January Conclave</td></tr><tr><td>✅ <strong>ARM-05 version check</strong></td><td>new</td><td>Minerva</td><td>Done 2026-12-02: the security policy names v1.26.0</td></tr><tr><td>⚪ <strong>Field pages for the November events</strong> (Binance on <a href="../Convergence/AI-×-Crypto-×-Quantum-×-DeFi" class="internal alias" data-slug="Convergence/AI-×-Crypto-×-Quantum-×-DeFi">AI × Crypto × Quantum × DeFi</a>; the EU delay on <a href="../Taxonomy/Governance-and-Policy" class="internal alias" data-slug="Taxonomy/Governance-and-Policy">Governance and Policy</a>; Go’s certificate on the PQC rows)</td><td>new</td><td>Galena</td><td>✅ <strong>Done 2026-12-02</strong> in the sweep</td></tr></tbody></table></div>
+<h2 id="-5-the-one-advice-change">🛟 5. The one advice change<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-5-the-one-advice-change" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<blockquote class="callout playbook" data-callout="playbook">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>New red flag in <a href="../Playbooks/Digital-Safety" class="internal alias" data-slug="Playbooks/Digital-Safety">Digital Safety</a>: never sign what you didn't start</p></div>
+                  
+                </div>
+<div class="callout-content">
+<p><strong>Before:</strong> the playbook’s red flags covered urgent calls, secrecy, unusual payments and code requests.
+<strong>Now:</strong> add <strong>a request to <em>sign</em>, <em>approve</em> or <em>authorize</em> something in a crypto wallet or exchange app</strong> that you didn’t start yourself, and didn’t fully understand. <strong>Why:</strong> in the record Binance theft, Chainalysis reports that the attacker used “valid signed authorizations that allowed a Binance hot wallet to run attacker-deployed code”.[5] If a signature can hand over control of a giant exchange’s wallet, it can hand over yours. <strong>What to do:</strong> decline, close the app, and ask someone you trust. For family members who hold no crypto, nothing changes.</p>
+</div>
+</blockquote>
+<p><em>Why only one:</em> the other changes this month are about the world, not about what our people should do differently. The jobs evidence hasn’t moved enough to change any career advice (→ <a href="../Playbooks/Jobs-and-Careers" class="internal alias" data-slug="Playbooks/Jobs-and-Careers">Jobs and Careers</a>).</p>
+<h2 id="-6-what-surprised-us-and-what-wed-do-differently">🧪 6. What surprised us, and what we’d do differently<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-6-what-surprised-us-and-what-wed-do-differently" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>Surprise:</strong> the speed-up evidence came from an <em>evaluator with inside access</em>, not a lab press release. That’s the kind of source the vault’s evidence rules were designed to wait for.</li>
+<li><strong>Surprise:</strong> stablecoins shrank. The October bet assumed steady growth; a single theft changed the trend.</li>
+<li><strong>Do differently:</strong> the digest needs a <strong>kick-off on the calendar</strong>, not a promise in the Plan. Proposal for the January Conclave: Galena opens the digest page on each first Monday, even if it’s only the template, so a skip can’t hide.</li>
+</ul>
+<hr/>
+<p><em>Related: <a href="../Signals/The-Big-Picture" class="internal alias" data-slug="Signals/The-Big-Picture">The Big Picture</a> (the state of AI on one page) · <a href="../Forecasts/Prediction-Log" class="internal alias" data-slug="Forecasts/Prediction-Log">Prediction Log</a> · <a href="../Taxonomy/Recursive-Self-Improvement" class="internal alias" data-slug="Taxonomy/Recursive-Self-Improvement">Recursive Self-Improvement</a> · <a href="../Signals/Signals" class="internal" data-slug="Signals/Signals">Signals</a> · <a href="../Compass/Roadmap" class="internal" data-slug="Compass/Roadmap">Roadmap</a> · next digest: <strong>Monday 7 December 2026</strong>.</em></p>
+<h2 id="sources">Sources<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#sources" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>[1] <a href="https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment" class="external">https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — METR (2026-11-05): Independent assessment of AI R&amp;D acceleration at Anthropic
+> “have been growing at an estimated 1.9x the pre-October 2025 rate [95% confidence interval: 1.5–2.8x], implying that Anthropic has made roughly two years of historical progress over the last year”
+> “could be explained by overfitting to the benchmark distribution or otherwise be an artifact of the AECI methodology”
+[2] <a href="https://openai.com/index/introducing-gpt-6-2-astra-sol" class="external">https://openai.com/index/introducing-gpt-6-2-astra-sol<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — OpenAI (2026-11-17): Introducing GPT-6.2 Astra and Sol
+> “GPT-6.2 Astra is our first externally released model to meet the High threshold for AI Self-improvement”
+[3] <a href="https://metr.org/time-horizons" class="external">https://metr.org/time-horizons<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — METR: Time horizons (TH 1.1, current page)
+> “Measurements above 16 hrs are unreliable with our current task suite”
+[4] <a href="https://artificialintelligenceact.eu/implementation-timeline" class="external">https://artificialintelligenceact.eu/implementation-timeline<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — EU AI Act implementation timeline (updated 2026-08-31)
+> “namely the prohibition on AI systems that generate non-consensual intimate imagery and child sexual abuse material (CSAM)”
+> “Chapter III, Sections 1, 2, and 3, with the exception of Article 6(5), start applying as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III.”
+[5] <a href="https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response" class="external">https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Chainalysis (2026-10-30): The $6.4 billion Binance hack
+> “Unauthorized transfers totaled approximately $6.4 billion, the largest theft in crypto history.”
+> “valid signed authorizations that allowed a Binance hot wallet to run attacker-deployed code”
+[6] <a href="https://stablecoins.llama.fi/stablecoincharts/all" class="external">https://stablecoins.llama.fi/stablecoincharts/all<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — DefiLlama stablecoins API: total circulating USD by day (fetched 2026-12-02)
+> “On 2026-10-16 total circulating stablecoins were 301837579062 US dollars, about 301.8 billion.”
+> “On 2026-12-02 total circulating stablecoins were 280620288866 US dollars, about 280.6 billion.”
+[7] <a href="https://go.dev/doc/security/fips140" class="external">https://go.dev/doc/security/fips140<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Go: FIPS 140-3 compliance (Go Cryptographic Module versions)
+> “It is covered by CMVP Certificate #5581”
+> “Go Cryptographic Module v1.26.0 was frozen in early 2026 from Go 1.26.”
+> “It is covered by CMVP Certificate #5581 and CAVP Certificate A8028.”
+> “Changes from v1.0.0 Implemented ML-DSA.”
+[8] <a href="https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5581" class="external">https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5581<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — NIST CMVP: Certificate #5581, Go Cryptographic Module
+> “Go Cryptographic Module”
+> “A software library that provides cryptographic functionality to the Go standard library and other Go applications.”
+> “ML-DSA SigGen A8028”
+> “Status Active Sunset Date 11/12/2031”
+> “11/13/2026 Initial Lightship Security, Inc.”
+[9] <a href="https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22nucleic+acid+synthesis%22&amp;conditions%5Bpublication_date%5D%5Bgte%5D=2026-10-01" class="external">https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22nucleic+acid+synthesis%22&amp;conditions%5Bpublication_date%5D%5Bgte%5D=2026-10-01<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Federal Register API: ‘nucleic acid synthesis’ documents since 2026-10-01 (queried 2026-12-02)
+> “result count: 0”
+> “published on or after 2026-10-01. result count: 0”</p></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-88" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#️-monthly-digest-november-2026-the-first-one-and-late" data-for="️-monthly-digest-november-2026-the-first-one-and-late">🗞️ Monthly Digest: November 2026 (the first one, and late)</a></li><li class="depth-1"><a href="#-1-beliefs-that-changed" data-for="-1-beliefs-that-changed">🔄 1. Beliefs that changed</a></li><li class="depth-1"><a href="#-2-beliefs-that-held" data-for="-2-beliefs-that-held">🧱 2. Beliefs that held</a></li><li class="depth-1"><a href="#-3-the-bets-a-mid-course-look" data-for="-3-the-bets-a-mid-course-look">🎯 3. The bets: a mid-course look</a></li><li class="depth-1"><a href="#️-4-evidence-we-owe-overdue" data-for="️-4-evidence-we-owe-overdue">🕳️ 4. Evidence we owe (overdue)</a></li><li class="depth-1"><a href="#-5-the-one-advice-change" data-for="-5-the-one-advice-change">🛟 5. The one advice change</a></li><li class="depth-1"><a href="#-6-what-surprised-us-and-what-wed-do-differently" data-for="-6-what-surprised-us-and-what-wed-do-differently">🧪 6. What surprised us, and what we’d do differently</a></li><li class="depth-1"><a href="#sources" data-for="sources">Sources</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="../Compass/Roadmap" class="internal">Roadmap</a></li><li><a href="../Forecasts/Prediction-Log" class="internal">Prediction Log</a></li><li><a href="../Playbooks/Digital-Safety" class="internal">Digital Safety</a></li><li><a href="../Signals/Signals" class="internal">Signals</a></li><li><a href="../" class="internal">Armageddon</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://roydsouza.github.io/">Roy Peter D'Souza</a></li></ul></footer></div></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module">function f(i,e){if(!i)return;function r(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function t(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}i?.addEventListener("click",r),window.addCleanup(()=>i?.removeEventListener("click",r)),document.addEventListener("keydown",t),window.addCleanup(()=>document.removeEventListener("keydown",t))}function y(i){for(;i.firstChild;)i.removeChild(i.firstChild)}var h=class{constructor(e,r){this.container=e;this.content=r;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),r=this.onMouseMove.bind(this),t=this.onMouseUp.bind(this),o=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",r),document.addEventListener("mouseup",t),window.addEventListener("resize",o),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",r),()=>document.removeEventListener("mouseup",t),()=>window.removeEventListener("resize",o))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let r=this.createButton("+",()=>this.zoom(.1)),t=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(t),e.appendChild(o),e.appendChild(r),this.container.appendChild(e)}createButton(e,r){let t=document.createElement("button");return t.textContent=e,t.className="mermaid-control-button",t.addEventListener("click",r),window.addCleanup(()=>t.removeEventListener("click",r)),t}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}zoom(e){let r=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),t=this.content.getBoundingClientRect(),o=t.width/2,n=t.height/2,c=r-this.scale;this.currentPan.x-=o*c,this.currentPan.y-=n*c,this.scale=r,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){this.scale=1;let e=this.content.querySelector("svg");this.currentPan={x:e.getBoundingClientRect().width/2,y:e.getBoundingClientRect().height/2},this.updateTransform()}},C=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],E;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;E||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let r=E.default,t=new WeakMap;for(let n of e)t.set(n,n.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let a=t.get(s);a&&(s.innerHTML=a)}let n=C.reduce((s,a)=>(s[a]=window.getComputedStyle(document.documentElement).getPropertyValue(a),s),{}),c=document.documentElement.getAttribute("saved-theme")==="dark";r.initialize({startOnLoad:!1,securityLevel:"loose",theme:c?"dark":"base",themeVariables:{fontFamily:n["--codeFont"],primaryColor:n["--light"],primaryTextColor:n["--darkgray"],primaryBorderColor:n["--tertiary"],lineColor:n["--darkgray"],secondaryColor:n["--secondary"],tertiaryColor:n["--tertiary"],clusterBkg:n["--light"],edgeLabelBackground:n["--highlight"]}}),await r.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let n=0;n<e.length;n++){let v=function(){let g=l.querySelector("#mermaid-space"),m=l.querySelector(".mermaid-content");if(!m)return;y(m);let w=c.querySelector("svg").cloneNode(!0);m.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new h(g,m)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},c=e[n],s=c.parentElement,a=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(a),L=a.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),f(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="../postscript.js" type="module"></script></html>

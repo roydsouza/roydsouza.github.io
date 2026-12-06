@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" width="760" height="310">
+  <defs>
+    <style>
+      .bg { fill: #0b0f1e; }
+      .header-title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 800; fill: #f8fafc; letter-spacing: 0.5px; }
+      .phase-time { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13.5px; font-weight: 700; fill: #38bdf8; }
+      .card-title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 15px; font-weight: 700; fill: #f8fafc; }
+      .card-sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13.5px; font-weight: 500; fill: #94a3b8; }
+      .badge-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13.5px; font-weight: 600; }
+    </style>
+    <linearGradient id="cardGrad1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="cardGradActive" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e2d42" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <marker id="flowArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#38bdf8" />
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect class="bg" width="760" height="310" rx="16" />
+  <rect x="2" y="2" width="756" height="306" rx="14" fill="none" stroke="#1e293b" stroke-width="2" />
+
+  <!-- Header -->
+  <text class="header-title" x="380" y="32" text-anchor="middle">45-MINUTE COMMUNITY WORKSHOP ARCHITECTURE</text>
+
+  <!-- Step 1: Context & Grounding -->
+  <g transform="translate(24, 52)">
+    <rect width="160" height="180" rx="12" fill="url(#cardGrad1)" stroke="#334155" stroke-width="1.5" />
+    <rect x="12" y="14" width="68" height="24" rx="12" fill="#0369a1" fill-opacity="0.3" />
+    <text class="phase-time" x="46" y="30" text-anchor="middle">10 MIN</text>
+    <text class="card-title" x="12" y="66">Context &amp; Basics</text>
+    <text class="card-sub" x="12" y="92">Plain English view</text>
+    <text class="card-sub" x="12" y="112">The calculator</text>
+    <text class="card-sub" x="12" y="132">analogy: what AI</text>
+    <text class="card-sub" x="12" y="152">actually does</text>
+    <rect x="12" y="158" width="136" height="2" fill="#38bdf8" opacity="0.4" />
+  </g>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="188" y1="142" x2="208" y2="142" stroke="#38bdf8" stroke-width="2" marker-end="url(#flowArrow)" />
+
+  <!-- Step 2: 3 Live Demos -->
+  <g transform="translate(214, 52)">
+    <rect width="168" height="180" rx="12" fill="url(#cardGradActive)" stroke="#0284c7" stroke-width="2" />
+    <rect x="12" y="14" width="68" height="24" rx="12" fill="#0284c7" fill-opacity="0.3" />
+    <text class="phase-time" x="46" y="30" text-anchor="middle">18 MIN</text>
+    <text class="card-title" x="12" y="66">3 Live Demos</text>
+    <text class="card-sub" x="12" y="92">1. Drafting clarity</text>
+    <text class="card-sub" x="12" y="112">2. Spotting a scam</text>
+    <text class="card-sub" x="12" y="132">3. Exploring curiosity</text>
+    <text class="card-sub" x="12" y="152">Interactive &amp; real</text>
+    <rect x="12" y="158" width="144" height="2" fill="#38bdf8" opacity="0.8" />
+  </g>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="386" y1="142" x2="406" y2="142" stroke="#38bdf8" stroke-width="2" marker-end="url(#flowArrow)" />
+
+  <!-- Step 3: Safety & Boundaries -->
+  <g transform="translate(412, 52)">
+    <rect width="160" height="180" rx="12" fill="url(#cardGrad1)" stroke="#334155" stroke-width="1.5" />
+    <rect x="12" y="14" width="68" height="24" rx="12" fill="#0369a1" fill-opacity="0.3" />
+    <text class="phase-time" x="46" y="30" text-anchor="middle">10 MIN</text>
+    <text class="card-title" x="12" y="66">Safety Rules</text>
+    <text class="card-sub" x="12" y="92">Family safe word</text>
+    <text class="card-sub" x="12" y="112">The four red flags</text>
+    <text class="card-sub" x="12" y="132">Never paste SSN,</text>
+    <text class="card-sub" x="12" y="152">medical or bank PIN</text>
+    <rect x="12" y="158" width="136" height="2" fill="#38bdf8" opacity="0.4" />
+  </g>
+
+  <!-- Connector 3 -> 4 -->
+  <line x1="576" y1="142" x2="596" y2="142" stroke="#38bdf8" stroke-width="2" marker-end="url(#flowArrow)" />
+
+  <!-- Step 4: Q&A & Takeaway -->
+  <g transform="translate(602, 52)">
+    <rect width="134" height="180" rx="12" fill="url(#cardGrad1)" stroke="#334155" stroke-width="1.5" />
+    <rect x="10" y="14" width="60" height="24" rx="12" fill="#0369a1" fill-opacity="0.3" />
+    <text class="phase-time" x="40" y="30" text-anchor="middle">7 MIN</text>
+    <text class="card-title" x="10" y="66">Q&amp;A &amp; Kit</text>
+    <text class="card-sub" x="10" y="92">Open questions</text>
+    <text class="card-sub" x="10" y="112">Handout sheet</text>
+    <text class="card-sub" x="10" y="132">Next action</text>
+    <text class="card-sub" x="10" y="152">Local practice</text>
+    <rect x="10" y="158" width="114" height="2" fill="#38bdf8" opacity="0.4" />
+  </g>
+
+  <!-- Bottom Delivery Footer Banner -->
+  <rect x="24" y="246" width="712" height="46" rx="8" fill="#131c2e" stroke="#1e293b" stroke-width="1" />
+  <text class="badge-text" x="40" y="274" fill="#38bdf8">DELIVERABLE:</text>
+  <text class="badge-text" x="156" y="274" fill="#e2e8f0">One-page take-home sheet · Family Safe Word agreement · 3 tested prompt exercises</text>
+</svg>

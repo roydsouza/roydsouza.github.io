@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Armageddon</title>
+      <link>https://roydsouza.github.io/armageddon</link>
+      <description>Last 10 notes on Armageddon</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Robotics and Embodied AI</title>
+    <link>https://roydsouza.github.io/armageddon/Taxonomy/Robotics-and-Embodied-AI</link>
+    <guid>https://roydsouza.github.io/armageddon/Taxonomy/Robotics-and-Embodied-AI</guid>
+    <description><![CDATA[ 🌌 Armageddon › 🗺️ Taxonomy Robotics and Embodied AI 🦾 AI gets a body We watch: humanoids, factory automation, self-driving, drones. ]]></description>
+    <pubDate>Sun, 06 Dec 2026 01:23:49 GMT</pubDate>
+  </item><item>
+    <title>Taxonomy</title>
+    <link>https://roydsouza.github.io/armageddon/Taxonomy/Taxonomy</link>
+    <guid>https://roydsouza.github.io/armageddon/Taxonomy/Taxonomy</guid>
+    <description><![CDATA[ 🌌 Armageddon Taxonomy The map of everything we track. Fields get added when they earn it. ]]></description>
+    <pubDate>Sun, 06 Dec 2026 01:23:49 GMT</pubDate>
+  </item><item>
+    <title>The Flip Side</title>
+    <link>https://roydsouza.github.io/armageddon/Taxonomy/The-Flip-Side</link>
+    <guid>https://roydsouza.github.io/armageddon/Taxonomy/The-Flip-Side</guid>
+    <description><![CDATA[ 🌌 Armageddon › 🗺️ Taxonomy The Flip Side Same tools, darker hands Every superpower on the Taxonomy has an evil twin. ]]></description>
+    <pubDate>Sun, 06 Dec 2026 01:23:49 GMT</pubDate>
+  </item><item>
+    <title>Work and the Economy</title>
+    <link>https://roydsouza.github.io/armageddon/Taxonomy/Work-and-the-Economy</link>
+    <guid>https://roydsouza.github.io/armageddon/Taxonomy/Work-and-the-Economy</guid>
+    <description><![CDATA[ 🌌 Armageddon › 🗺️ Taxonomy Work and the Economy 💼 Who does what, and who gets paid We watch: automation, productivity, inequality. ]]></description>
+    <pubDate>Sun, 06 Dec 2026 01:23:49 GMT</pubDate>
+  </item><item>
+    <title>New Fields Radar</title>
+    <link>https://roydsouza.github.io/armageddon/Taxonomy/New-Fields-Radar</link>
+    <guid>https://roydsouza.github.io/armageddon/Taxonomy/New-Fields-Radar</guid>
+    <description><![CDATA[ 🌌 Armageddon › 🗺️ Taxonomy New Fields Radar In brief Things that might become fields of their own, and the rules for promoting them. ]]></description>
+    <pubDate>Sun, 06 Dec 2026 01:23:49 GMT</pubDate>
+  </item><item>
+    <title>Quantum Computing</title>
+    <link>https://roydsouza.github.io/armageddon/Taxonomy/Quantum-Computing</link>
+    <guid>https://roydsouza.github.io/armageddon/Taxonomy/Quantum-Computing</guid>
+    <description><![CDATA[ 🌌 Armageddon › 🗺️ Taxonomy Quantum Computing ⚛️ A different kind of computer We watch: error correction, qubit counts, timelines to break crypto. ]]></description>
+    <pubDate>Sun, 06 Dec 2026 01:23:49 GMT</pubDate>
+  </item><item>
+    <title>Recursive Self-Improvement</title>
+    <link>https://roydsouza.github.io/armageddon/Taxonomy/Recursive-Self-Improvement</link>
+    <guid>https://roydsouza.github.io/armageddon/Taxonomy/Recursive-Self-Improvement</guid>
+    <description><![CDATA[ 🌌 Armageddon › 🗺️ Taxonomy Recursive Self-Improvement The idea in one breath If AI gets good at making better AI, each generation arrives faster than the last. ]]></description>
+    <pubDate>Sun, 06 Dec 2026 01:23:49 GMT</pubDate>
+  </item><item>
+    <title>Human Enhancement and BCI</title>
+    <link>https://roydsouza.github.io/armageddon/Taxonomy/Human-Enhancement-and-BCI</link>
+    <guid>https://roydsouza.github.io/armageddon/Taxonomy/Human-Enhancement-and-BCI</guid>
+    <description><![CDATA[ 🌌 Armageddon › 🗺️ Taxonomy Human Enhancement and BCI 🧠🔌 Plugging minds into machines We watch: brain-computer interfaces, prosthetics, cognitive tools. ]]></description>
+    <pubDate>Sun, 06 Dec 2026 01:23:49 GMT</pubDate>
+  </item><item>
+    <title>Money and Markets</title>
+    <link>https://roydsouza.github.io/armageddon/Taxonomy/Money-and-Markets</link>
+    <guid>https://roydsouza.github.io/armageddon/Taxonomy/Money-and-Markets</guid>
+    <description><![CDATA[ 🌌 Armageddon › 🗺️ Taxonomy Money and Markets 💰 Who pays for all this, and is the money real? We watch: revenues and growth of the AI pure players, funding, valuations and debt, circularity (money that round-trips between investor and investee), and the health of hosters and neoclouds. ]]></description>
+    <pubDate>Sun, 06 Dec 2026 01:23:49 GMT</pubDate>
+  </item><item>
+    <title>Chips and Interconnect</title>
+    <link>https://roydsouza.github.io/armageddon/Taxonomy/Chips-and-Interconnect</link>
+    <guid>https://roydsouza.github.io/armageddon/Taxonomy/Chips-and-Interconnect</guid>
+    <description><![CDATA[ 🌌 Armageddon › 🗺️ Taxonomy › ⚡ Compute and Energy 🔌 Chips and Interconnect (satellite) The products behind the gigawatts We watch: AI accelerators (NVIDIA, AMD, Google TPU, Amazon Trainium, Microsoft Maia, Meta MTIA, the Chinese vendors) and the interconnect that ties them together (scale-up link... ]]></description>
+    <pubDate>Sun, 06 Dec 2026 01:23:49 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
