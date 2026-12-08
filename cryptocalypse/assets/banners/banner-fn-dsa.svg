@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-labelledby="svgTitle svgDesc" style="font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <title id="svgTitle">FN-DSA (Falcon)</title>
+  <desc id="svgDesc">Compact NTRU-lattice signatures built on fast Fourier sampling</desc>
+  <defs>
+    <linearGradient id="bgBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="180" rx="14" fill="url(#bgBg)"/>
+  <rect x="1.5" y="1.5" width="1197" height="177" rx="13" fill="none" stroke="#fb7185" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="32" y="28" width="7" height="124" rx="3.5" fill="#fb7185"/>
+
+  <!-- Topic motif -->
+  <g transform="translate(1035, 30)" opacity="0.32">
+    <path d="M 0 62 Q 20 18 40 62 T 80 62 T 120 62" fill="none" stroke="#fb7185" stroke-width="2.5"/>
+    <path d="M 0 62 Q 20 106 40 62 T 80 62 T 120 62" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 3"/>
+  </g>
+
+  <rect x="58" y="28" width="270" height="26" rx="13" fill="#450a0a" stroke="#fb7185" stroke-width="1.2"/>
+  <text x="193" y="45" text-anchor="middle" fill="#fecdd3" font-size="12" font-weight="800" letter-spacing="0.6">FOUNDATIONS · POST-QUANTUM</text>
+
+  <text x="58" y="100" fill="#f8fafc" font-size="33" font-weight="800">FN-DSA (Falcon)</text>
+  <text x="58" y="136" fill="#cbd5e1" font-size="16.5" font-weight="500">Compact NTRU-lattice signatures built on fast Fourier sampling</text>
+</svg>

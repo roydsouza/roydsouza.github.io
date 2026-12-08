@@ -6,65 +6,65 @@
       <description>Last 10 notes on Cryptocalypse</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
-    <title>Timeline</title>
-    <link>https://roydsouza.github.io/cryptocalypse/Timeline</link>
-    <guid>https://roydsouza.github.io/cryptocalypse/Timeline</guid>
-    <description><![CDATA[ 🔓 Cryptocalypse › Timeline 🕰️ Timeline The long view: milestones in attacks and defences, oldest first. The stories behind them are in Stories. ]]></description>
-    <pubDate>Tue, 08 Dec 2026 21:30:49 GMT</pubDate>
-  </item><item>
     <title>The Curve Alarm</title>
     <link>https://roydsouza.github.io/cryptocalypse/The-Curve-Alarm</link>
     <guid>https://roydsouza.github.io/cryptocalypse/The-Curve-Alarm</guid>
     <description><![CDATA[ 🔓 Cryptocalypse › The Curve Alarm 🚨 The Curve Alarm: are 256-bit elliptic curves broken? A living status page about the December 2026 warnings that AI systems found a classical (non-quantum) weakness in widely used elliptic-curve cryptography. ]]></description>
-    <pubDate>Tue, 08 Dec 2026 21:30:49 GMT</pubDate>
+    <pubDate>Tue, 08 Dec 2026 21:54:21 GMT</pubDate>
   </item><item>
     <title>Threats</title>
     <link>https://roydsouza.github.io/cryptocalypse/Threats/Threats</link>
     <guid>https://roydsouza.github.io/cryptocalypse/Threats/Threats</guid>
     <description><![CDATA[ 🔓 Cryptocalypse › Threats ⚔️ Threats What could break today’s cryptography, and how close each threat is. Every claim labeled and sourced. ]]></description>
-    <pubDate>Tue, 08 Dec 2026 21:30:49 GMT</pubDate>
+    <pubDate>Tue, 08 Dec 2026 21:54:21 GMT</pubDate>
   </item><item>
-    <title>December</title>
-    <link>https://roydsouza.github.io/cryptocalypse/Stories/07-December</link>
-    <guid>https://roydsouza.github.io/cryptocalypse/Stories/07-December</guid>
-    <description><![CDATA[ 🔓 Cryptocalypse › Stories › Chapter 7 🚨 Chapter 7: December Fort Meade, Maryland. Wednesday, 2 December 2026. ]]></description>
-    <pubDate>Tue, 08 Dec 2026 21:30:49 GMT</pubDate>
-  </item><item>
-    <title>Epilogue: Changing the Locks</title>
-    <link>https://roydsouza.github.io/cryptocalypse/Stories/Epilogue---Changing-the-Locks</link>
-    <guid>https://roydsouza.github.io/cryptocalypse/Stories/Epilogue---Changing-the-Locks</guid>
-    <description><![CDATA[ 🔓 Cryptocalypse › Stories › Epilogue 🌅 Epilogue: Changing the Locks Fifty years, seven locks. A secret invented twice, once in silence. ]]></description>
-    <pubDate>Tue, 08 Dec 2026 21:30:49 GMT</pubDate>
-  </item><item>
-    <title>Stories</title>
-    <link>https://roydsouza.github.io/cryptocalypse/Stories/Stories</link>
-    <guid>https://roydsouza.github.io/cryptocalypse/Stories/Stories</guid>
-    <description><![CDATA[ 🔓 Cryptocalypse › Stories 📖 Stories: a thriller in seven locks &quot;The Magic Words are Squeamish Ossifrage.&quot; (The answer to a puzzle set in 1977. ]]></description>
-    <pubDate>Tue, 08 Dec 2026 21:30:49 GMT</pubDate>
-  </item><item>
-    <title>The Curve</title>
-    <link>https://roydsouza.github.io/cryptocalypse/Stories/03-The-Curve</link>
-    <guid>https://roydsouza.github.io/cryptocalypse/Stories/03-The-Curve</guid>
-    <description><![CDATA[ 🔓 Cryptocalypse › Stories › Chapter 3 〰️ Chapter 3: The Curve 1985. Two mathematicians, one idea, no coordination whatsoever. ]]></description>
-    <pubDate>Tue, 08 Dec 2026 21:30:49 GMT</pubDate>
-  </item><item>
-    <title>The Algorithm That Waits</title>
-    <link>https://roydsouza.github.io/cryptocalypse/Stories/04-The-Algorithm-That-Waits</link>
-    <guid>https://roydsouza.github.io/cryptocalypse/Stories/04-The-Algorithm-That-Waits</guid>
-    <description><![CDATA[ 🔓 Cryptocalypse › Stories › Chapter 4 ⚛️ Chapter 4: The Algorithm That Waits Bell Labs, New Jersey, 1994. ]]></description>
-    <pubDate>Tue, 08 Dec 2026 21:30:49 GMT</pubDate>
+    <title>Timeline</title>
+    <link>https://roydsouza.github.io/cryptocalypse/Timeline</link>
+    <guid>https://roydsouza.github.io/cryptocalypse/Timeline</guid>
+    <description><![CDATA[ 🔓 Cryptocalypse › Timeline 🕰️ Timeline The long view: milestones in attacks and defences, oldest first. The stories behind them are in Stories. ]]></description>
+    <pubDate>Tue, 08 Dec 2026 21:54:21 GMT</pubDate>
   </item><item>
     <title>The Key Under the Mat</title>
     <link>https://roydsouza.github.io/cryptocalypse/Stories/05-The-Key-Under-the-Mat</link>
     <guid>https://roydsouza.github.io/cryptocalypse/Stories/05-The-Key-Under-the-Mat</guid>
     <description><![CDATA[ 🔓 Cryptocalypse › Stories › Chapter 5 🎲 Chapter 5: The Key Under the Mat Santa Barbara, California. August 2007. ]]></description>
-    <pubDate>Tue, 08 Dec 2026 21:30:49 GMT</pubDate>
+    <pubDate>Tue, 08 Dec 2026 21:54:21 GMT</pubDate>
   </item><item>
     <title>The Contest</title>
     <link>https://roydsouza.github.io/cryptocalypse/Stories/06-The-Contest</link>
     <guid>https://roydsouza.github.io/cryptocalypse/Stories/06-The-Contest</guid>
     <description><![CDATA[ 🔓 Cryptocalypse › Stories › Chapter 6 🏁 Chapter 6: The Contest Gaithersburg, Maryland, 2016. ]]></description>
-    <pubDate>Tue, 08 Dec 2026 21:30:49 GMT</pubDate>
+    <pubDate>Tue, 08 Dec 2026 21:54:21 GMT</pubDate>
+  </item><item>
+    <title>December</title>
+    <link>https://roydsouza.github.io/cryptocalypse/Stories/07-December</link>
+    <guid>https://roydsouza.github.io/cryptocalypse/Stories/07-December</guid>
+    <description><![CDATA[ 🔓 Cryptocalypse › Stories › Chapter 7 🚨 Chapter 7: December Fort Meade, Maryland. Wednesday, 2 December 2026. ]]></description>
+    <pubDate>Tue, 08 Dec 2026 21:54:21 GMT</pubDate>
+  </item><item>
+    <title>Epilogue: Changing the Locks</title>
+    <link>https://roydsouza.github.io/cryptocalypse/Stories/Epilogue---Changing-the-Locks</link>
+    <guid>https://roydsouza.github.io/cryptocalypse/Stories/Epilogue---Changing-the-Locks</guid>
+    <description><![CDATA[ 🔓 Cryptocalypse › Stories › Epilogue 🌅 Epilogue: Changing the Locks Fifty years, seven locks. A secret invented twice, once in silence. ]]></description>
+    <pubDate>Tue, 08 Dec 2026 21:54:21 GMT</pubDate>
+  </item><item>
+    <title>Stories</title>
+    <link>https://roydsouza.github.io/cryptocalypse/Stories/Stories</link>
+    <guid>https://roydsouza.github.io/cryptocalypse/Stories/Stories</guid>
+    <description><![CDATA[ 🔓 Cryptocalypse › Stories 📖 Stories: a thriller in seven locks &quot;The Magic Words are Squeamish Ossifrage.&quot; (The answer to a puzzle set in 1977. ]]></description>
+    <pubDate>Tue, 08 Dec 2026 21:54:21 GMT</pubDate>
+  </item><item>
+    <title>The Secret Nobody Was Allowed to Tell</title>
+    <link>https://roydsouza.github.io/cryptocalypse/Stories/01-The-Secret-Nobody-Was-Allowed-to-Tell</link>
+    <guid>https://roydsouza.github.io/cryptocalypse/Stories/01-The-Secret-Nobody-Was-Allowed-to-Tell</guid>
+    <description><![CDATA[ 🔓 Cryptocalypse › Stories › Chapter 1 🕵️ Chapter 1: The Secret Nobody Was Allowed to Tell Cheltenham, England, 1973. ]]></description>
+    <pubDate>Tue, 08 Dec 2026 21:54:21 GMT</pubDate>
+  </item><item>
+    <title>Squeamish Ossifrage</title>
+    <link>https://roydsouza.github.io/cryptocalypse/Stories/02-Squeamish-Ossifrage</link>
+    <guid>https://roydsouza.github.io/cryptocalypse/Stories/02-Squeamish-Ossifrage</guid>
+    <description><![CDATA[ 🔓 Cryptocalypse › Stories › Chapter 2 🦅 Chapter 2: Squeamish Ossifrage August 1977. A magazine column. ]]></description>
+    <pubDate>Tue, 08 Dec 2026 21:54:21 GMT</pubDate>
   </item>
     </channel>
   </rss>
