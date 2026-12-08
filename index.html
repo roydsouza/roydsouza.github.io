@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Roy Peter D'Souza</title>
-  <meta name="description" content="Roy Peter D'Souza: research vaults on AI, biology, mathematics, decentralized finance, the Dhamma and the garden.">
+  <meta name="description" content="Roy Peter D'Souza: open notebooks on AI, biology, mathematics, decentralized finance, chess, the Dhamma and the garden.">
   <meta name="theme-color" content="#0b1220">
   <meta property="og:title" content="Roy Peter D'Souza">
-  <meta property="og:description" content="Research vaults on AI, biology, mathematics, decentralized finance, the Dhamma and the garden.">
+  <meta property="og:description" content="Open notebooks on AI, biology, mathematics, decentralized finance, chess, the Dhamma and the garden.">
   <meta property="og:image" content="https://roydsouza.github.io/cards/armageddon-1280.webp">
   <link rel="preload" as="image" href="cards/armageddon-640.webp" type="image/webp">
   <style>
@@ -50,7 +50,8 @@
     }
     .rule { width: 4.5rem; height: 3px; margin: 1.4rem auto 1.2rem; border-radius: 2px;
       background: linear-gradient(90deg, transparent, var(--gold), transparent); }
-    .lede { color: var(--muted); font-size: clamp(1rem, 2.4vw, 1.15rem); line-height: 1.55; max-width: 36rem; margin-inline: auto; }
+    .lede { font-family: var(--serif); font-style: italic; color: #ddd4c2; font-size: clamp(1.08rem, 2.6vw, 1.32rem);
+      line-height: 1.6; max-width: 40rem; margin-inline: auto; text-wrap: balance; }
 
     /* ── Sections ───────────────────────────────────────── */
     section { margin-bottom: clamp(2.2rem, 5vw, 3.4rem); }
@@ -123,6 +124,10 @@
     .t-rsi        { --accent: #a78bfa; }
     .t-biology    { --accent: #2dd4bf; }
     .t-collatz    { --accent: #fb923c; } .t-collatz .title { font-family: var(--mono); font-weight: 700; letter-spacing: -0.03em; }
+    .t-chess      { --accent: #67e8f9; } .t-chess .title { text-transform: uppercase; letter-spacing: 0.1em; font-weight: 900; }
+    .t-chess .chess-glyph { color: #fde68a; text-shadow: 0 0 14px rgba(251, 191, 36, 0.6); font-weight: 400; }
+    .t-chess .sheen { background: linear-gradient(90deg, #fff1b8, #8ff0ff 55%, #e9d5ff); -webkit-background-clip: text; background-clip: text; color: transparent;
+      filter: drop-shadow(0 2px 12px rgba(0, 0, 0, 0.7)); }
     .t-defi       { --accent: #4ade80; } .t-defi .title { font-family: var(--mono); font-weight: 700; }
     .t-buddhism   { --accent: #e879f9; } .t-buddhism .title,
     .t-tipitaka .title, .t-pali .title { font-family: var(--serif); font-weight: 600; letter-spacing: 0; }
@@ -148,7 +153,7 @@
     <header>
       <h1>Roy Peter D'Souza</h1>
       <div class="rule" aria-hidden="true"></div>
-      <p class="lede">Research vaults, kept in the open: where AI is taking us, the new biology, an unsolved problem, decentralized finance, the Dhamma, and the garden.</p>
+      <p class="lede">Open notebooks on the questions worth a lifetime: where AI is taking us, how biology is being rewritten, a problem no one can solve, money remade in code, the game of kings, an ancient path, and a garden to come home to.</p>
     </header>
 
     <main>
@@ -203,8 +208,23 @@
       </section>
 
       <section aria-labelledby="s-puzzles">
-        <h2 id="s-puzzles">Puzzles and protocols</h2>
+        <h2 id="s-puzzles">Games, puzzles and protocols</h2>
         <div class="grid">
+          <a class="card t-chess" href="/chess/">
+            <div class="art">
+              <picture>
+                <source type="image/webp" srcset="cards/chess-640.webp 640w, cards/chess-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 380px">
+                <img src="cards/chess-800.jpg" alt="" width="1280" height="720" loading="lazy">
+              </picture>
+              <span class="kicker">The royal game</span>
+              <span class="title"><span class="glyph chess-glyph" aria-hidden="true">♛&#xFE0E;</span><span class="sheen">Chess</span></span>
+            </div>
+            <div class="body">
+              <p>The oldest game of war, the newest game of minds: fifteen centuries of history, the legends, immortal games replayed, and lessons from first move to endgame.</p>
+              <div class="go"><b>Enter</b><span>/chess</span></div>
+            </div>
+          </a>
+
           <a class="card t-collatz" href="/collatz/">
             <div class="art">
               <picture>
