@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" role="img" aria-labelledby="t d" style="font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+<title id="t">Pollard's rho: walk until you meet your own footprints</title>
+<desc id="d">A pseudo-random walk through group elements forms a tail that leads into a loop, shaped like the Greek letter rho. The collision point where the walk first revisits an element is highlighted, giving aG plus bQ equals a-prime G plus b-prime Q, from which the secret k is solved.</desc>
+<defs>
+<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#070b14"/><stop offset="100%" stop-color="#0f172a"/></linearGradient>
+<marker id="as" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#38bdf8"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#fb7185"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#34d399"/></marker><marker id="ay" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#fbbf24"/></marker><marker id="av" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#a78bfa"/></marker><marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#94a3b8"/></marker>
+</defs>
+<rect width="1000" height="520" rx="14" fill="url(#bg)"/>
+<rect x="1.5" y="1.5" width="997" height="517" rx="13" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="500.0" y="38" text-anchor="middle" fill="#e2e8f0" font-size="22" font-weight="700">Pollard's rho: walk until you meet your own footprints</text>
+<line x1="130" y1="440" x2="200.4" y2="404.8" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#as)"/>
+<line x1="210" y1="400" x2="271.6" y2="356.0" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#as)"/>
+<line x1="280" y1="350" x2="341.6" y2="314.8" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#as)"/>
+<line x1="350" y1="310" x2="411.6" y2="283.6" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#as)"/>
+<line x1="420" y1="280" x2="462.629869119176" y2="278.1368816577224" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#as)"/>
+<line x1="468.4430330899728" y1="277.88282006559365" x2="465.78572303119586" y2="201.787416171217" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#as)"/>
+<line x1="465.42336256863535" y1="191.41077018562015" x2="508.00130974811526" y2="128.28636757792626" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#as)"/>
+<line x1="513.8073934544079" y1="119.6784944950589" x2="585.357269220781" y2="93.63646945065447" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#as)"/>
+<line x1="595.1140704616499" y1="90.0852842173266" x2="668.306254162994" y2="111.07280516729807" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#as)"/>
+<line x1="678.2870064859046" y1="113.93473984229418" x2="725.1645716591324" y2="173.93528712335294" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#as)"/>
+<line x1="731.5569669100272" y1="182.1171799344064" x2="734.2142769688041" y2="258.21258382878307" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#as)"/>
+<line x1="734.5766374313646" y1="268.5892298143799" x2="691.9986902518849" y2="331.7136324220738" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#as)"/>
+<line x1="686.1926065455922" y1="340.3215055049411" x2="614.642730779219" y2="366.3635305493455" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#as)"/>
+<line x1="604.8859295383501" y1="369.9147157826734" x2="531.693745837006" y2="348.92719483270196" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#as)"/>
+<line x1="521.7129935140954" y1="346.06526015770584" x2="474.8354283408675" y2="286.0647128766471" stroke="#fb7185" stroke-width="3.5" marker-end="url(#ar)"/>
+<circle cx="130" cy="440" r="11" fill="#0b1220" stroke="#38bdf8" stroke-width="2.5"/><circle cx="210" cy="400" r="11" fill="#0b1220" stroke="#38bdf8" stroke-width="2.5"/><circle cx="280" cy="350" r="11" fill="#0b1220" stroke="#38bdf8" stroke-width="2.5"/><circle cx="350" cy="310" r="11" fill="#0b1220" stroke="#38bdf8" stroke-width="2.5"/><circle cx="420" cy="280" r="11" fill="#0b1220" stroke="#38bdf8" stroke-width="2.5"/><circle cx="465.42336256863535" cy="191.41077018562015" r="11" fill="#0b1220" stroke="#a78bfa" stroke-width="2.5"/><circle cx="513.8073934544079" cy="119.6784944950589" r="11" fill="#0b1220" stroke="#a78bfa" stroke-width="2.5"/><circle cx="595.1140704616499" cy="90.0852842173266" r="11" fill="#0b1220" stroke="#a78bfa" stroke-width="2.5"/><circle cx="678.2870064859046" cy="113.93473984229418" r="11" fill="#0b1220" stroke="#a78bfa" stroke-width="2.5"/><circle cx="731.5569669100272" cy="182.1171799344064" r="11" fill="#0b1220" stroke="#a78bfa" stroke-width="2.5"/><circle cx="734.5766374313646" cy="268.5892298143799" r="11" fill="#0b1220" stroke="#a78bfa" stroke-width="2.5"/><circle cx="686.1926065455922" cy="340.3215055049411" r="11" fill="#0b1220" stroke="#a78bfa" stroke-width="2.5"/><circle cx="604.8859295383501" cy="369.9147157826734" r="11" fill="#0b1220" stroke="#a78bfa" stroke-width="2.5"/><circle cx="521.7129935140954" cy="346.06526015770584" r="11" fill="#0b1220" stroke="#a78bfa" stroke-width="2.5"/><circle cx="468.4430330899728" cy="277.88282006559365" r="17" fill="#fb7185" opacity="0.25"/><circle cx="468.4430330899728" cy="277.88282006559365" r="12" fill="#0b1220" stroke="#fb7185" stroke-width="3.5"/>
+<text x="130" y="475" text-anchor="middle" fill="#38bdf8" font-size="14" font-weight="400">start</text>
+<text x="260" y="470" text-anchor="middle" fill="#38bdf8" font-size="15" font-weight="400" font-style="italic">the tail</text>
+<text x="600" y="236" text-anchor="middle" fill="#a78bfa" font-size="17" font-weight="400" font-style="italic">the loop</text>
+<text x="438.4430330899728" y="243.88282006559365" text-anchor="middle" fill="#fb7185" font-size="17" font-weight="700">collision!</text>
+<rect x="640" y="392" width="330" height="80" rx="10" fill="#1a0f14" stroke="#fb7185" stroke-width="2"/>
+<text x="805" y="422" text-anchor="middle" fill="#fb7185" font-size="17" font-weight="700" font-family="'SF Mono', Menlo, Consolas, monospace">aG + bQ = a′G + b′Q</text>
+<text x="805" y="450" text-anchor="middle" fill="#e2e8f0" font-size="15" font-weight="400" font-family="'SF Mono', Menlo, Consolas, monospace">⇒ k = (a − a′) / (b′ − b) mod n</text>
+<rect x="40" y="70" width="360" height="150" rx="10" fill="#111827" stroke="#334155" stroke-width="2"/>
+<text x="60" y="100" text-anchor="start" fill="#e2e8f0" font-size="14" font-weight="400">Each step is fixed by the current point:</text>
+<text x="60" y="128" text-anchor="start" fill="#94a3b8" font-size="14" font-weight="400">• x in first third → add G</text>
+<text x="60" y="152" text-anchor="start" fill="#94a3b8" font-size="14" font-weight="400">• second third → add Q</text>
+<text x="60" y="176" text-anchor="start" fill="#94a3b8" font-size="14" font-weight="400">• last third → double</text>
+<text x="60" y="204" text-anchor="start" fill="#fbbf24" font-size="14" font-weight="400">Every point is aG + bQ with known a, b.</text>
+<text x="500.0" y="508" text-anchor="middle" fill="#94a3b8" font-size="13" font-weight="400">A finite group forces a repeat after about √n steps (birthday paradox); the path's shape is the Greek letter ρ.</text>
+
+</svg>

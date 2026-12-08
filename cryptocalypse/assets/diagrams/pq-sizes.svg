@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 566" width="1100" height="566" role="img" aria-labelledby="t d" style="font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+<title id="t">How big is post-quantum? Bytes per exchange or signature</title>
+<desc id="d">Log-scale bar chart of public key plus ciphertext or signature sizes in bytes: X25519 64; ECDSA P-256 129; ML-KEM-768 2,272; ML-DSA-44 3,732; Falcon-512 about 1,563; HQC-1 6,674; SLH-DSA-128s 7,888; FrodoKEM-640 19,336; Classic McEliece 348864 261,216.</desc>
+<defs>
+<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#070b14"/><stop offset="100%" stop-color="#0f172a"/></linearGradient>
+<marker id="as" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#38bdf8"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#fb7185"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#34d399"/></marker><marker id="ay" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#fbbf24"/></marker><marker id="av" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#a78bfa"/></marker><marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#94a3b8"/></marker>
+</defs>
+<rect width="1100" height="566" rx="14" fill="url(#bg)"/>
+<rect x="1.5" y="1.5" width="1097" height="563" rx="13" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="550.0" y="38" text-anchor="middle" fill="#e2e8f0" font-size="22" font-weight="700">How big is post-quantum? Bytes per exchange or signature</text>
+<line x1="340.0" y1="70" x2="340.0" y2="476" stroke="#334155" stroke-dasharray="3 5"/><text x="340.0" y="491" text-anchor="middle" fill="#94a3b8" font-size="13" font-weight="400">10 B</text>
+<line x1="472.0" y1="70" x2="472.0" y2="476" stroke="#334155" stroke-dasharray="3 5"/><text x="472.0" y="491" text-anchor="middle" fill="#94a3b8" font-size="13" font-weight="400">100 B</text>
+<line x1="604.0" y1="70" x2="604.0" y2="476" stroke="#334155" stroke-dasharray="3 5"/><text x="604.0" y="491" text-anchor="middle" fill="#94a3b8" font-size="13" font-weight="400">1 KB</text>
+<line x1="736.0" y1="70" x2="736.0" y2="476" stroke="#334155" stroke-dasharray="3 5"/><text x="736.0" y="491" text-anchor="middle" fill="#94a3b8" font-size="13" font-weight="400">10 KB</text>
+<line x1="868.0" y1="70" x2="868.0" y2="476" stroke="#334155" stroke-dasharray="3 5"/><text x="868.0" y="491" text-anchor="middle" fill="#94a3b8" font-size="13" font-weight="400">100 KB</text>
+<line x1="1000.0" y1="70" x2="1000.0" y2="476" stroke="#334155" stroke-dasharray="3 5"/><text x="1000.0" y="491" text-anchor="middle" fill="#94a3b8" font-size="13" font-weight="400">1 MB</text>
+<text x="326" y="102" text-anchor="end" fill="#e2e8f0" font-size="14" font-weight="400">X25519 (key + share)</text>
+<rect x="340" y="86" width="106.4" height="24" rx="5" fill="#94a3b8" opacity="0.85"/><text x="454.4157565658731" y="103" text-anchor="start" fill="#94a3b8" font-size="13" font-weight="400" font-family="'SF Mono', Menlo, Consolas, monospace">64 B</text>
+<text x="326" y="146" text-anchor="end" fill="#e2e8f0" font-size="14" font-weight="400">ECDSA P-256 (key + sig)</text>
+<rect x="340" y="130" width="146.6" height="24" rx="5" fill="#94a3b8" opacity="0.85"/><text x="494.59784175950085" y="147" text-anchor="start" fill="#94a3b8" font-size="13" font-weight="400" font-family="'SF Mono', Menlo, Consolas, monospace">129 B</text>
+<text x="326" y="190" text-anchor="end" fill="#e2e8f0" font-size="14" font-weight="400">ML-KEM-768 (ek + ct)</text>
+<rect x="340" y="174" width="311.0" height="24" rx="5" fill="#38bdf8" opacity="0.85"/><text x="659.0458991691455" y="191" text-anchor="start" fill="#38bdf8" font-size="13" font-weight="400" font-family="'SF Mono', Menlo, Consolas, monospace">2,272 B</text>
+<text x="326" y="234" text-anchor="end" fill="#e2e8f0" font-size="14" font-weight="400">ML-DSA-44 (pk + sig)</text>
+<rect x="340" y="218" width="339.5" height="24" rx="5" fill="#38bdf8" opacity="0.85"/><text x="687.496295829829" y="235" text-anchor="start" fill="#38bdf8" font-size="13" font-weight="400" font-family="'SF Mono', Menlo, Consolas, monospace">3,732 B</text>
+<text x="326" y="278" text-anchor="end" fill="#e2e8f0" font-size="14" font-weight="400">Falcon-512 (pk + sig)</text>
+<rect x="340" y="262" width="289.6" height="24" rx="5" fill="#38bdf8" opacity="0.85"/><text x="637.6025850985327" y="279" text-anchor="start" fill="#38bdf8" font-size="13" font-weight="400" font-family="'SF Mono', Menlo, Consolas, monospace">1,563 B</text>
+<text x="326" y="322" text-anchor="end" fill="#e2e8f0" font-size="14" font-weight="400">HQC-1 (ek + ct)</text>
+<rect x="340" y="306" width="372.8" height="24" rx="5" fill="#34d399" opacity="0.85"/><text x="720.8189787060782" y="323" text-anchor="start" fill="#34d399" font-size="13" font-weight="400" font-family="'SF Mono', Menlo, Consolas, monospace">6,674 B</text>
+<text x="326" y="366" text-anchor="end" fill="#e2e8f0" font-size="14" font-weight="400">SLH-DSA-128s (pk + sig)</text>
+<rect x="340" y="350" width="382.4" height="24" rx="5" fill="#fbbf24" opacity="0.85"/><text x="730.3996310551763" y="367" text-anchor="start" fill="#fbbf24" font-size="13" font-weight="400" font-family="'SF Mono', Menlo, Consolas, monospace">7,888 B</text>
+<text x="326" y="410" text-anchor="end" fill="#e2e8f0" font-size="14" font-weight="400">FrodoKEM-640 (pk + ct)</text>
+<rect x="340" y="394" width="433.8" height="24" rx="5" fill="#a78bfa" opacity="0.85"/><text x="781.8003961367464" y="411" text-anchor="start" fill="#a78bfa" font-size="13" font-weight="400" font-family="'SF Mono', Menlo, Consolas, monospace">19,336 B</text>
+<text x="326" y="454" text-anchor="end" fill="#e2e8f0" font-size="14" font-weight="400">Classic McEliece 348864 (pk + ct)</text>
+<rect x="340" y="438" width="583.0" height="24" rx="5" fill="#fb7185" opacity="0.85"/><text x="931.043970276151" y="455" text-anchor="start" fill="#fb7185" font-size="13" font-weight="400" font-family="'SF Mono', Menlo, Consolas, monospace">261,216 B</text>
+<text x="550.0" y="548" text-anchor="middle" fill="#94a3b8" font-size="13" font-weight="400">Bytes on the wire for one key exchange or one signature with its public key. Log scale: each gridline is 10×.</text>
+
+</svg>

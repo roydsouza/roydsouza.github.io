@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" role="img" aria-labelledby="t d" style="font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+<title id="t">The generic discrete-log trade-off for a 256-bit curve</title>
+<desc id="d">Chart of online work per key against one-time precomputation. Pollard's rho costs 2 to the 128 per key with no precomputation. Bernstein-Lange precomputation reduces online cost to 2 to the 85 but needs about 2 to the 171 operations, in a physically impossible region. The 2026 fear is 2 to the 85 per key without that precomputation, which no generic attack can achieve.</desc>
+<defs>
+<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#070b14"/><stop offset="100%" stop-color="#0f172a"/></linearGradient>
+<marker id="as" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#38bdf8"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#fb7185"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#34d399"/></marker><marker id="ay" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#fbbf24"/></marker><marker id="av" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#a78bfa"/></marker><marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#94a3b8"/></marker>
+</defs>
+<rect width="1000" height="520" rx="14" fill="url(#bg)"/>
+<rect x="1.5" y="1.5" width="997" height="517" rx="13" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="500.0" y="38" text-anchor="middle" fill="#e2e8f0" font-size="22" font-weight="700">The generic discrete-log trade-off for a 256-bit curve</text>
+<line x1="120" y1="430" x2="930" y2="430" stroke="#94a3b8" stroke-width="2"/><line x1="120" y1="430" x2="120" y2="80" stroke="#94a3b8" stroke-width="2"/>
+<text x="235.71428571428572" y="452" text-anchor="middle" fill="#94a3b8" font-size="13" font-weight="400">2^80</text>
+<text x="351.42857142857144" y="452" text-anchor="middle" fill="#94a3b8" font-size="13" font-weight="400">2^100</text>
+<text x="467.1428571428571" y="452" text-anchor="middle" fill="#94a3b8" font-size="13" font-weight="400">2^120</text>
+<text x="582.8571428571429" y="452" text-anchor="middle" fill="#94a3b8" font-size="13" font-weight="400">2^140</text>
+<text x="698.5714285714286" y="452" text-anchor="middle" fill="#94a3b8" font-size="13" font-weight="400">2^160</text>
+<text x="814.2857142857142" y="452" text-anchor="middle" fill="#94a3b8" font-size="13" font-weight="400">2^180</text>
+<text x="930.0" y="452" text-anchor="middle" fill="#94a3b8" font-size="13" font-weight="400">2^200</text>
+<text x="108" y="435.0" text-anchor="end" fill="#94a3b8" font-size="13" font-weight="400">2^60</text>
+<text x="108" y="347.5" text-anchor="end" fill="#94a3b8" font-size="13" font-weight="400">2^80</text>
+<text x="108" y="260.0" text-anchor="end" fill="#94a3b8" font-size="13" font-weight="400">2^100</text>
+<text x="108" y="172.5" text-anchor="end" fill="#94a3b8" font-size="13" font-weight="400">2^120</text>
+<text x="108" y="85.0" text-anchor="end" fill="#94a3b8" font-size="13" font-weight="400">2^140</text>
+<text x="525.0" y="480" text-anchor="middle" fill="#94a3b8" font-size="15" font-weight="400">one-time precomputation (operations) →</text>
+<text x="38" y="255.0" fill="#94a3b8" font-size="15" text-anchor="middle" transform="rotate(-90 38 255.0)">online work per key →</text>
+<polyline points="762.2,320.6 756.4,316.2 750.6,311.9 744.9,307.5 739.1,303.1 733.3,298.8 727.5,294.4 721.7,290.0 715.9,285.6 710.1,281.2 704.4,276.9 698.6,272.5 692.8,268.1 687.0,263.8 681.2,259.4 675.4,255.0 669.6,250.6 663.9,246.2 658.1,241.9 652.3,237.5 646.5,233.1 640.7,228.8 634.9,224.4 629.1,220.0 623.4,215.6 617.6,211.2 611.8,206.9 606.0,202.5 600.2,198.1 594.4,193.7 588.6,189.4 582.9,185.0 577.1,180.6 571.3,176.2 565.5,171.9 559.7,167.5 553.9,163.1 548.1,158.8 542.4,154.4 536.6,150.0 530.8,145.6 525.0,141.2 519.2,136.9 513.4,132.5" fill="none" stroke="#38bdf8" stroke-width="4"/>
+<circle cx="513.4285714285714" cy="132.5" r="9" fill="#38bdf8"/><text x="529.4285714285714" y="137.5" text-anchor="start" fill="#38bdf8" font-size="14" font-weight="400">Pollard's rho: 2^128 per key, no precomputation needed</text>
+<circle cx="762.2142857142857" cy="320.625" r="9" fill="#fbbf24"/><text x="748.2142857142857" y="374.625" text-anchor="end" fill="#fbbf24" font-size="14" font-weight="400">Bernstein–Lange: 2^85 per key after 2^171 precomputation</text>
+<rect x="756.4285714285714" y="80" width="173.57142857142856" height="350" fill="#fb7185" opacity="0.08"/><text x="843.2142857142858" y="104" text-anchor="middle" fill="#fb7185" font-size="13" font-weight="400">physically impossible</text>
+<circle cx="235.71428571428572" cy="320.625" r="11" fill="none" stroke="#fb7185" stroke-width="3.5" stroke-dasharray="4 3"/><text x="253.71428571428572" y="306.625" text-anchor="start" fill="#fb7185" font-size="14" font-weight="700">the 2026 fear: 2^85 per key</text>
+<text x="253.71428571428572" y="326.625" text-anchor="start" fill="#fb7185" font-size="13" font-weight="400">WITHOUT the giant precomputation</text>
+<text x="253.71428571428572" y="346.625" text-anchor="start" fill="#94a3b8" font-size="13" font-weight="400">→ cannot be generic; must exploit curve structure</text>
+<text x="500.0" y="506" text-anchor="middle" fill="#94a3b8" font-size="13" font-weight="400">Generic attacks obey S·T² ≥ n (Corrigan-Gibbs–Kogan 2018). The blue line is that limit for a 256-bit curve.</text>
+
+</svg>

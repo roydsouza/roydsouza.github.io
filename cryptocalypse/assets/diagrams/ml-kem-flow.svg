@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470" role="img" aria-labelledby="t d" style="font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+<title id="t">ML-KEM: agree on a secret in one round trip</title>
+<desc id="d">Alice runs KeyGen and sends her encapsulation key, 1,184 bytes for ML-KEM-768. Bob runs Encaps to produce a shared secret K and a 1,088-byte ciphertext, which he sends back. Alice runs Decaps, which cancels the noise with her secret and re-encrypts to check, recovering the same 32-byte K. Both then use K with AES or ChaCha20.</desc>
+<defs>
+<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#070b14"/><stop offset="100%" stop-color="#0f172a"/></linearGradient>
+<marker id="as" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#38bdf8"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#fb7185"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#34d399"/></marker><marker id="ay" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#fbbf24"/></marker><marker id="av" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#a78bfa"/></marker><marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#94a3b8"/></marker>
+</defs>
+<rect width="1000" height="470" rx="14" fill="url(#bg)"/>
+<rect x="1.5" y="1.5" width="997" height="467" rx="13" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="500.0" y="38" text-anchor="middle" fill="#e2e8f0" font-size="22" font-weight="700">ML-KEM: agree on a secret in one round trip</text>
+<rect x="40" y="70" width="260" height="340" rx="10" fill="#111827" stroke="#38bdf8" stroke-width="2"/>
+<text x="170" y="102" text-anchor="middle" fill="#38bdf8" font-size="19" font-weight="700">Alice</text>
+<rect x="700" y="70" width="260" height="340" rx="10" fill="#111827" stroke="#a78bfa" stroke-width="2"/>
+<text x="830" y="102" text-anchor="middle" fill="#a78bfa" font-size="19" font-weight="700">Bob</text>
+<rect x="60" y="125" width="220" height="70" rx="10" fill="#0b1626" stroke="#38bdf8" stroke-width="2"/>
+<text x="170" y="153" text-anchor="middle" fill="#e2e8f0" font-size="16" font-weight="700" font-family="'SF Mono', Menlo, Consolas, monospace">KeyGen()</text>
+<text x="170" y="178" text-anchor="middle" fill="#fbbf24" font-size="14" font-weight="400" font-family="'SF Mono', Menlo, Consolas, monospace">t = A·s + e</text>
+<line x1="290" y1="160" x2="712" y2="160" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#as)"/>
+<text x="500" y="145" text-anchor="middle" fill="#38bdf8" font-size="14" font-weight="400">encapsulation key  (1,184 B)</text>
+<rect x="720" y="195" width="220" height="85" rx="10" fill="#140f22" stroke="#a78bfa" stroke-width="2"/>
+<text x="830" y="223" text-anchor="middle" fill="#e2e8f0" font-size="16" font-weight="700" font-family="'SF Mono', Menlo, Consolas, monospace">Encaps(ek)</text>
+<text x="830" y="247" text-anchor="middle" fill="#94a3b8" font-size="13" font-weight="400">random K + noisy</text>
+<text x="830" y="267" text-anchor="middle" fill="#94a3b8" font-size="13" font-weight="400">ciphertext c</text>
+<line x1="710" y1="300" x2="288" y2="300" stroke="#a78bfa" stroke-width="2.5" marker-end="url(#av)"/>
+<text x="500" y="288" text-anchor="middle" fill="#a78bfa" font-size="14" font-weight="400">ciphertext  (1,088 B)</text>
+<rect x="60" y="265" width="220" height="85" rx="10" fill="#0b1626" stroke="#38bdf8" stroke-width="2"/>
+<text x="170" y="293" text-anchor="middle" fill="#e2e8f0" font-size="16" font-weight="700" font-family="'SF Mono', Menlo, Consolas, monospace">Decaps(dk, c)</text>
+<text x="170" y="317" text-anchor="middle" fill="#94a3b8" font-size="13" font-weight="400">s cancels the noise;</text>
+<text x="170" y="337" text-anchor="middle" fill="#94a3b8" font-size="13" font-weight="400">re-encrypt and check</text>
+<rect x="110" y="365" width="120" height="32" rx="16" fill="#34d399"/><text x="170" y="387" text-anchor="middle" fill="#0b1220" font-size="15" font-weight="700">K (32 B)</text>
+<rect x="770" y="365" width="120" height="32" rx="16" fill="#34d399"/><text x="830" y="387" text-anchor="middle" fill="#0b1220" font-size="15" font-weight="700">K (32 B)</text>
+<text x="500" y="386" text-anchor="middle" fill="#34d399" font-size="14" font-weight="400">same secret → AES-GCM / ChaCha20</text>
+<text x="500.0" y="444" text-anchor="middle" fill="#94a3b8" font-size="13" font-weight="400">Sizes for ML-KEM-768. In TLS it travels as X25519MLKEM768: both secrets are combined, so an attacker must break both.</text>
+
+</svg>
