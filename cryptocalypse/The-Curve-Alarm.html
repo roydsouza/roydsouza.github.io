@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><title>The Curve Alarm</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Cryptocalypse"/><meta property="og:title" content="The Curve Alarm"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="The Curve Alarm"/><meta name="twitter:description" content="🔓 Cryptocalypse › The Curve Alarm 🚨 The Curve Alarm: are 256-bit elliptic curves broken? A living status page about the December 2026 warnings that AI systems found a classical (non-quantum) weakness in widely used elliptic-curve cryptography."/><meta property="og:description" content="🔓 Cryptocalypse › The Curve Alarm 🚨 The Curve Alarm: are 256-bit elliptic curves broken? A living status page about the December 2026 warnings that AI systems found a classical (non-quantum) weakness in widely used elliptic-curve cryptography."/><meta property="og:image:alt" content="🔓 Cryptocalypse › The Curve Alarm 🚨 The Curve Alarm: are 256-bit elliptic curves broken? A living status page about the December 2026 warnings that AI systems found a classical (non-quantum) weakness in widely used elliptic-curve cryptography."/><meta property="og:image" content="https://roydsouza.github.io/cryptocalypse/static/og-image.png"/><meta property="og:image:url" content="https://roydsouza.github.io/cryptocalypse/static/og-image.png"/><meta name="twitter:image" content="https://roydsouza.github.io/cryptocalypse/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="roydsouza.github.io/cryptocalypse"/><meta property="og:url" content="https://roydsouza.github.io/cryptocalypse/The-Curve-Alarm"/><meta property="twitter:url" content="https://roydsouza.github.io/cryptocalypse/The-Curve-Alarm"/><link rel="icon" href="./static/icon.png"/><meta name="description" content="🔓 Cryptocalypse › The Curve Alarm 🚨 The Curve Alarm: are 256-bit elliptic curves broken? A living status page about the December 2026 warnings that AI systems found a classical (non-quantum) weakness in widely used elliptic-curve cryptography."/><meta name="generator" content="Quartz"/><link href="./index.css" rel="stylesheet" type="text/css" spa-preserve/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  padding: 2rem;
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiL1VzZXJzL3Jkcy9yZXBvcy9naXRodWIuY29tL3JveWRzb3V6YS92YXVsdC1zaXRlcy9xdWFydHovY29tcG9uZW50cy9zdHlsZXMiLCJzb3VyY2VzIjpbIm1lcm1haWQuaW5saW5lLnNjc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTtFQUNBOztBQUdGO0VBQ0U7OztBQUtGO0VBQ0U7RUFDQTs7O0FBSUo7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7O0FBR0Y7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTs7QUFHRjtFQUNFO0VBQ0E7O0FBSUo7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFOztBQUdGO0VBQ0U7O0FBSUY7RUFDRTtFQUNBO0VBQ0EiLCJzb3VyY2VzQ29udGVudCI6WyIuZXhwYW5kLWJ1dHRvbiB7XG4gIHBvc2l0aW9uOiBhYnNvbHV0ZTtcbiAgZGlzcGxheTogZmxleDtcbiAgZmxvYXQ6IHJpZ2h0O1xuICBwYWRkaW5nOiAwLjRyZW07XG4gIG1hcmdpbjogMC4zcmVtO1xuICByaWdodDogMDsgLy8gTk9URTogcmlnaHQgd2lsbCBiZSBzZXQgaW4gbWVybWFpZC5pbmxpbmUudHNcbiAgY29sb3I6IHZhcigtLWdyYXkpO1xuICBib3JkZXItY29sb3I6IHZhcigtLWRhcmspO1xuICBiYWNrZ3JvdW5kLWNvbG9yOiB2YXIoLS1saWdodCk7XG4gIGJvcmRlcjogMXB4IHNvbGlkO1xuICBib3JkZXItcmFkaXVzOiA1cHg7XG4gIG9wYWNpdHk6IDA7XG4gIHRyYW5zaXRpb246IDAuMnM7XG5cbiAgJiA+IHN2ZyB7XG4gICAgZmlsbDogdmFyKC0tbGlnaHQpO1xuICAgIGZpbHRlcjogY29udHJhc3QoMC4zKTtcbiAgfVxuXG4gICY6aG92ZXIge1xuICAgIGN1cnNvcjogcG9pbnRlcjtcbiAgICBib3JkZXItY29sb3I6IHZhcigtLXNlY29uZGFyeSk7XG4gIH1cblxuICAmOmZvY3VzIHtcbiAgICBvdXRsaW5lOiAwO1xuICB9XG59XG5cbnByZSB7XG4gICY6aG92ZXIgPiAuZXhwYW5kLWJ1dHRvbiB7XG4gICAgb3BhY2l0eTogMTtcbiAgICB0cmFuc2l0aW9uOiAwLjJzO1xuICB9XG59XG5cbiNtZXJtYWlkLWNvbnRhaW5lciB7XG4gIHBvc2l0aW9uOiBmaXhlZDtcbiAgY29udGFpbjogbGF5b3V0O1xuICB6LWluZGV4OiA5OTk7XG4gIGxlZnQ6IDA7XG4gIHRvcDogMDtcbiAgd2lkdGg6IDEwMHZ3O1xuICBoZWlnaHQ6IDEwMHZoO1xuICBvdmVyZmxvdzogaGlkZGVuO1xuICBkaXNwbGF5OiBub25lO1xuICBiYWNrZHJvcC1maWx0ZXI6IGJsdXIoNHB4KTtcbiAgYmFja2dyb3VuZDogcmdiYSgwLCAwLCAwLCAwLjUpO1xuXG4gICYuYWN0aXZlIHtcbiAgICBkaXNwbGF5OiBpbmxpbmUtYmxvY2s7XG4gIH1cblxuICAmID4gI21lcm1haWQtc3BhY2Uge1xuICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgYmFja2dyb3VuZC1jb2xvcjogdmFyKC0tbGlnaHQpO1xuICAgIGJvcmRlci1yYWRpdXM6IDVweDtcbiAgICBwb3NpdGlvbjogZml4ZWQ7XG4gICAgdG9wOiA1MCU7XG4gICAgbGVmdDogNTAlO1xuICAgIHRyYW5zZm9ybTogdHJhbnNsYXRlKC01MCUsIC01MCUpO1xuICAgIGhlaWdodDogODB2aDtcbiAgICB3aWR0aDogODB2dztcbiAgICBvdmVyZmxvdzogaGlkZGVuO1xuXG4gICAgJiA+IC5tZXJtYWlkLWNvbnRlbnQge1xuICAgICAgcGFkZGluZzogMnJlbTtcbiAgICAgIHBvc2l0aW9uOiByZWxhdGl2ZTtcbiAgICAgIHRyYW5zZm9ybS1vcmlnaW46IDAgMDtcbiAgICAgIHRyYW5zaXRpb246IHRyYW5zZm9ybSAwLjFzIGVhc2U7XG4gICAgICBvdmVyZmxvdzogdmlzaWJsZTtcbiAgICAgIG1pbi1oZWlnaHQ6IDIwMHB4O1xuICAgICAgbWluLXdpZHRoOiAyMDBweDtcblxuICAgICAgcHJlIHtcbiAgICAgICAgbWFyZ2luOiAwO1xuICAgICAgICBib3JkZXI6IG5vbmU7XG4gICAgICB9XG5cbiAgICAgIHN2ZyB7XG4gICAgICAgIG1heC13aWR0aDogbm9uZTtcbiAgICAgICAgaGVpZ2h0OiBhdXRvO1xuICAgICAgfVxuICAgIH1cblxuICAgICYgPiAubWVybWFpZC1jb250cm9scyB7XG4gICAgICBwb3NpdGlvbjogYWJzb2x1dGU7XG4gICAgICBib3R0b206IDIwcHg7XG4gICAgICByaWdodDogMjBweDtcbiAgICAgIGRpc3BsYXk6IGZsZXg7XG4gICAgICBnYXA6IDhweDtcbiAgICAgIHBhZGRpbmc6IDhweDtcbiAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0KTtcbiAgICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICBib3JkZXItcmFkaXVzOiA2cHg7XG4gICAgICBib3gtc2hhZG93OiAwIDJweCA0cHggcmdiYSgwLCAwLCAwLCAwLjEpO1xuICAgICAgei1pbmRleDogMjtcblxuICAgICAgLm1lcm1haWQtY29udHJvbC1idXR0b24ge1xuICAgICAgICBkaXNwbGF5OiBmbGV4O1xuICAgICAgICBhbGlnbi1pdGVtczogY2VudGVyO1xuICAgICAgICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjtcbiAgICAgICAgd2lkdGg6IDMycHg7XG4gICAgICAgIGhlaWdodDogMzJweDtcbiAgICAgICAgcGFkZGluZzogMDtcbiAgICAgICAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHQpO1xuICAgICAgICBjb2xvcjogdmFyKC0tZGFyayk7XG4gICAgICAgIGJvcmRlci1yYWRpdXM6IDRweDtcbiAgICAgICAgY3Vyc29yOiBwb2ludGVyO1xuICAgICAgICBmb250LXNpemU6IDE2cHg7XG4gICAgICAgIGZvbnQtZmFtaWx5OiB2YXIoLS1ib2R5Rm9udCk7XG4gICAgICAgIHRyYW5zaXRpb246IGFsbCAwLjJzIGVhc2U7XG5cbiAgICAgICAgJjpob3ZlciB7XG4gICAgICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgICAgfVxuXG4gICAgICAgICY6YWN0aXZlIHtcbiAgICAgICAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZVkoMXB4KTtcbiAgICAgICAgfVxuXG4gICAgICAgIC8vIFN0eWxlIHRoZSByZXNldCBidXR0b24gZGlmZmVyZW50bHlcbiAgICAgICAgJjpudGgtY2hpbGQoMikge1xuICAgICAgICAgIHdpZHRoOiBhdXRvO1xuICAgICAgICAgIHBhZGRpbmc6IDAgMTJweDtcbiAgICAgICAgICBmb250LXNpemU6IDE0cHg7XG4gICAgICAgIH1cbiAgICAgIH1cbiAgICB9XG4gIH1cbn1cbiJdfQ== */</style><script src="./prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch("./static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://roydsouza.github.io/cryptocalypse/index.xml"/></head><body data-slug="The-Curve-Alarm"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href=".">Cryptocalypse</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-45"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-45" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="./">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>The Curve Alarm</a></div></nav><h1 class="article-title">The Curve Alarm</h1><p show-comma="true" class="content-meta"><time datetime="2026-12-08T20:47:26.858Z">Dec 08, 2026</time><span>23 min read</span></p><ul class="tags"><li><a href="./tags/cryptocalypse" class="internal tag-link">cryptocalypse</a></li><li><a href="./tags/status" class="internal tag-link">status</a></li><li><a href="./tags/elliptic-curves" class="internal tag-link">elliptic-curves</a></li><li><a href="./tags/p-256" class="internal tag-link">p-256</a></li><li><a href="./tags/curve25519" class="internal tag-link">curve25519</a></li><li><a href="./tags/ai-cryptanalysis" class="internal tag-link">ai-cryptanalysis</a></li><li><a href="./tags/nsa" class="internal tag-link">nsa</a></li><li><a href="./tags/nist" class="internal tag-link">nist</a></li></ul></div></div><article class="popover-hint"><p>🔓 <a href="./" class="internal alias" data-slug="index">Cryptocalypse</a> › The Curve Alarm</p>
+<h1 id="-the-curve-alarm-are-256-bit-elliptic-curves-broken">🚨 The Curve Alarm: are 256-bit elliptic curves broken?<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-the-curve-alarm-are-256-bit-elliptic-curves-broken" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<p><em>A living status page about the December 2026 warnings that AI systems found a classical (non-quantum) weakness in widely used elliptic-curve cryptography. Last checked <strong>2026-12-08</strong>. Every claim carries a label: <strong>Confirmed</strong>, <strong>Reported</strong>, <strong>Rumor</strong> or <strong>Debunked</strong> (see the <a href="./" class="internal alias" data-slug="index">dashboard</a>).</em></p>
+<blockquote class="callout abstract" data-callout="abstract">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>The one-minute version </p></div>
+                  
+                </div>
+<div class="callout-content">
+<ul>
+<li><strong>Confirmed:</strong> On <strong>2026-12-02</strong>, the NSA told national security systems to move to post-quantum cryptography <strong>immediately</strong>. It cited discoveries that “Frontier SI companies” had disclosed to the U.S. government. NIST followed on <strong>2026-12-03</strong>: a “more aggressive deprecation timeline” is coming. On <strong>2026-12-05</strong>, <strong>Anthropic and OpenAI</strong> said their researchers had separately found <strong>mathematical</strong> weaknesses in some deployed cryptography. They said the weaknesses don’t affect NIST’s post-quantum standards and pose no immediate public threat.</li>
+<li><strong>Not named by anyone official:</strong> the algorithm, the curve, or the method. Nobody has published an attack or recovered a real key in public.</li>
+<li><strong>What the clues point at (Reported / expert reading):</strong> <strong>256-bit elliptic curves</strong>: P-256, Curve25519 (X25519, Ed25519) and, most experts infer, secp256k1 (Bitcoin and Ethereum). The NSA’s inventory list leaves out every curve except <strong>P-384 and P-521</strong>, and still accepts <strong>RSA-3072</strong> and <strong>P-384</strong> as stopgaps. Chrome will stop trusting P-256 certificate-authority keys on <strong>2027-03-15</strong>.</li>
+<li><strong>The leading theory (Rumor, labeled as speculation by its author):</strong> the cryptographer <strong>Alfred Menezes</strong> suggests AI found a practical <strong>cube-root</strong> algorithm (about n^(1/3)) for the elliptic-curve discrete-logarithm problem over prime fields. That would cut a 256-bit curve from about <strong>2^128</strong> work to about <strong>2^85</strong>: “feasible, but barely”. P-384 would fall to about <strong>2^128</strong>, still out of reach.</li>
+<li><strong>Bottom line for a defender:</strong> move key exchange to hybrid post-quantum (X25519MLKEM768) now. Plan signatures on ML-DSA, or RSA-3072 or P-384 as a bridge. Don’t panic-switch anything off before its replacement works. Nobody is decrypting your grocery list this week. A very rich adversary might be able to afford one very valuable key.</li>
+</ul>
+</div>
+</blockquote>
+<hr/>
+<h2 id="1-️-what-happened-day-by-day">1. 🕰️ What happened, day by day<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#1-️-what-happened-day-by-day" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th style="text-align:left;">Date (2026)</th><th style="text-align:left;">What</th><th style="text-align:left;">Label</th><th style="text-align:left;">Source</th></tr></thead><tbody><tr><td style="text-align:left;">Nov 29–30</td><td style="text-align:left;">Rumours swirl. <strong>Anthropic</strong> publishes theoretical papers on <strong>lattice</strong> cryptography: a <em>quantum</em>, quasi-polynomial attack on certain structured module-lattice problems, “dramatically slower” than existing methods at real key sizes. The independent Cryptography Incident Review Group (CIRG) says there is no short-term danger. <strong>This is a separate story from the curve alarm.</strong></td><td style="text-align:left;">Confirmed</td><td style="text-align:left;">Anthropic thread and CIRG statement, via <a href="https://www.lesswrong.com/posts/E8xAPWLcsemKeenMm/ai-makes-breakthroughs-in-cryptography" class="external">LessWrong roundup<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td></tr><tr><td style="text-align:left;">Nov 30</td><td style="text-align:left;"><em>The Information</em>: OpenAI’s chief research officer, Mark Chen, told researchers to stop using its AI on maths that might break cryptography (factoring, discrete logs, lattice problems, Boolean satisfiability) and to “tread carefully”.</td><td style="text-align:left;">Reported</td><td style="text-align:left;">via <a href="https://www.int08h.com/post/how-cooked-are-your-keys/" class="external">int08h<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td></tr><tr><td style="text-align:left;">Dec 1</td><td style="text-align:left;">The NSA advisory <em>Immediate Actions to Push Toward Post-Quantum</em> (PP-26-4956) is dated the day before its press release.</td><td style="text-align:left;">Reported (quoted by Nick Rogers; the PDF wouldn’t open for us)</td><td style="text-align:left;"><a href="https://deadneurons.substack.com/p/interpreting-the-nsa-advisory" class="external">Dead Neurons<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td></tr><tr><td style="text-align:left;">Dec 2</td><td style="text-align:left;"><strong>NSA</strong> press release and advisory <em>Immediate Actions to Push Toward Post-Quantum</em>: accelerate to PQC now. “Frontier SI companies” made “recent discoveries that impact the security of some cryptographic systems currently in use.”</td><td style="text-align:left;">Confirmed</td><td style="text-align:left;"><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" class="external">NSA press release<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td></tr><tr><td style="text-align:left;">Dec 2</td><td style="text-align:left;"><strong>ONCD, NSA and CISA</strong> joint statement: the advances “do not present an immediate and widespread threat”. No algorithm, curve or lab is named.</td><td style="text-align:left;">Confirmed</td><td style="text-align:left;"><a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities" class="external">CISA joint statement<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td></tr><tr><td style="text-align:left;">Dec 2</td><td style="text-align:left;">Industry joint statement urging migration to post-quantum cryptography. The live page lists <strong>Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle</strong>. Some early copies listed eight signatories, or SpaceX in place of Meta. Cloudflare’s CEO: “Do not ignore this. Do not underestimate it.”</td><td style="text-align:left;">Confirmed (live page)</td><td style="text-align:left;"><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" class="external">Anthropic: joint statement<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> · <a href="https://www.lesswrong.com/posts/E8xAPWLcsemKeenMm/ai-makes-breakthroughs-in-cryptography" class="external">LessWrong roundup<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td></tr><tr><td style="text-align:left;">Dec 2</td><td style="text-align:left;"><strong>Filippo Valsorda</strong> reads the advisory as a “get off 256-bit elliptic curves” advisory.</td><td style="text-align:left;">Confirmed (his post)</td><td style="text-align:left;"><a href="https://words.filippo.io/nsa-advisory/" class="external">words.filippo.io<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td></tr><tr><td style="text-align:left;">Dec 3</td><td style="text-align:left;"><strong>NIST</strong> says it is confident in its post-quantum standards and will “soon release a revised and more aggressive deprecation timeline”. No dates yet.</td><td style="text-align:left;">Confirmed</td><td style="text-align:left;"><a href="https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security" class="external">NIST statement<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td></tr><tr><td style="text-align:left;">Dec 3</td><td style="text-align:left;"><strong>Chrome</strong> will stop trusting <strong>certificate-authority keys using ECDSA P-256</strong> (an affected intermediate included) from <strong>2027-03-15</strong>, with a full-page warning. It urges servers to move off P-256 and onto X25519MLKEM768. <strong>Mozilla</strong> will prefer X25519MLKEM768 and, where hybrid isn’t available, promote <strong>P-384</strong> above X25519 and P-256. It says P-384 and RSA-4096 are not believed to be at immediate risk. <strong>Cloudflare</strong> pulls its full post-quantum migration forward from 2029 to <strong>2027</strong>.</td><td style="text-align:left;">Confirmed (vendor posts)</td><td style="text-align:left;"><a href="https://blog.google/security/keeping-https-connections-safe-in-chrome" class="external">Google<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> · <a href="https://blog.mozilla.org/en/mozilla/post-quantum-transition" class="external">Mozilla<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> · <a href="https://blog.cloudflare.com/project-quantum-leap" class="external">Cloudflare<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td></tr><tr><td style="text-align:left;">Dec 3</td><td style="text-align:left;"><strong>OpenSSH</strong> changes <code>ssh-keygen</code>’s default for new keys from <strong>Ed25519 to ECDSA P-384</strong>: a vote of no confidence in Curve25519 too, not just P-256.</td><td style="text-align:left;">Confirmed (commit 5b63da2)</td><td style="text-align:left;"><a href="https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8" class="external">GitHub<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td></tr><tr><td style="text-align:left;">Dec 3</td><td style="text-align:left;">The UK’s <strong>NCSC</strong> independently confirms a new threat to algorithms “currently in use”, separate from Anthropic’s lattice papers. It names no algorithm, and leaves the UK’s deadline (priority systems by 2030) unchanged.</td><td style="text-align:left;">Reported (The Record)</td><td style="text-align:left;"><a href="https://therecord.media/uk-cryptography-cyber-encryption" class="external">The Record<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td></tr><tr><td style="text-align:left;">Dec 3</td><td style="text-align:left;"><strong>Let’s Encrypt</strong> accelerates ML-DSA Merkle Tree Certificates (aiming at early February 2027) and asks clients to request larger keys by default.</td><td style="text-align:left;">Confirmed</td><td style="text-align:left;"><a href="https://letsencrypt.org/2026/12/03/crypto-algorithms" class="external">Let’s Encrypt<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td></tr><tr><td style="text-align:left;">Dec 3</td><td style="text-align:left;">NBC: an anonymous source names both <strong>P-256 and Curve25519</strong>.</td><td style="text-align:left;">Reported; the claim is Rumor</td><td style="text-align:left;">via <a href="https://www.int08h.com/post/how-cooked-are-your-keys/" class="external">int08h<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td></tr><tr><td style="text-align:left;">Dec 3–5</td><td style="text-align:left;">More than 1,200 Bitcoin wallets dormant for 7+ years move about <strong>28,000 BTC</strong>, about 9,000 of it Satoshi-era, many out of old P2PK addresses (which show the public key) into SegWit addresses (which show only its hash). No evidence of theft.</td><td style="text-align:left;">Reported (Bloomberg via PYMNTS; CoinDesk)</td><td style="text-align:left;"><a href="https://www.pymnts.com/cryptocurrency/2026/dormant-bitcoin-wallets-move-1-2-billion-amid-security-woes/" class="external">PYMNTS<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> · <a href="https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years" class="external">CoinDesk<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td></tr><tr><td style="text-align:left;">Dec 4</td><td style="text-align:left;"><strong>Microsoft Edge</strong> will reject chains containing a P-256 CA key by <strong>2027-03-15</strong>, WebView2 apps included. The Windows Trusted Root Program will remove P-256 root trust on <strong>2027-02-23</strong>.</td><td style="text-align:left;">Confirmed</td><td style="text-align:left;"><a href="https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge" class="external">Edge blog<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> · <a href="https://github.com/TrustedRootProgram/Program-Requirements/blob/main/Announcements.md" class="external">Trusted Root Program<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td></tr><tr><td style="text-align:left;">Dec 3</td><td style="text-align:left;">The <em>FT</em> and <em>The Information</em> report that the NSA alarm was triggered by <strong>non-public</strong> findings at <strong>OpenAI and Anthropic</strong>, distinct from the lattice papers. Two people cited by the <em>FT</em> say <strong>RSA-2048 was not compromised</strong>.</td><td style="text-align:left;">Reported</td><td style="text-align:left;"><a href="https://www.lesswrong.com/posts/E8xAPWLcsemKeenMm/ai-makes-breakthroughs-in-cryptography" class="external">LessWrong roundup<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>, citing the FT</td></tr><tr><td style="text-align:left;">Dec 4</td><td style="text-align:left;"><strong>Alfred Menezes</strong> posts his cube-root theory, and that the NSA may have known since 2015.</td><td style="text-align:left;">Confirmed (his post); the theory is a Rumor</td><td style="text-align:left;"><a href="https://www.linkedin.com/posts/alfredmenezes_the-recent-nsa-statements-prioritize-the-share-7534562437266681856-ojvW/" class="external">LinkedIn, Part 1<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td></tr><tr><td style="text-align:left;">Dec 4</td><td style="text-align:left;"><strong>Bruce Schneier</strong> adds that a reliable source told him P-256 “was broken”. The source is unnamed.</td><td style="text-align:left;">Reported (his post); the claim is a Rumor</td><td style="text-align:left;">via <a href="https://postquantum.com/security-pqc/256-bit-elliptic-curves-broken/" class="external">PostQuantum.com<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td></tr><tr><td style="text-align:left;">Dec 4</td><td style="text-align:left;"><strong>Bitcoin</strong> falls as much as 6.8% to $50,039. Standard Chartered cuts its year-end forecast, citing “AI risk”.</td><td style="text-align:left;">Reported (Bloomberg)</td><td style="text-align:left;">via <a href="https://postquantum.com/security-pqc/256-bit-elliptic-curves-broken/" class="external">PostQuantum.com<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td></tr><tr><td style="text-align:left;">Dec 5</td><td style="text-align:left;"><strong>Anthropic and OpenAI joint statement:</strong> separate discoveries of <strong>mathematical</strong> weaknesses while testing unreleased models, reported to government. Methods and timelines are not published. They are unrelated to the lattice papers. “These findings do not affect NIST’s post-quantum standards.” Both move their own migration to <strong>H1 2027</strong>, critical systems sooner.</td><td style="text-align:left;">Confirmed</td><td style="text-align:left;"><a href="https://www.anthropic.com/news/joint-statement-cryptography" class="external">Anthropic: joint statement<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td></tr><tr><td style="text-align:left;">Dec 5</td><td style="text-align:left;">The <em>New York Times</em> reports that the NSA asked the labs to <strong>pause</strong> cryptography research and keep further work in small teams. Sources say the weakness needs no quantum computer and hits “a weaker version of E.C.C.”</td><td style="text-align:left;">Reported</td><td style="text-align:left;"><a href="https://tech.yahoo.com/cybersecurity/articles/report-ai-labs-found-non-145228278.html" class="external">Yahoo Tech, summarising the NYT<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td></tr><tr><td style="text-align:left;">Dec 6</td><td style="text-align:left;"><strong>Menezes, Part 2:</strong> if the attack needs a one-time precomputation per curve, a well-funded adversary might already have been reading P-256 and Curve25519 traffic. “(Yikes!)” He stresses that all of it is speculation.</td><td style="text-align:left;">Confirmed (his post); content Rumor</td><td style="text-align:left;"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7535460309851942913/" class="external">LinkedIn, Part 2<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td></tr><tr><td style="text-align:left;">Dec 6</td><td style="text-align:left;"><strong>Reuters:</strong> the NSA is weighing restrictions on AI-assisted cryptanalysis (clearances, early access, mandatory disclosure). Google, OpenAI and Anthropic have reportedly suspended AI cryptography research at its request.</td><td style="text-align:left;">Reported (unnamed sources)</td><td style="text-align:left;">Reuters, via US News</td></tr><tr><td style="text-align:left;">Dec 6–7</td><td style="text-align:left;">An individual IETF Internet-Draft proposes deprecating ES256, ES256K and Ed25519, and the P-256, secp256k1, Ed25519 and X25519 registrations, in JOSE/COSE (web tokens and signatures). <strong>It is a proposal with no IETF endorsement.</strong></td><td style="text-align:left;">Confirmed (draft status)</td><td style="text-align:left;"><a href="https://datatracker.ietf.org/doc/draft-jones-jose-update-alg-recommendations/00" class="external">draft-jones-jose-update-alg-recommendations-00<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td></tr><tr><td style="text-align:left;">Dec 7</td><td style="text-align:left;"><strong>Marin Ivezić</strong> (PostQuantum.com) says he now believes 256-bit curves are broken “in the sense cryptographers use the word”. Private sources tell him a lab expects <strong>six months or more</strong> to demonstrate it.</td><td style="text-align:left;">Reported (his post); his sources are Rumor</td><td style="text-align:left;"><a href="https://postquantum.com/security-pqc/256-bit-elliptic-curves-broken/" class="external">PostQuantum.com<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td></tr><tr><td style="text-align:left;">Dec 8</td><td style="text-align:left;"><strong>Still unpublished:</strong> the method, the affected curve, and NIST’s new timeline.</td><td style="text-align:left;">Confirmed (absence checked 2026-12-08)</td><td style="text-align:left;">NIST and NSA pages, rechecked</td></tr></tbody></table></div>
+<hr/>
+<h2 id="2--the-assumed-break-in-plain-terms-and-in-maths">2. 🧮 The assumed break, in plain terms and in maths<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#2--the-assumed-break-in-plain-terms-and-in-maths" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<blockquote class="callout warning" data-callout="warning">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>Everything in this section is <strong>inference</strong>. No lab or agency has described the attack. This is the most popular <em>theory</em>, set out so you can judge it.</p></div>
+                  
+                </div>
+</blockquote>
+<h3 id="what-128-bit-security-means">What “128-bit security” means<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#what-128-bit-security-means" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>An elliptic-curve key is a secret number <em>k</em>. Your public key is the point <em>k·G</em> on the curve. Recovering <em>k</em> from <em>k·G</em> is the <strong>elliptic-curve discrete logarithm problem (ECDLP)</strong>. For a well-chosen curve with about <em>n</em> points, the best known general attack, <strong>Pollard’s rho</strong>, takes about √n steps. A 256-bit curve has n ≈ 2^256, so the attack takes about <strong>2^128</strong> steps. That’s the “128-bit security” label. 2^128 is a number so large that if every atom in your body were a computer, you’d still be waiting.</p>
+<h3 id="the-theory-a-cube-root-attack">The theory: a cube-root attack<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#the-theory-a-cube-root-attack" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th style="text-align:left;"></th><th style="text-align:left;">Generic attack (Pollard rho)</th><th style="text-align:left;">Hypothetical new attack</th></tr></thead><tbody><tr><td style="text-align:left;">Work</td><td style="text-align:left;">≈ √n = n^(1/2)</td><td style="text-align:left;">≈ n^(1/3)</td></tr><tr><td style="text-align:left;">256-bit curve</td><td style="text-align:left;">≈ 2^128</td><td style="text-align:left;">≈ <strong>2^85</strong></td></tr><tr><td style="text-align:left;">What that means</td><td style="text-align:left;">out of reach of all computing on Earth, forever</td><td style="text-align:left;"><strong>feasible, but barely</strong>: nation-state budget, one key at a time</td></tr></tbody></table></div>
+<p>Menezes argues the NSA’s choices fit this exactly. The agency drops 256-bit curves (2^85, breakable by a well-funded adversary) but keeps <strong>P-384</strong>: n^(1/3) ≈ 2^128, still out of reach. And RSA is untouched, because this would be an elliptic-curve attack.</p>
+<h3 id="where-would-such-an-attack-come-from-speculation">Where would such an attack come from? (Speculation)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#where-would-such-an-attack-come-from-speculation" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Cube-root algorithms already exist, on paper.</strong> In 2012, Daniel Bernstein and Tanja Lange showed that an n^(1/3) attack is possible <em>if</em> you first do an enormous one-time precomputation for the curve, about <strong>2^171</strong> operations for P-256. That’s why nobody runs it. Theory (the Corrigan-Gibbs–Kogan bounds) says any <em>generic</em> attack must trade time against stored “advice”: roughly, advice × time² ≥ n.</li>
+<li><strong>So a practical n^(1/3) attack would have to be non-generic.</strong> It would exploit the <em>structure</em> of elliptic curves over prime fields, not just treat them as abstract groups. Candidates people mention include <strong>index calculus</strong>, the technique that breaks ordinary finite-field discrete logs in sub-exponential time. For elliptic curves it has always failed, because nobody can find a good “factor base” of small points. Others mention <strong>summation polynomials</strong> (Semaev, 2004), an index-calculus approach that works on some curves over extension fields but has never been made to work over prime fields. <strong>Whether AI found a way to make one of these work, or something new entirely, is unknown.</strong></li>
+<li><strong>The “70 or 80 bits” question.</strong> The figure most experts use is <strong>2^85</strong> (the cube root of 2^256). An <strong>80</strong>-bit figure circulated in one second-hand report. PostQuantum.com points out the arithmetic doesn’t match the cube root. A <strong>70</strong>-bit figure is what a rumored “$25 million per key” would actually buy at today’s GPU prices. If that rumor were true, the attack would have to be better than n^(1/3), or share work across keys. <strong>Treat 2^85 as the working estimate, and 2^70 to 2^80 as unconfirmed.</strong> Nick Rogers (<em>Dead Neurons</em>, 2026-12-04) brackets the attack between <strong>2^64 and 2^85</strong> by working backwards from what the NSA and Chrome did. His 2^64 floor is simply p^(1/4) applied to a 256-bit curve, and it would leave P-384 at only about 96 bits, which is hard to square with the NSA still accepting P-384. His own best guess is n^(1/3), the same as Menezes’s.</li>
+<li><strong>Pairing-friendly curves</strong> (BN254, BLS12-381, used in some blockchains and zero-knowledge systems) were named in the NSA’s inventory list. Menezes notes faster attacks on pairings are another possibility, and offers no opinion on whether they exist.</li>
+</ul>
+<h3 id="the-disturbing-possibility-pay-once-break-everyone">The disturbing possibility: pay once, break everyone<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#the-disturbing-possibility-pay-once-break-everyone" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>Index calculus has a particular shape, and it’s an unpleasant one. Nearly all the work is a <strong>one-time precomputation for the group</strong>: collecting relations among a “factor base” of small elements, then solving one enormous linear system. After that, each individual discrete log is <strong>cheap</strong>.</p>
+<p>We’ve seen this film before. In 2015 the <strong>Logjam</strong> team (Adrian et al., “Imperfect Forward Secrecy”) showed that after about <strong>a week of precomputation</strong> for a 512-bit Diffie-Hellman group, they could break individual connections in <strong>about a minute</strong>. Because millions of servers shared the same few groups, one precomputation unlocked them all. The paper also estimated that a nation-state could afford the same for the most common 1024-bit groups, and suggested this might explain some of the NSA’s decryption capabilities described in the Snowden documents.</p>
+<p>Now apply that to curves. The whole world shares a handful of them: <strong>P-256, Curve25519, secp256k1</strong>. If the new attack is an index-calculus-style method, the “per key” prices below are the wrong way to think about it. <strong>One well-funded attacker could pay once and then read keys across the board</strong>, including recorded traffic from years ago. That is Menezes’s “(Yikes!)” scenario. 🟡 Whether the attack works this way is <strong>unknown</strong>.</p>
+<h3 id="what-it-would-take-to-break-one-key-rough-estimates">What it would take to break one key: rough estimates<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#what-it-would-take-to-break-one-key-rough-estimates" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th style="text-align:left;">Curve</th><th style="text-align:left;">Used in</th><th style="text-align:left;">Generic (√n)</th><th style="text-align:left;">If n^(1/3)</th><th style="text-align:left;">Rough cost of one key at n^(1/3)</th></tr></thead><tbody><tr><td style="text-align:left;"><strong>P-256</strong> (secp256r1)</td><td style="text-align:left;">TLS certificates, passkeys, many HSMs</td><td style="text-align:left;">2^127.8</td><td style="text-align:left;"><strong>2^85.3</strong></td><td style="text-align:left;">see below</td></tr><tr><td style="text-align:left;"><strong>Curve25519</strong> (X25519, Ed25519)</td><td style="text-align:left;">TLS key exchange, Signal, SSH, WireGuard</td><td style="text-align:left;">2^125.8</td><td style="text-align:left;"><strong>2^84.0</strong></td><td style="text-align:left;">about the same</td></tr><tr><td style="text-align:left;"><strong>secp256k1</strong></td><td style="text-align:left;">Bitcoin, Ethereum</td><td style="text-align:left;">2^127.8</td><td style="text-align:left;"><strong>2^85.3</strong></td><td style="text-align:left;">about the same</td></tr><tr><td style="text-align:left;"><strong>BN254 / BLS12-381</strong></td><td style="text-align:left;">pairings, zero-knowledge proofs</td><td style="text-align:left;">2^126.8 / 2^127.3</td><td style="text-align:left;"><strong>2^84.7 / 2^85.0</strong></td><td style="text-align:left;">about the same, if the attack applies</td></tr><tr><td style="text-align:left;"><strong>P-384</strong></td><td style="text-align:left;">CNSA, the NSA’s stopgap</td><td style="text-align:left;">2^191.8</td><td style="text-align:left;"><strong>2^128.0</strong></td><td style="text-align:left;">out of reach</td></tr><tr><td style="text-align:left;"><strong>P-521</strong></td><td style="text-align:left;">high-assurance</td><td style="text-align:left;">2^260.3</td><td style="text-align:left;"><strong>2^173.7</strong></td><td style="text-align:left;">out of reach</td></tr></tbody></table></div>
+<p><em>How these numbers were worked out: rho ≈ √(πn/4); the n^(1/3) column is simply bits ÷ 3. Both ignore constants, memory and engineering, which could move the answer by a factor of a thousand either way.</em></p>
+<p><strong>What does 2^85 cost?</strong> That’s about 3.9 × 10^25 curve operations.</p>
+<ul>
+<li><strong>On rented GPUs:</strong> at roughly 5 billion curve operations per second per GPU, one key takes about <strong>250 million GPU-years</strong>. That’s $860 billion by Ledger CTO Charles Guillemet’s estimate.</li>
+<li><strong>On purpose-built chips:</strong> Guillemet estimates <strong>$1.5–15 billion</strong> in electricity per key, before designing and building the chips.</li>
+<li><strong>Using Bitcoin mining as the yardstick:</strong> NYU’s Benedikt Bünz put it at <strong>$12 million or more</strong>, but that counts a hash as one operation, and a curve operation costs 100 to 1,000 times more.</li>
+<li><strong>A rumored figure:</strong> an NSA-briefing account relayed through Godel Terminal claims <strong>$25 million or less</strong>. It’s second-hand, with arithmetic that doesn’t add up, so treat it as <strong>Rumor</strong>.</li>
+</ul>
+<p><strong>The honest summary:</strong> at 2^85 an attack would be <em>expensive but not unthinkable</em> for a major state, for <em>a few very valuable keys</em>: a certificate authority’s root, a government’s signing key, a whale’s Bitcoin. It wouldn’t be for everyone’s traffic. <strong>The exception:</strong> if the attack works like Bernstein–Lange, with one huge precomputation per curve and cheap individual keys afterwards, then every key on that curve would be exposed once the precomputation is done. That is Menezes’s “Yikes!” scenario, and nobody outside the briefings knows which kind it is.</p>
+<hr/>
+<h2 id="3-️-what-still-stands">3. 🛡️ What still stands<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#3-️-what-still-stands" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th style="text-align:left;">Algorithm</th><th style="text-align:left;">Security level as designed</th><th style="text-align:left;">After the hypothesised attack</th><th style="text-align:left;">Official status</th><th style="text-align:left;">Label</th></tr></thead><tbody><tr><td style="text-align:left;"><strong>ML-KEM, ML-DSA</strong> (post-quantum lattices)</td><td style="text-align:left;">128–256</td><td style="text-align:left;">unchanged</td><td style="text-align:left;">NIST “remains confident”; the labs say unaffected</td><td style="text-align:left;">Confirmed (NIST statement)</td></tr><tr><td style="text-align:left;"><strong>SLH-DSA, LMS/XMSS</strong> (hash-based)</td><td style="text-align:left;">128–256</td><td style="text-align:left;">unchanged</td><td style="text-align:left;">not implicated</td><td style="text-align:left;">Reported</td></tr><tr><td style="text-align:left;"><strong>AES, SHA-2, SHA-3</strong> (symmetric)</td><td style="text-align:left;">128–256</td><td style="text-align:left;">unchanged</td><td style="text-align:left;">not implicated</td><td style="text-align:left;">Reported</td></tr><tr><td style="text-align:left;"><strong>RSA-3072</strong></td><td style="text-align:left;">128</td><td style="text-align:left;">unchanged</td><td style="text-align:left;">the NSA’s stopgap for roots</td><td style="text-align:left;">Confirmed (advisory, via Valsorda)</td></tr><tr><td style="text-align:left;"><strong>RSA-2048</strong></td><td style="text-align:left;">112</td><td style="text-align:left;">unchanged</td><td style="text-align:left;">FT sources say not compromised; NSA allows it for legacy cases</td><td style="text-align:left;">Reported</td></tr><tr><td style="text-align:left;"><strong>P-384</strong></td><td style="text-align:left;">192</td><td style="text-align:left;">≈ 128 if the n^(1/3) theory holds</td><td style="text-align:left;">the NSA’s stopgap for roots</td><td style="text-align:left;">Confirmed that it’s allowed; the margin is a Rumor</td></tr><tr><td style="text-align:left;"><strong>P-521</strong></td><td style="text-align:left;">256</td><td style="text-align:left;">≈ 174 if the theory holds</td><td style="text-align:left;">CNSA 1.0 approved</td><td style="text-align:left;">Confirmed that it’s allowed</td></tr><tr><td style="text-align:left;"><strong>P-256, Curve25519, Ed25519, secp256k1</strong></td><td style="text-align:left;">128</td><td style="text-align:left;">≈ <strong>85</strong> if the theory holds</td><td style="text-align:left;">excluded by the NSA’s inventory list; Chrome distrusts P-256 CA keys from 2027-03-15</td><td style="text-align:left;">Excluded: Confirmed. Broken: Rumor</td></tr></tbody></table></div>
+<blockquote class="callout warning" data-callout="warning">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p> <strong>Don't confuse a stopgap with a proof.</strong> P-384 and RSA are <em>interim</em> choices based on agencies' and vendors' risk assessments. Nobody has shown the unpublished attack can't reach them. The &quot;192&quot; and &quot;256&quot; ratings for P-384 and P-521 are NIST's pre-discovery baselines (SP 800-57); the &quot;≈128&quot; and &quot;≈174&quot; figures are arithmetic on a rumour, not measurements.</p></div>
+                  
+                </div>
+<div class="callout-content">
+<p><strong>Messaging apps:</strong> Signal (PQXDH and the SPQR triple ratchet) and Apple iMessage (PQ3) protect message <em>confidentiality</em> with hybrid post-quantum keys. Their published designs still use elliptic curves for <em>authentication</em>: discrete-log mutual authentication in PQXDH, P-256 ECDSA signatures in PQ3. Nothing suggests either app has been compromised, but a curve break would matter for the authentication side.</p>
+</div>
+</blockquote>
+<blockquote class="callout warning" data-callout="warning">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p> <strong>A post-quantum footnote: no family is a sure bunker.</strong> Classic McEliece (code-based, from 1978) was long the field's safest-looking key exchange. In 2026 it took two theoretical hits. Ghoshal, Ishai, Jain and Sun (ePrint 2026/1630, August) found a classical quasipolynomial way to tell its public keys from random, for every NIST parameter set. Stephen Weis of Anthropic (ePrint 2026/1984, September–October) then estimated heuristic key recovery at 2^89–2^98 bit operations, or 2^117–2^128 under McEliece's own memory-cost model. That's below every NIST category it claimed (category 1 is about 2^143). Neither attack is practical, and neither has been tested at full size. ✅ (the papers)</p></div>
+                  
+                </div>
+</blockquote>
+<blockquote class="callout note" data-callout="note">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>Everything classical still falls to a big enough <strong>quantum</strong> computer (Shor's algorithm), whatever happens with AI. The curve alarm just moved the clock. RSA-3072 and P-384 are <strong>bridges</strong>, not destinations.</p></div>
+                  
+                </div>
+</blockquote>
+<hr/>
+<h2 id="4-️-who-thinks-what-do-the-experts-agree-with-menezes">4. 🗣️ Who thinks what: do the experts agree with Menezes?<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#4-️-who-thinks-what-do-the-experts-agree-with-menezes" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="mostly-agree-that-256-bit-curves-are-weakened">Mostly agree that 256-bit curves are weakened<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#mostly-agree-that-256-bit-curves-are-weakened" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th style="text-align:left;">Who</th><th style="text-align:left;">Role</th><th style="text-align:left;">What they said</th><th style="text-align:left;">Date</th></tr></thead><tbody><tr><td style="text-align:left;"><strong>Alfred Menezes</strong></td><td style="text-align:left;">University of Waterloo; co-author of the <em>Handbook of Applied Cryptography</em></td><td style="text-align:left;">A practical n^(1/3) ECDLP algorithm fits the guidance. P-256 ≈ 2^85, P-384 ≈ 2^128. The NSA may have known in 2015. All self-labeled speculation.</td><td style="text-align:left;">2026-12-04, 12-06</td></tr><tr><td style="text-align:left;"><strong>Filippo Valsorda</strong></td><td style="text-align:left;">cryptography engineer, formerly Go security lead</td><td style="text-align:left;">256-bit curves are “likely broken or significantly weaker than we thought”. RSA and P-384 are fine as stopgaps. ML-KEM and ML-DSA are fine.</td><td style="text-align:left;">2026-12-02</td></tr><tr><td style="text-align:left;"><strong>Zulfikar Ramzan</strong></td><td style="text-align:left;">former CTO of RSA</td><td style="text-align:left;">Suspects “substantially more efficient algorithms for attacking elliptic curve cryptography”. RSA appears less affected.</td><td style="text-align:left;">early Dec 2026</td></tr><tr><td style="text-align:left;"><strong>Bruce Schneier</strong></td><td style="text-align:left;">security technologist</td><td style="text-align:left;">”I just heard from a reliable source that ECC P-256 was broken.” By his own framing that’s second-hand. He expects current parameters to be significantly weakened, not operational systems exposed, and says that matches cryptographers’ collective hunches.</td><td style="text-align:left;">2026-12-03 (edited)</td></tr><tr><td style="text-align:left;"><strong>Soatok</strong></td><td style="text-align:left;">security blogger</td><td style="text-align:left;">His own reading of the advisory: “As of this week, NSA places P-256 below 2048-bit RSA”. Historically P-256 ranked <em>above</em> RSA-2048. He also says Valsorda’s conclusion “is not a consensus opinion”.</td><td style="text-align:left;">2026-12-02, updated 12-04</td></tr><tr><td style="text-align:left;"><strong>Neil Madden</strong></td><td style="text-align:left;">applied cryptographer</td><td style="text-align:left;"><em>If</em> the n^(1/3) theory holds, move ECC to 384 bits or more rather than rush to pure PQ: “don’t throw the elliptic curve baby out with the bath water”. He proposes a falsification test: solve a Certicom challenge.</td><td style="text-align:left;">2026-12-04</td></tr><tr><td style="text-align:left;"><strong>Marin Ivezić</strong></td><td style="text-align:left;">PostQuantum.com</td><td style="text-align:left;">Believes 256-bit curves are broken in the technical sense. A demonstration is probably six months or more away.</td><td style="text-align:left;">2026-12-07</td></tr><tr><td style="text-align:left;"><strong>Nadim Kobeissi</strong></td><td style="text-align:left;">applied cryptographer</td><td style="text-align:left;">Curves at the 128-bit level are “partially weakened without being broken outright”. Migrate within two to three years. Calling them “broken” is irresponsible. <em>(He agrees on the facts and disagrees on the word. On 2026-12-02 he also argued that the NSA leaving out P-256, which it dropped a decade ago, is weak evidence of a new break on its own, per int08h’s roundup.)</em></td><td style="text-align:left;">2026-12-04, 12-05</td></tr><tr><td style="text-align:left;"><strong>Nick Rogers</strong></td><td style="text-align:left;"><em>Dead Neurons</em> newsletter (tech and economics; not a cryptographer)</td><td style="text-align:left;">The NSA and Chrome lists divide neatly at ~256-bit discrete-log groups. That brackets the attack at 2^64–2^85, with n^(1/3) his best guess. He also notes that over 99% of affected web certificates expire before 15 March anyway.</td><td style="text-align:left;">2026-12-04</td></tr><tr><td style="text-align:left;"><strong>Stuart (int08h)</strong></td><td style="text-align:left;">engineer, “Yes, P-256 is probably cooked”</td><td style="text-align:left;">P-256 “probably offers significantly less than the 128 bits”. The key question is what the attack needs besides a public key: a pile of signatures, a giant precomputed table, or nothing at all.</td><td style="text-align:left;">2026-12-04</td></tr><tr><td style="text-align:left;"><strong>Mozilla</strong></td><td style="text-align:left;">Firefox</td><td style="text-align:left;">A “widely deployed asymmetric cryptosystem could now be within reach of well-resourced state actors”. Mozilla wasn’t briefed and is acting anyway.</td><td style="text-align:left;">2026-12-03</td></tr><tr><td style="text-align:left;"><strong>Matt Huang</strong></td><td style="text-align:left;">Paradigm, says he was briefed</td><td style="text-align:left;">New theoretical attacks, classical, on more than one curve. No imminent danger. The 3-to-12-month timelines are “not concrete”.</td><td style="text-align:left;">2026-12-05</td></tr><tr><td style="text-align:left;"><strong>Scott Aaronson</strong></td><td style="text-align:left;">UT Austin</td><td style="text-align:left;">On Anthropic’s <em>lattice</em> result: “a major development in cryptanalysis, but not an imminent danger”. He disclaims inside knowledge of the curve finding. Later: the evidence is consistent with an elliptic-curve-only improvement, and the P = BQP rumour is false.</td><td style="text-align:left;">2026-11-30, 12-05</td></tr><tr><td style="text-align:left;"><strong>Roberto Avanzi</strong></td><td style="text-align:left;">cryptographer, in Menezes’s comments</td><td style="text-align:left;">”aligns perfectly with my own highly speculative speculations”</td><td style="text-align:left;">2026-12-06</td></tr></tbody></table></div>
+<h3 id="sceptical-or-reading-it-differently">Sceptical, or reading it differently<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#sceptical-or-reading-it-differently" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th style="text-align:left;">Who</th><th style="text-align:left;">Role</th><th style="text-align:left;">What they said</th><th style="text-align:left;">Date</th></tr></thead><tbody><tr><td style="text-align:left;"><strong>John Preuß Mattsson</strong></td><td style="text-align:left;">Ericsson</td><td style="text-align:left;">The NSA’s 2015 move tells us little. Approving P-256 until 2015 suggests high confidence. An n^(1/3) attack in 2015 would have made P-384 weaker than its AES-256 counterpart.</td><td style="text-align:left;">2026-12-06</td></tr><tr><td style="text-align:left;"><strong>Cihangir Tezcan</strong></td><td style="text-align:left;">cryptanalyst</td><td style="text-align:left;">Doubts that AI found a meaningful n^(1/3) algorithm. Thinks quantum resource counts better explain dropping P-256.</td><td style="text-align:left;">2026-12-04</td></tr><tr><td style="text-align:left;"><strong>Jonas Nick</strong></td><td style="text-align:left;">Blockstream</td><td style="text-align:left;">The evidence for a broken 256-bit curve is thin, since the NSA still offers P-384.</td><td style="text-align:left;">2026-12-02</td></tr><tr><td style="text-align:left;"><strong>Rob Joyce</strong></td><td style="text-align:left;">former NSA cybersecurity director</td><td style="text-align:left;">”No break of RSA”; elliptic-curve cryptography “remained solid” (as reported by CyberScoop).</td><td style="text-align:left;">2026-12-04</td></tr><tr><td style="text-align:left;"><strong>Adam Back</strong></td><td style="text-align:left;">Blockstream CEO, in Schneier’s comments</td><td style="text-align:left;">”the rest is Chinese whispers on a misreading”. The NSA dropped P-256 in 2015, so the omission is old news.</td><td style="text-align:left;">2026-12-03</td></tr><tr><td style="text-align:left;"><strong>Ciaran Martin</strong></td><td style="text-align:left;">former head of the UK NCSC</td><td style="text-align:left;">Called Matthew Prince’s “assume anything that uses RSA or Elliptic Curve” post “grotesquely irresponsible” (BBC). <em>(He disputes the tone, not necessarily the facts.)</em></td><td style="text-align:left;">early Dec</td></tr><tr><td style="text-align:left;"><strong>Steven Bellovin</strong></td><td style="text-align:left;">Columbia University</td><td style="text-align:left;">Some national-security secrets must stay secret for 75 years. That alone explains the NSA’s urgency, whatever the attack costs. <em>(He’s explaining the urgency, not disputing the facts.)</em></td><td style="text-align:left;">2026-12-03</td></tr><tr><td style="text-align:left;"><strong>Chris Krebs</strong></td><td style="text-align:left;">former CISA director</td><td style="text-align:left;">Exploiting the weaknesses currently takes capabilities few actors have.</td><td style="text-align:left;">2026-12-04</td></tr></tbody></table></div>
+<h3 id="not-on-the-record-as-of-2026-12-08">Not on the record (as of 2026-12-08)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#not-on-the-record-as-of-2026-12-08" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>Matthew Green</strong> (newest blog post 2026-10-11) and <strong>Daniel J. Bernstein</strong> (newest post 2026-08-14) have published nothing on the advisory. Bernstein’s SafeCurves site has criticised P-256 since 2013, so the silence is notable but settles nothing. We also found no on-record statement from <strong>Tanja Lange, Nadia Heninger, Steven Galbraith, Neal Koblitz or Thomas Pornin</strong>. Our search tools degraded mid-sweep, so read that as “not found yet”, not “silent”.</p>
+<h3 id="the-agreement-map">The agreement map<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#the-agreement-map" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th style="text-align:left;">On…</th><th style="text-align:left;">Who agrees with Menezes</th><th style="text-align:left;">Who doesn’t</th></tr></thead><tbody><tr><td style="text-align:left;"><strong>Which target</strong> (256-bit curves)</td><td style="text-align:left;">Valsorda, Soatok, Mozilla, and by their actions Chrome, Edge, Windows and Cloudflare</td><td style="text-align:left;">Back, Joyce</td></tr><tr><td style="text-align:left;"><strong>How bad</strong> (weakened, not operationally broken; state-level only)</td><td style="text-align:left;">Schneier, Madden, Kobeissi, Krebs, and the ONCD/NSA/CISA line</td><td style="text-align:left;">Prince (go further: assume RSA too)</td></tr><tr><td style="text-align:left;"><strong>The mechanism</strong> (n^(1/3))</td><td style="text-align:left;">nobody else commits. Avanzi “aligns”</td><td style="text-align:left;">Tezcan, Preuß Mattsson; Madden calls it informed speculation</td></tr><tr><td style="text-align:left;"><strong>The NSA knew in 2015</strong></td><td style="text-align:left;">nobody else commits</td><td style="text-align:left;">Preuß Mattsson, Back (the 2015 move was policy, not an attack)</td></tr></tbody></table></div>
+<blockquote class="callout example" data-callout="example">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>⚖️ <strong>The strongest answer to the sceptics.</strong> Chrome and Edge picked P-256 CA keys, <strong>and only P-256</strong>, for a 102-day cutoff. Windows drops P-256 roots in February while <strong>keeping RSA-2048 roots</strong>. Days before the advisory, Chrome quietly moved its own remote-configuration signing to a composite of ML-DSA-44 and P-256 (XDA's analysis; the link to the disclosures is the author's inference). As PostQuantum.com puts it: &quot;nobody needs a 102-day deadline to enforce an 11-year-old policy.&quot;</p></div>
+                  
+                </div>
+</blockquote>
+<p><strong>Our read:</strong> the camps disagree less than it looks. Almost everyone agrees <strong>something real was disclosed</strong>, that it is <strong>classical</strong>, that it hits <strong>elliptic curves at the 128-bit level</strong> harder than anything else, and that it is <strong>not yet a practical, everyday threat</strong>. They split on two things: whether to call it “broken”, and whether it is a cube-root attack or something narrower, such as a weakness in pairing curves or specially structured primes. The theory that the NSA knew in 2015 is the most speculative piece, and Menezes says so himself.</p>
+<hr/>
+<h2 id="5--the-2015-riddle">5. 🔍 The 2015 riddle<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#5--the-2015-riddle" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>In <strong>August 2015</strong>, the NSA surprised the world. It told vendors who hadn’t yet moved to elliptic curves <em>not to bother</em>, and to wait for post-quantum algorithms instead. It also dropped <strong>P-256</strong> from its approved suite and kept only <strong>P-384</strong>. Cryptographers were baffled. Elliptic curves were supposed to be the modern, safe choice, and quantum computers were decades away.</p>
+<p><strong>Neal Koblitz and Alfred Menezes</strong>, two of the people who <em>invented</em> elliptic-curve cryptography’s place in the world (Koblitz co-invented it in 1985), wrote a paper trying to explain the decision: <em>“A Riddle Wrapped in an Enigma”</em>. Among the theories they weighed was that the NSA might know of an attack on elliptic curves that the public didn’t. (Matthew Green covered the puzzle at the time in a blog post titled “A riddle wrapped in a curve”.)</p>
+<p>Eleven years later, Menezes notes the 2026 guidance “matches very well” that old speculation. <strong>Label: Rumor.</strong> It is plausible and elegant, and entirely unproven. The counter-argument from John Preuß Mattsson is serious: if the NSA had known of an n^(1/3) attack, it would not have treated P-384 as equivalent to AES-256.</p>
+<hr/>
+<h2 id="6--what-to-do-for-defenders">6. ✅ What to do (for defenders)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#6--what-to-do-for-defenders" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ol>
+<li>
+<p><strong>Key exchange first.</strong> Turn on hybrid post-quantum key exchange (<strong>X25519MLKEM768</strong>) everywhere it’s a setting: TLS, SSH (OpenSSH 10.x), VPNs. This protects against “harvest now, decrypt later” (<a href="./Foundations/Foundations" class="internal alias" data-slug="Foundations/Foundations">Foundations</a>).</p>
+</li>
+<li>
+<p><strong>Then signatures and roots.</strong> Move certificate authorities and long-lived signing keys to <strong>ML-DSA</strong>. Where you can’t yet, use <strong>RSA-3072 or P-384</strong> as a bridge, with an end date. Public certificate chains must be off P-256 CA keys before <strong>2027-02-23</strong> (Windows root store) and <strong>2027-03-15</strong> (Chrome and Edge).</p>
+</li>
+<li>
+<p><strong>Build for agility, and budget for size.</strong> Whatever replaces P-256 may need replacing again. Design so algorithms can be swapped without breaking everyone you talk to: negotiated, versioned and testable. Watch payload sizes, too, because post-quantum objects are big:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th style="text-align:left;">Object</th><th style="text-align:left;">Classical</th><th style="text-align:left;">Post-quantum</th><th style="text-align:left;">Growth</th></tr></thead><tbody><tr><td style="text-align:left;">Signature</td><td style="text-align:left;">ECDSA P-256: 64 bytes</td><td style="text-align:left;">ML-DSA-44: 2,420 bytes</td><td style="text-align:left;">≈ 38×</td></tr><tr><td style="text-align:left;">Public key</td><td style="text-align:left;">P-256: 65 bytes (uncompressed point)</td><td style="text-align:left;">ML-DSA-44: 1,312 bytes</td><td style="text-align:left;">≈ 20×</td></tr><tr><td style="text-align:left;">Key exchange (client share)</td><td style="text-align:left;">X25519: 32 bytes</td><td style="text-align:left;">X25519MLKEM768: 1,216 bytes</td><td style="text-align:left;">≈ 38×</td></tr></tbody></table></div>
+<p>Certificate chains, tokens, firmware headers and anything with a fixed-size field will feel it. “Interop hell” and surprise packet fragmentation are the classic failure modes.</p>
+</li>
+<li>
+<p><strong>Don’t panic-switch.</strong> Don’t turn off working P-256 passkeys or device keys before their replacements work. An attacker still has to pay for the computation. An outage hits everyone at once.</p>
+</li>
+<li>
+<p><strong>Watch for:</strong> NIST’s revised deprecation timeline; any paper or demonstration; a named curve; statements from the CIRG.</p>
+</li>
+</ol>
+<hr/>
+<h2 id="7--open-questions-were-tracking">7. ❓ Open questions we’re tracking<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#7--open-questions-were-tracking" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>Which curves exactly? All prime-field curves, or only some (secp256k1? pairing curves? special primes)?</li>
+<li>Is there a per-curve precomputation (the Logjam pattern)? If so, how big, and has anyone already done it?</li>
+<li>What does the attack need besides the public key: many signatures from one device, a precomputed table, or nothing?</li>
+<li>Does it extend to <strong>P-384</strong>, or to finite-field discrete logs and RSA?</li>
+<li>Was it really new to the NSA?</li>
+<li>When will NIST publish the new timeline, and when will a lab or reviewer publish the method?</li>
+</ul>
+<p><em>Each of these is on the <a href="./Rumors/Rumor-Board" class="internal alias" data-slug="Rumors/Rumor-Board">Rumor Board</a> with what would settle it.</em></p>
+<hr/>
+<h3 id="sources-opened-2026-12-08-unless-noted">Sources (opened 2026-12-08 unless noted)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#sources-opened-2026-12-08-unless-noted" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>NSA, “NSA Advises Immediate Transition to Post-Quantum Cryptography…”, 2026-12-02. <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" class="external">https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> (The advisory PDF returned 403 to us; its inventory list is quoted via Valsorda.)</li>
+<li>ONCD, NSA and CISA, joint statement, 2026-12-02. <a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities" class="external">https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> (opened 2026-12-08)</li>
+<li>NIST, “NIST Statement on Implications of Recent Research on Cryptographic Security”, 2026-12-03. <a href="https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security" class="external">https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>NIST IR 8547 (final, 2026-10-27): quantum-vulnerable signatures deprecated after 2030, disallowed after 2035. <a href="https://csrc.nist.gov/pubs/ir/8547/final" class="external">https://csrc.nist.gov/pubs/ir/8547/final<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> (opened 2026-12-08)</li>
+<li>A. Menezes, LinkedIn posts, 2026-12-04 and 2026-12-06 (links above), with comments by J. Preuß Mattsson, C. Tezcan and R. Avanzi.</li>
+<li>N. Koblitz and A. Menezes, “A Riddle Wrapped in an Enigma” (2015/2016), IACR ePrint 2015/1018. <a href="https://eprint.iacr.org/2015/1018" class="external">https://eprint.iacr.org/2015/1018<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> · M. Green, “A riddle wrapped in a curve”, 2015-10-22. <a href="https://blog.cryptographyengineering.com/2015/10/22/a-riddle-wrapped-in-curve/" class="external">https://blog.cryptographyengineering.com/2015/10/22/a-riddle-wrapped-in-curve/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>F. Valsorda, “What to Make of the NSA Advisory”, 2026-12-02. <a href="https://words.filippo.io/nsa-advisory/" class="external">https://words.filippo.io/nsa-advisory/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>Z. Ramzan, “Reading Between the Curves: What Does the NSA Know?”, LinkedIn, early December 2026. <a href="https://www.linkedin.com/pulse/reading-between-curves-what-does-nsa-know-zulfikar-ramzan-grgbc" class="external">https://www.linkedin.com/pulse/reading-between-curves-what-does-nsa-know-zulfikar-ramzan-grgbc<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>M. Ivezić, “I’ve Concluded 256-Bit Elliptic Curves (ECC) Are Broken…”, PostQuantum.com, 2026-12-07: source for the Chrome, Mozilla, Schneier, Kobeissi, Huang, Aaronson, Nick, Joyce, Guillemet, Bünz and Godel items, the Bitcoin price and the lab joint statement. <a href="https://postquantum.com/security-pqc/256-bit-elliptic-curves-broken/" class="external">https://postquantum.com/security-pqc/256-bit-elliptic-curves-broken/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>Zvi Mowshowitz, “AI Makes Breakthroughs in Cryptography”, LessWrong: the timeline, the industry joint statement, Cloudflare and FT reporting. <a href="https://www.lesswrong.com/posts/E8xAPWLcsemKeenMm/ai-makes-breakthroughs-in-cryptography" class="external">https://www.lesswrong.com/posts/E8xAPWLcsemKeenMm/ai-makes-breakthroughs-in-cryptography<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>Expert sources (opened 2026-12-08): B. Schneier, schneier.com, 2026-12-03 (with A. Back’s comment); N. Madden, neilmadden.blog, 2026-12-04; Soatok, soatok.blog, 2026-12-02/04; S. Aaronson, scottaaronson.blog/?p=10405, 2026-11-30; XDA Developers on Chrome’s config-signing key, 2026-12-03; CyberScoop on R. Joyce and C. Krebs, 2026-12-04; BBC on C. Martin; Crypto Briefing on B. Bünz, 2026-12-04; Reuters via US News, 2026-12-06.</li>
+<li>Added 2026-12-08 (opened 2026-12-08): int08h, “Yes, P-256 is probably cooked” (2026-12-04); N. Rogers, “How the NSA Advisory implies 256-bit ECC is broken”, Dead Neurons (2026-12-04); OpenSSH commit 5b63da2; The Record on the NCSC (2026-12-03, summary read); Let’s Encrypt, “Cryptographic Algorithm Plans and Recommendations” (2026-12-03); A. Ghoshal, Y. Ishai, A. Jain and N. Sun, ePrint 2026/1630; S. A. Weis, ePrint 2026/1984; D. Adrian et al., “Imperfect Forward Secrecy: How Diffie-Hellman Fails in Practice” (CCS 2015, background); PYMNTS on Bloomberg/Kairos (2026-12-06); CoinDesk and Crypto Briefing (2026-12-03); NIST FIPS 204 (ML-DSA sizes, background).</li>
+<li>Vendor posts (opened 2026-12-08): Google, “Keeping HTTPS connections safe in Chrome”; Mozilla, “Post-quantum transition”; Cloudflare, “Project Quantum Leap”; Microsoft Edge blog, 2026-12-04; Trusted Root Program announcements; Anthropic, joint statements of 2026-12-02 and 2026-12-05; Signal, PQXDH and SPQR; Apple, iMessage PQ3; OpenSSH, pq.html; NIST SP 800-57 Part 1 Rev. 5, Table 2.</li>
+<li>Yahoo Tech, “Report: AI Labs Found a Non-Quantum Weakness in Elliptic Curve Cryptography”, summarising the <em>New York Times</em>. <a href="https://tech.yahoo.com/cybersecurity/articles/report-ai-labs-found-non-145228278.html" class="external">https://tech.yahoo.com/cybersecurity/articles/report-ai-labs-found-non-145228278.html<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>CyberScoop, “NIST mulls more ‘aggressive’ timeline…”. <a href="https://cyberscoop.com/nist-post-quantum-encryption-standards-deprecation-timeline/" class="external">https://cyberscoop.com/nist-post-quantum-encryption-standards-deprecation-timeline/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>D. J. Bernstein and T. Lange, “Computing small discrete logarithms faster” and “Non-uniform cracks in the concrete”, 2012 (the cube-root method with precomputation); H. Corrigan-Gibbs and D. Kogan, “The Discrete-Logarithm Problem with Preprocessing”, EUROCRYPT 2018; I. Semaev, “Summation polynomials and the discrete logarithm problem on elliptic curves”, 2004.</li>
+</ul></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-14" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#-the-curve-alarm-are-256-bit-elliptic-curves-broken" data-for="-the-curve-alarm-are-256-bit-elliptic-curves-broken">🚨 The Curve Alarm: are 256-bit elliptic curves broken?</a></li><li class="depth-1"><a href="#1-️-what-happened-day-by-day" data-for="1-️-what-happened-day-by-day">1. 🕰️ What happened, day by day</a></li><li class="depth-1"><a href="#2--the-assumed-break-in-plain-terms-and-in-maths" data-for="2--the-assumed-break-in-plain-terms-and-in-maths">2. 🧮 The assumed break, in plain terms and in maths</a></li><li class="depth-2"><a href="#what-128-bit-security-means" data-for="what-128-bit-security-means">What “128-bit security” means</a></li><li class="depth-2"><a href="#the-theory-a-cube-root-attack" data-for="the-theory-a-cube-root-attack">The theory: a cube-root attack</a></li><li class="depth-2"><a href="#where-would-such-an-attack-come-from-speculation" data-for="where-would-such-an-attack-come-from-speculation">Where would such an attack come from? (Speculation)</a></li><li class="depth-2"><a href="#the-disturbing-possibility-pay-once-break-everyone" data-for="the-disturbing-possibility-pay-once-break-everyone">The disturbing possibility: pay once, break everyone</a></li><li class="depth-2"><a href="#what-it-would-take-to-break-one-key-rough-estimates" data-for="what-it-would-take-to-break-one-key-rough-estimates">What it would take to break one key: rough estimates</a></li><li class="depth-1"><a href="#3-️-what-still-stands" data-for="3-️-what-still-stands">3. 🛡️ What still stands</a></li><li class="depth-1"><a href="#4-️-who-thinks-what-do-the-experts-agree-with-menezes" data-for="4-️-who-thinks-what-do-the-experts-agree-with-menezes">4. 🗣️ Who thinks what: do the experts agree with Menezes?</a></li><li class="depth-2"><a href="#mostly-agree-that-256-bit-curves-are-weakened" data-for="mostly-agree-that-256-bit-curves-are-weakened">Mostly agree that 256-bit curves are weakened</a></li><li class="depth-2"><a href="#sceptical-or-reading-it-differently" data-for="sceptical-or-reading-it-differently">Sceptical, or reading it differently</a></li><li class="depth-2"><a href="#not-on-the-record-as-of-2026-12-08" data-for="not-on-the-record-as-of-2026-12-08">Not on the record (as of 2026-12-08)</a></li><li class="depth-2"><a href="#the-agreement-map" data-for="the-agreement-map">The agreement map</a></li><li class="depth-1"><a href="#5--the-2015-riddle" data-for="5--the-2015-riddle">5. 🔍 The 2015 riddle</a></li><li class="depth-1"><a href="#6--what-to-do-for-defenders" data-for="6--what-to-do-for-defenders">6. ✅ What to do (for defenders)</a></li><li class="depth-1"><a href="#7--open-questions-were-tracking" data-for="7--open-questions-were-tracking">7. ❓ Open questions we’re tracking</a></li><li class="depth-2"><a href="#sources-opened-2026-12-08-unless-noted" data-for="sources-opened-2026-12-08-unless-noted">Sources (opened 2026-12-08 unless noted)</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="./Analysis/Analysis" class="internal">Analysis</a></li><li><a href="./Foundations/Foundations" class="internal">Foundations</a></li><li><a href="./Glossary" class="internal">Glossary</a></li><li><a href="./News/News-Log" class="internal">News Log</a></li><li><a href="./Open-Questions" class="internal">Open Questions</a></li><li><a href="./Sources" class="internal">Sources</a></li><li><a href="./Standards-and-Deadlines/Standards-and-Deadlines" class="internal">Standards and Deadlines</a></li><li><a href="./Stories/04-The-Algorithm-That-Waits" class="internal">The Algorithm That Waits</a></li><li><a href="./Stories/06-The-Contest" class="internal">The Contest</a></li><li><a href="./Stories/07-December" class="internal">December</a></li><li><a href="./Stories/Epilogue---Changing-the-Locks" class="internal">Epilogue: Changing the Locks</a></li><li><a href="./Stories/Stories" class="internal">Stories</a></li><li><a href="./Threats/Threats" class="internal">Threats</a></li><li><a href="./Timeline" class="internal">Timeline</a></li><li><a href="./" class="internal">Cryptocalypse</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://roydsouza.github.io/">Roy Peter D'Souza</a></li></ul></footer></div></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module">function f(i,e){if(!i)return;function r(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function t(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}i?.addEventListener("click",r),window.addCleanup(()=>i?.removeEventListener("click",r)),document.addEventListener("keydown",t),window.addCleanup(()=>document.removeEventListener("keydown",t))}function y(i){for(;i.firstChild;)i.removeChild(i.firstChild)}var h=class{constructor(e,r){this.container=e;this.content=r;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),r=this.onMouseMove.bind(this),t=this.onMouseUp.bind(this),o=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",r),document.addEventListener("mouseup",t),window.addEventListener("resize",o),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",r),()=>document.removeEventListener("mouseup",t),()=>window.removeEventListener("resize",o))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let r=this.createButton("+",()=>this.zoom(.1)),t=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(t),e.appendChild(o),e.appendChild(r),this.container.appendChild(e)}createButton(e,r){let t=document.createElement("button");return t.textContent=e,t.className="mermaid-control-button",t.addEventListener("click",r),window.addCleanup(()=>t.removeEventListener("click",r)),t}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}zoom(e){let r=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),t=this.content.getBoundingClientRect(),o=t.width/2,n=t.height/2,c=r-this.scale;this.currentPan.x-=o*c,this.currentPan.y-=n*c,this.scale=r,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){this.scale=1;let e=this.content.querySelector("svg");this.currentPan={x:e.getBoundingClientRect().width/2,y:e.getBoundingClientRect().height/2},this.updateTransform()}},C=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],E;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;E||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let r=E.default,t=new WeakMap;for(let n of e)t.set(n,n.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let a=t.get(s);a&&(s.innerHTML=a)}let n=C.reduce((s,a)=>(s[a]=window.getComputedStyle(document.documentElement).getPropertyValue(a),s),{}),c=document.documentElement.getAttribute("saved-theme")==="dark";r.initialize({startOnLoad:!1,securityLevel:"loose",theme:c?"dark":"base",themeVariables:{fontFamily:n["--codeFont"],primaryColor:n["--light"],primaryTextColor:n["--darkgray"],primaryBorderColor:n["--tertiary"],lineColor:n["--darkgray"],secondaryColor:n["--secondary"],tertiaryColor:n["--tertiary"],clusterBkg:n["--light"],edgeLabelBackground:n["--highlight"]}}),await r.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let n=0;n<e.length;n++){let v=function(){let g=l.querySelector("#mermaid-space"),m=l.querySelector(".mermaid-content");if(!m)return;y(m);let w=c.querySelector("svg").cloneNode(!0);m.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new h(g,m)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},c=e[n],s=c.parentElement,a=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(a),L=a.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),f(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="./postscript.js" type="module"></script></html>

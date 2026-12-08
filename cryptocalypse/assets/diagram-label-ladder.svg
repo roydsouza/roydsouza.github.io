@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 410" width="1040" height="410" role="img" aria-labelledby="svgTitle svgDesc" style="font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <title id="svgTitle">Claim Verification Label Ladder</title>
+  <desc id="svgDesc">Flowchart showing how a claim moves from Rumor to Reported with two independent outlets, to Confirmed with an opened primary source, or to Debunked on refutation or retraction.</desc>
+  <defs>
+    <linearGradient id="bgLadder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <marker id="arrSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f87171"/>
+    </marker>
+  </defs>
+  <rect width="1040" height="410" rx="14" fill="url(#bgLadder)"/>
+  <rect x="1.5" y="1.5" width="1037" height="407" rx="13" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="520" y="38" text-anchor="middle" fill="#f8fafc" font-size="22" font-weight="800">How Every Claim Moves · The Verification Ladder</text>
+  <text x="520" y="62" text-anchor="middle" fill="#cbd5e1" font-size="14">Labels are always written in words. A claim moves up only when stronger evidence arrives.</text>
+
+  <!-- Step 1: Rumor -->
+  <rect x="36" y="102" width="270" height="145" rx="12" fill="#451a03" fill-opacity="0.85" stroke="#fbbf24" stroke-width="2" stroke-dasharray="6 3"/>
+  <text x="171" y="132" text-anchor="middle" fill="#fde68a" font-size="16" font-weight="800">● RUMOR</text>
+  <text x="171" y="156" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="700">Unverified claim</text>
+  <text x="171" y="180" text-anchor="middle" fill="#e2e8f0" font-size="12">Post, leak, anonymous note,</text>
+  <text x="171" y="198" text-anchor="middle" fill="#e2e8f0" font-size="12">or unrefereed preprint</text>
+  <text x="171" y="226" text-anchor="middle" fill="#fde68a" font-size="11.5" font-weight="600">Needs: source + what settles it</text>
+
+  <line x1="306" y1="174" x2="378" y2="174" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrSky)"/>
+  <text x="342" y="160" text-anchor="middle" fill="#bae6fd" font-size="11" font-weight="700">2 outlets</text>
+
+  <!-- Step 2: Reported -->
+  <rect x="384" y="102" width="270" height="145" rx="12" fill="#0c4a6e" fill-opacity="0.85" stroke="#38bdf8" stroke-width="2"/>
+  <text x="519" y="132" text-anchor="middle" fill="#bae6fd" font-size="16" font-weight="800">◈ REPORTED</text>
+  <text x="519" y="156" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="700">Credible coverage</text>
+  <text x="519" y="180" text-anchor="middle" fill="#e2e8f0" font-size="12">Two independent outlets, or</text>
+  <text x="519" y="198" text-anchor="middle" fill="#e2e8f0" font-size="12">one reputable outlet naming source</text>
+  <text x="519" y="226" text-anchor="middle" fill="#bae6fd" font-size="11.5" font-weight="600">Primary source not yet opened</text>
+
+  <line x1="654" y1="174" x2="726" y2="174" stroke="#34d399" stroke-width="2.5" marker-end="url(#arrGreen)"/>
+  <text x="690" y="160" text-anchor="middle" fill="#a7f3d0" font-size="11" font-weight="700">Primary</text>
+
+  <!-- Step 3: Confirmed -->
+  <rect x="732" y="102" width="272" height="145" rx="12" fill="#064e3b" fill-opacity="0.85" stroke="#34d399" stroke-width="2.2"/>
+  <text x="868" y="132" text-anchor="middle" fill="#a7f3d0" font-size="16" font-weight="800">✓ CONFIRMED</text>
+  <text x="868" y="156" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="700">Verified at primary source</text>
+  <text x="868" y="180" text-anchor="middle" fill="#e2e8f0" font-size="12">Paper, standard, vendor</text>
+  <text x="868" y="198" text-anchor="middle" fill="#e2e8f0" font-size="12">advisory, or official statement</text>
+  <text x="868" y="226" text-anchor="middle" fill="#a7f3d0" font-size="11.5" font-weight="600">Primary source opened &amp; cited</text>
+
+  <!-- Debunked branch -->
+  <path d="M 171 247 L 171 324 L 324 324" fill="none" stroke="#f87171" stroke-width="2" marker-end="url(#arrRed)"/>
+  <path d="M 519 247 L 519 278" fill="none" stroke="#f87171" stroke-width="2" marker-end="url(#arrRed)"/>
+  <text x="248" y="314" text-anchor="middle" fill="#fecaca" font-size="11.5" font-weight="700">Refutation or retraction</text>
+
+  <rect x="330" y="282" width="480" height="84" rx="12" fill="#450a0a" fill-opacity="0.85" stroke="#f87171" stroke-width="2"/>
+  <text x="570" y="310" text-anchor="middle" fill="#fecaca" font-size="16" font-weight="800">✕ DEBUNKED</text>
+  <text x="570" y="334" text-anchor="middle" fill="#f8fafc" font-size="12.5">Shown false, withdrawn, or retracted — stays recorded with refutation</text>
+  <text x="570" y="354" text-anchor="middle" fill="#cbd5e1" font-size="11.5">News Log adds a new row on every label change; old rows are never silently edited</text>
+</svg>

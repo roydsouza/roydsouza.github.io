@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-labelledby="svgTitle svgDesc" style="font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <title id="svgTitle">Foundations Wing Banner</title>
+  <desc id="svgDesc">How public-key crypto works, why quantum threatens it, and the post-quantum families</desc>
+  <defs>
+    <linearGradient id="bgWing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="180" rx="14" fill="url(#bgWing)"/>
+  <rect x="1.5" y="1.5" width="1197" height="177" rx="13" fill="none" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="32" y="28" width="7" height="124" rx="3.5" fill="#a78bfa"/>
+
+  <!-- Geometric motif on right -->
+  <g transform="translate(1030, 32)" opacity="0.22">
+    <circle cx="60" cy="58" r="46" fill="none" stroke="#a78bfa" stroke-width="2.5"/>
+    <circle cx="60" cy="58" r="26" fill="none" stroke="#a78bfa" stroke-width="2" stroke-dasharray="6 4"/>
+    <circle cx="60" cy="58" r="7" fill="#a78bfa"/>
+  </g>
+
+  <rect x="58" y="28" width="250" height="26" rx="13" fill="#2e1065" stroke="#a78bfa" stroke-width="1.2"/>
+  <text x="183" y="45" text-anchor="middle" fill="#ddd6fe" font-size="12" font-weight="800" letter-spacing="0.6">WING · FOUNDATIONS</text>
+
+  <text x="58" y="100" fill="#f8fafc" font-size="34" font-weight="800">Foundations</text>
+  <text x="58" y="136" fill="#cbd5e1" font-size="17" font-weight="500">How public-key crypto works, why quantum threatens it, and the post-quantum families</text>
+</svg>
