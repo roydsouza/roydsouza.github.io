@@ -2,79 +2,313 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Roy Peter D'Souza</title>
-  <meta name="description" content="Roy Peter D'Souza">
+  <meta name="description" content="Roy Peter D'Souza: research vaults on AI, biology, mathematics, decentralized finance, the Dhamma and the garden.">
+  <meta name="theme-color" content="#0b1220">
+  <meta property="og:title" content="Roy Peter D'Souza">
+  <meta property="og:description" content="Research vaults on AI, biology, mathematics, decentralized finance, the Dhamma and the garden.">
+  <meta property="og:image" content="https://roydsouza.github.io/cards/armageddon-1280.webp">
+  <link rel="preload" as="image" href="cards/armageddon-640.webp" type="image/webp">
   <style>
-    :root { color-scheme: light dark; }
+    :root {
+      color-scheme: dark;
+      --ink: #0b1220;
+      --paper: #f4f1ea;
+      --muted: #a9b4c7;
+      --gold: #d6aa5c;
+      --radius: 20px;
+      --sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+      --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    }
     * { box-sizing: border-box; margin: 0; }
+    html { -webkit-text-size-adjust: 100%; }
     body {
       min-height: 100vh;
-      display: grid;
-      place-items: center;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-      background: #0f1a2b;
-      color: #f4f1ea;
-    }
-    .banner {
-      width: min(92vw, 1100px);
-      padding: clamp(3rem, 9vw, 7rem) clamp(1.5rem, 6vw, 5rem);
-      border-radius: 18px;
+      font-family: var(--sans);
+      color: var(--paper);
       background:
-        radial-gradient(circle at 15% 20%, rgba(214, 170, 92, 0.35), transparent 45%),
-        radial-gradient(circle at 85% 80%, rgba(76, 140, 168, 0.40), transparent 50%),
-        linear-gradient(135deg, #16263f 0%, #1f3a5a 55%, #2a4d6e 100%);
-      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
-      text-align: center;
+        radial-gradient(1200px 600px at 10% -10%, rgba(214, 170, 92, 0.16), transparent 60%),
+        radial-gradient(1000px 700px at 110% 10%, rgba(76, 140, 168, 0.20), transparent 60%),
+        radial-gradient(900px 600px at 50% 110%, rgba(147, 51, 234, 0.10), transparent 60%),
+        var(--ink);
+      background-attachment: fixed;
+      padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
     }
+    .wrap { width: min(1180px, 100% - 2.5rem); margin-inline: auto; }
+
+    /* ── Header ─────────────────────────────────────────── */
+    header { padding: clamp(3rem, 10vw, 6.5rem) 0 clamp(2rem, 5vw, 3.5rem); text-align: center; }
     h1 {
-      font-size: clamp(2.4rem, 7vw, 5.2rem);
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      line-height: 1.05;
+      font-size: clamp(2.3rem, 7vw, 4.6rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.02;
+      background: linear-gradient(180deg, #fffaf0 0%, #e9dcc0 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
     }
-    .rule {
-      width: 4.5rem;
-      height: 3px;
-      margin: 1.6rem auto 0;
-      border-radius: 2px;
-      background: #d6aa5c;
+    .rule { width: 4.5rem; height: 3px; margin: 1.4rem auto 1.2rem; border-radius: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent); }
+    .lede { color: var(--muted); font-size: clamp(1rem, 2.4vw, 1.15rem); line-height: 1.55; max-width: 36rem; margin-inline: auto; }
+
+    /* ── Sections ───────────────────────────────────────── */
+    section { margin-bottom: clamp(2.2rem, 5vw, 3.4rem); }
+    h2 {
+      display: flex; align-items: center; gap: 0.9rem;
+      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 1.1rem;
     }
-    .links {
-      margin-top: 2.2rem;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.9rem;
-      justify-content: center;
+    h2::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, rgba(214, 170, 92, 0.45), transparent); }
+    .grid { display: grid; gap: clamp(1rem, 2.4vw, 1.6rem); grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); }
+
+    /* ── Cards ──────────────────────────────────────────── */
+    .card {
+      --accent: var(--gold);
+      position: relative; display: flex; flex-direction: column;
+      border-radius: var(--radius); overflow: hidden; isolation: isolate;
+      color: inherit; text-decoration: none;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.015));
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      box-shadow: 0 1px 0 rgba(255, 255, 255, 0.06) inset, 0 18px 40px -18px rgba(0, 0, 0, 0.7);
+      transition: transform 0.35s cubic-bezier(.2, .8, .2, 1), box-shadow 0.35s, border-color 0.35s;
     }
-    .links a {
-      color: #f4f1ea;
-      text-decoration: none;
-      font-size: 1.1rem;
-      padding: 0.55rem 1.2rem;
-      border: 1px solid rgba(214, 170, 92, 0.7);
-      border-radius: 999px;
-      background: rgba(15, 26, 43, 0.35);
-      transition: background 0.15s ease;
+    .card::before { /* accent glow along the top edge */
+      content: ""; position: absolute; inset: 0 0 auto 0; height: 3px; z-index: 3;
+      background: linear-gradient(90deg, transparent, var(--accent), transparent); opacity: 0.85;
     }
-    .links a:hover { background: rgba(214, 170, 92, 0.25); }
+    .art { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #0d1526; }
+    .art img { width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.001);
+      transition: transform 0.8s cubic-bezier(.2, .8, .2, 1), filter 0.4s; }
+    .art::after { /* scrim so the title always reads */
+      content: ""; position: absolute; inset: 0;
+      background:
+        linear-gradient(180deg, transparent 38%, rgba(7, 11, 20, 0.55) 68%, rgba(7, 11, 20, 0.92) 100%),
+        radial-gradient(120% 80% at 0% 100%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 60%);
+    }
+    .title {
+      position: absolute; z-index: 2; left: 1.25rem; right: 1.25rem; bottom: 1rem;
+      display: flex; align-items: flex-end; gap: 0.65rem;
+      font-size: clamp(1.55rem, 3.2vw, 1.95rem); font-weight: 800; line-height: 1.05; letter-spacing: -0.01em;
+      text-shadow: 0 2px 18px rgba(0, 0, 0, 0.65);
+    }
+    .title .glyph { font-size: 0.85em; filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.5)); }
+    .kicker {
+      position: absolute; z-index: 2; top: 0.9rem; left: 1rem;
+      font: 700 0.66rem/1 var(--sans); letter-spacing: 0.16em; text-transform: uppercase;
+      padding: 0.42rem 0.6rem; border-radius: 999px;
+      color: #fff; background: rgba(7, 11, 20, 0.55);
+      border: 1px solid color-mix(in srgb, var(--accent) 60%, transparent);
+      backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+    }
+    .body { display: flex; flex-direction: column; gap: 0.9rem; padding: 1rem 1.25rem 1.15rem; flex: 1; }
+    .body p { color: #cfd6e3; font-size: 0.98rem; line-height: 1.5; }
+    .go { margin-top: auto; display: flex; align-items: center; justify-content: space-between;
+      font-size: 0.82rem; color: var(--muted); }
+    .go b { color: var(--accent); font-weight: 700; letter-spacing: 0.02em; }
+    .go b::after { content: "\00a0→"; display: inline-block; transition: transform 0.3s; }
+    .go span { font-family: var(--mono); opacity: 0.8; }
+
+    .card:hover, .card:focus-visible {
+      transform: translateY(-4px);
+      border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+      box-shadow: 0 1px 0 rgba(255, 255, 255, 0.08) inset, 0 26px 60px -22px color-mix(in srgb, var(--accent) 55%, black);
+    }
+    .card:hover .art img, .card:focus-visible .art img { transform: scale(1.05); filter: saturate(1.12); }
+    .card:hover .go b::after, .card:focus-visible .go b::after { transform: translateX(4px); }
+    .card:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+    /* Per-vault themes: an accent and a title face that suits the subject. */
+    .t-armageddon { --accent: #60a5fa; } .t-armageddon .title { text-transform: uppercase; letter-spacing: 0.08em; font-size: clamp(1.35rem, 2.8vw, 1.65rem); }
+    .t-rsi        { --accent: #a78bfa; }
+    .t-biology    { --accent: #2dd4bf; }
+    .t-collatz    { --accent: #fb923c; } .t-collatz .title { font-family: var(--mono); font-weight: 700; letter-spacing: -0.03em; }
+    .t-defi       { --accent: #4ade80; } .t-defi .title { font-family: var(--mono); font-weight: 700; }
+    .t-buddhism   { --accent: #e879f9; } .t-buddhism .title,
+    .t-tipitaka .title, .t-pali .title { font-family: var(--serif); font-weight: 600; letter-spacing: 0; }
+    .t-tipitaka   { --accent: #f59e0b; }
+    .t-pali       { --accent: #fcd34d; }
+    .t-gardening  { --accent: #a3e635; } .t-gardening .title { font-family: var(--serif); font-style: italic; font-weight: 600; }
+
+    footer { text-align: center; color: #6f7b91; font-size: 0.8rem; padding: 1rem 0 3rem; }
+
+    @media (max-width: 520px) {
+      .wrap { width: calc(100% - 1.6rem); }
+      .body p { font-size: 0.95rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .card, .art img, .go b::after { transition: none; }
+      .card:hover, .card:focus-visible { transform: none; }
+      .card:hover .art img, .card:focus-visible .art img { transform: none; }
+    }
   </style>
 </head>
 <body>
-  <header class="banner">
-    <h1>Roy Peter D'Souza</h1>
-    <div class="rule" aria-hidden="true"></div>
-    <nav class="links">
-      <a href="/armageddon/">🌌 Armageddon</a>
-      <a href="/biology/">🧬 Biology</a>
-      <a href="/Buddhism/">🙏 Buddhism</a>
-      <a href="/collatz/">🌀 Collatz</a>
-      <a href="/DeFi/">🏛️ DeFi</a>
-      <a href="/gardening/">🌱 Gardening</a>
-      <a href="/Pali_NLP/">☸️ Pali NLP</a>
-      <a href="/Recursive_Self-Improvement/">♾️ Recursive Self-Improvement</a>
-      <a href="/Tipitaka/">📜 Tipiṭaka</a>
-    </nav>
-  </header>
+  <div class="wrap">
+    <header>
+      <h1>Roy Peter D'Souza</h1>
+      <div class="rule" aria-hidden="true"></div>
+      <p class="lede">Research vaults, kept in the open: where AI is taking us, the new biology, an unsolved problem, decentralized finance, the Dhamma, and the garden.</p>
+    </header>
+
+    <main>
+      <section aria-labelledby="s-future">
+        <h2 id="s-future">The future, watched closely</h2>
+        <div class="grid">
+          <a class="card t-armageddon" href="/armageddon/">
+            <div class="art">
+              <picture>
+                <source type="image/webp" srcset="cards/armageddon-640.webp 640w, cards/armageddon-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 380px">
+                <img src="cards/armageddon-800.jpg" alt="" width="1280" height="720">
+              </picture>
+              <span class="kicker">AI futures</span>
+              <span class="title"><span class="glyph" aria-hidden="true">🌌</span>Armageddon</span>
+            </div>
+            <div class="body">
+              <p>Mission control for the AI age: the signals, forecasts and playbooks for what comes next. The name is a joke… mostly.</p>
+              <div class="go"><b>Enter</b><span>/armageddon</span></div>
+            </div>
+          </a>
+
+          <a class="card t-rsi" href="/Recursive_Self-Improvement/">
+            <div class="art">
+              <picture>
+                <source type="image/webp" srcset="cards/rsi-640.webp 640w, cards/rsi-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 380px">
+                <img src="cards/rsi-800.jpg" alt="" width="1280" height="720" loading="lazy">
+              </picture>
+              <span class="kicker">AI research</span>
+              <span class="title"><span class="glyph" aria-hidden="true">♾️</span>Recursive Self&#8209;Improvement</span>
+            </div>
+            <div class="body">
+              <p>AI that improves AI: the question of the decade, followed through the research as it happens.</p>
+              <div class="go"><b>Enter</b><span>/Recursive_Self-Improvement</span></div>
+            </div>
+          </a>
+
+          <a class="card t-biology" href="/biology/">
+            <div class="art">
+              <picture>
+                <source type="image/webp" srcset="cards/biology-640.webp 640w, cards/biology-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 380px">
+                <img src="cards/biology-800.jpg" alt="" width="1280" height="720" loading="lazy">
+              </picture>
+              <span class="kicker">Life sciences</span>
+              <span class="title"><span class="glyph" aria-hidden="true">🧬</span>Biology</span>
+            </div>
+            <div class="body">
+              <p>Where AI meets the new biology: healing intractable disease, extending healthy life, rebuilding tissues and organs.</p>
+              <div class="go"><b>Enter</b><span>/biology</span></div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section aria-labelledby="s-puzzles">
+        <h2 id="s-puzzles">Puzzles and protocols</h2>
+        <div class="grid">
+          <a class="card t-collatz" href="/collatz/">
+            <div class="art">
+              <picture>
+                <source type="image/webp" srcset="cards/collatz-640.webp 640w, cards/collatz-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 380px">
+                <img src="cards/collatz-800.jpg" alt="" width="1280" height="720" loading="lazy">
+              </picture>
+              <span class="kicker">Mathematics</span>
+              <span class="title"><span class="glyph" aria-hidden="true">🌀</span>Collatz</span>
+            </div>
+            <div class="body">
+              <p>3n + 1, the simplest problem no one can solve: what has been proved, what 2026 brought, and where the real difficulty lies.</p>
+              <div class="go"><b>Enter</b><span>/collatz</span></div>
+            </div>
+          </a>
+
+          <a class="card t-defi" href="/DeFi/">
+            <div class="art">
+              <picture>
+                <source type="image/webp" srcset="cards/defi-640.webp 640w, cards/defi-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 380px">
+                <img src="cards/defi-800.jpg" alt="" width="1280" height="720" loading="lazy">
+              </picture>
+              <span class="kicker">Cryptography · finance</span>
+              <span class="title"><span class="glyph" aria-hidden="true">🏛️</span>DeFi</span>
+            </div>
+            <div class="body">
+              <p>An observatory and flight deck for decentralized finance, modern cryptography and multi-chain systems.</p>
+              <div class="go"><b>Enter</b><span>/DeFi</span></div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section aria-labelledby="s-dhamma">
+        <h2 id="s-dhamma">The Dhamma</h2>
+        <div class="grid">
+          <a class="card t-buddhism" href="/Buddhism/">
+            <div class="art">
+              <picture>
+                <source type="image/webp" srcset="cards/buddhism-640.webp 640w, cards/buddhism-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 380px">
+                <img src="cards/buddhism-800.jpg" alt="" width="1280" height="720" loading="lazy">
+              </picture>
+              <span class="kicker">Study &amp; practice</span>
+              <span class="title"><span class="glyph" aria-hidden="true">🙏</span>Buddhism</span>
+            </div>
+            <div class="body">
+              <p>The study and practice of the Dhamma: the teachings, the path, the traditions and the teachers.</p>
+              <div class="go"><b>Enter</b><span>/Buddhism</span></div>
+            </div>
+          </a>
+
+          <a class="card t-tipitaka" href="/Tipitaka/">
+            <div class="art">
+              <picture>
+                <source type="image/webp" srcset="cards/tipitaka-640.webp 640w, cards/tipitaka-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 380px">
+                <img src="cards/tipitaka-800.jpg" alt="" width="1280" height="720" loading="lazy">
+              </picture>
+              <span class="kicker">The Pāḷi canon</span>
+              <span class="title"><span class="glyph" aria-hidden="true">📜</span>Tipiṭaka</span>
+            </div>
+            <div class="body">
+              <p>The three baskets with their commentaries: the Pāḷi root text, with a translation where one exists.</p>
+              <div class="go"><b>Enter</b><span>/Tipitaka</span></div>
+            </div>
+          </a>
+
+          <a class="card t-pali" href="/Pali_NLP/">
+            <div class="art">
+              <picture>
+                <source type="image/webp" srcset="cards/pali-640.webp 640w, cards/pali-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 380px">
+                <img src="cards/pali-800.jpg" alt="" width="1280" height="720" loading="lazy">
+              </picture>
+              <span class="kicker">Language · computation</span>
+              <span class="title"><span class="glyph" aria-hidden="true">☸️</span>Pāli NLP</span>
+            </div>
+            <div class="body">
+              <p>Learning to read the Buddha's own words, with parsing, dictionary lemmas and interlinear glosses grounded in the canon.</p>
+              <div class="go"><b>Enter</b><span>/Pali_NLP</span></div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section aria-labelledby="s-home">
+        <h2 id="s-home">At home</h2>
+        <div class="grid">
+          <a class="card t-gardening" href="/gardening/">
+            <div class="art">
+              <picture>
+                <source type="image/webp" srcset="cards/gardening-640.webp 640w, cards/gardening-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 380px">
+                <img src="cards/gardening-800.jpg" alt="" width="1280" height="720" loading="lazy">
+              </picture>
+              <span class="kicker">Zone 9b</span>
+              <span class="title"><span class="glyph" aria-hidden="true">🌱</span>Gardening</span>
+            </div>
+            <div class="body">
+              <p>A Bay Area garden: plans for the beds, the year's calendar, and a plant doctor for when things go wrong.</p>
+              <div class="go"><b>Enter</b><span>/gardening</span></div>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>roydsouza.github.io</footer>
+  </div>
 </body>
 </html>
