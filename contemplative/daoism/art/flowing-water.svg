@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 120" width="480" height="120" role="img" aria-label="Flowing water — the central image of the Dao De Jing">
+  <g fill="none" stroke="#3f7a86" stroke-linecap="round">
+    <path d="M12,44 C70,24 120,64 180,44 S300,24 360,44 S460,60 468,44" stroke-width="3" opacity="0.9"/>
+    <path d="M12,62 C80,44 130,80 190,62 S310,44 372,62 S462,76 468,62" stroke-width="2.4" opacity="0.7"/>
+    <path d="M12,80 C90,64 140,96 200,80 S320,64 380,80 S460,92 468,80" stroke-width="1.8" opacity="0.5"/>
+    <path d="M12,96 C100,84 150,108 210,96 S330,84 388,96 S460,104 468,96" stroke-width="1.3" opacity="0.35"/>
+  </g>
+  <rect x="440" y="16" width="24" height="24" rx="3" fill="none" stroke="#b5443a" stroke-width="2"/>
+  <path d="M446,28 h12 M452,22 v12" stroke="#b5443a" stroke-width="2" stroke-linecap="round"/>
+</svg>

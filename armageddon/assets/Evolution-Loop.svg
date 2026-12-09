@@ -100,7 +100,7 @@
     <tspan font-weight="700" fill="#38bdf8">⚡ Fast Clock:</tspan> Weekly triage (Mon) · Monthly Pulse
   </text>
   <text class="panel-body" x="48" y="355">
-    <tspan font-weight="700" fill="#c084fc">🕰️ Slow Clock:</tspan> Quarterly Conclave (Jan/Apr/Jul/Oct)
+    <tspan font-weight="700" fill="#c084fc">🕰️ Slow Clock:</tspan> Quarterly review (Jan/Apr/Jul/Oct)
   </text>
 
   <!-- Right Panel: Three Operating Gears -->

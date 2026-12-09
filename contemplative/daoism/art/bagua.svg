@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Bagua — the eight trigrams around the taijitu">
+  <circle cx="60" cy="60" r="50" fill="none" stroke="#b5443a" stroke-width="1.5" opacity="0.7"/>
+  <g font-family="serif" font-size="15" fill="#2b2824" text-anchor="middle">
+    <text x="60" y="24">☰</text>
+    <text x="90" y="35">☴</text>
+    <text x="101" y="65">☵</text>
+    <text x="90" y="95">☶</text>
+    <text x="60" y="106">☷</text>
+    <text x="30" y="95">☳</text>
+    <text x="19" y="65">☲</text>
+    <text x="30" y="35">☱</text>
+  </g>
+  <circle cx="60" cy="60" r="15" fill="#efe7d6" stroke="#2b2824" stroke-width="1"/>
+  <path d="M60,45 a7.5,7.5 0 0,0 0,15 a7.5,7.5 0 0,1 0,15 a15,15 0 0,1 0,-30 z" fill="#2b2824"/>
+  <circle cx="60" cy="52.5" r="2.6" fill="#efe7d6"/>
+  <circle cx="60" cy="67.5" r="2.6" fill="#2b2824"/>
+</svg>

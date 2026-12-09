@@ -1,0 +1,244 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 550" width="760" height="550" role="img" aria-label="Bipartite Structure of the Dao De Jing: Received Order vs. Mawangdui Archaeological Order">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="50%" stop-color="#0c1424"/>
+      <stop offset="100%" stop-color="#050811"/>
+    </linearGradient>
+
+    <!-- Dao Blue Gradients -->
+    <linearGradient id="daoCardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0e2a47"/>
+      <stop offset="100%" stop-color="#071626"/>
+    </linearGradient>
+
+    <!-- De Amber Gradients -->
+    <linearGradient id="deCardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3d2109"/>
+      <stop offset="100%" stop-color="#1c0f04"/>
+    </linearGradient>
+
+    <!-- Gold Accent Gradients -->
+    <linearGradient id="goldGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+
+    <!-- Silk Parchment Gradient (Mawangdui) -->
+    <linearGradient id="silkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2a1e13"/>
+      <stop offset="100%" stop-color="#17100a"/>
+    </linearGradient>
+
+    <!-- Card Base Gradient -->
+    <linearGradient id="neutralCardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+
+    <!-- Drop Shadows -->
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+    <filter id="sealShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.7"/>
+    </filter>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <style>
+    .title-main { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 21px; font-weight: 800; fill: #ffffff; letter-spacing: -0.3px; }
+    .subtitle { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13.5px; font-weight: 500; fill: #94a3b8; }
+    .section-head { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 700; fill: #f8fafc; letter-spacing: 0.2px; }
+    .card-title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 15px; font-weight: 700; }
+    .card-meta { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13.5px; font-weight: 600; }
+    .card-desc { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13.5px; font-weight: 400; fill: #cbd5e1; }
+    .badge-label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13.5px; font-weight: 700; }
+    .chinese-char { font-family: "Songti SC", "Noto Serif SC", "PingFang SC", serif; font-weight: 900; }
+    .theme-pill-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13.5px; font-weight: 600; fill: #e2e8f0; }
+    .inversion-label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13.5px; font-weight: 700; fill: #fde047; }
+  </style>
+
+  <!-- Deep Dark Canvas Base -->
+  <rect width="760" height="550" rx="16" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Subtle Background Watermarks -->
+  <text x="655" y="95" class="chinese-char" font-size="90" fill="#38bdf8" opacity="0.035">道</text>
+  <text x="655" y="195" class="chinese-char" font-size="90" fill="#f59e0b" opacity="0.035">德</text>
+
+  <!-- Top Hero Header -->
+  <g transform="translate(32, 24)">
+    <!-- Traditional Red Cinnabar Seal Stamp (道德經) -->
+    <g filter="url(#sealShadow)">
+      <rect width="56" height="56" rx="8" fill="#b91c1c" stroke="#ef4444" stroke-width="2"/>
+      <rect x="4" y="4" width="48" height="48" rx="5" fill="none" stroke="#fca5a5" stroke-width="1.2" stroke-dasharray="4,2"/>
+      <text x="10" y="24" class="chinese-char" font-size="17" fill="#ffffff">道</text>
+      <text x="29" y="24" class="chinese-char" font-size="17" fill="#ffffff">德</text>
+      <text x="20" y="44" class="chinese-char" font-size="17" fill="#ffffff">經</text>
+    </g>
+
+    <!-- Header Text Block -->
+    <g transform="translate(70, 8)">
+      <text x="0" y="17" class="title-main">The Bipartite Structure of the Dao De Jing</text>
+      <text x="0" y="41" class="subtitle">Two Books, 81 Verses · Received Order vs. 168 BCE Mawangdui Inversion</text>
+    </g>
+
+    <!-- Numerology Badge (Top Right) -->
+    <g transform="translate(562, 10)">
+      <rect width="140" height="32" rx="16" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+      <circle cx="15" cy="16" r="4" fill="#fde047"/>
+      <text x="26" y="21" class="badge-label" fill="#f8fafc">81 Verses (9×9)</text>
+    </g>
+  </g>
+
+  <!-- Section 1: Side-by-Side Comparison: Received vs Mawangdui Orders -->
+  <g transform="translate(32, 104)">
+    
+    <!-- LEFT COLUMN: Received Order (Dao First, Chapters 1-81) -->
+    <g transform="translate(0, 0)">
+      <!-- Column Header Banner -->
+      <rect width="330" height="30" rx="7" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
+      <circle cx="14" cy="15" r="4" fill="#38bdf8"/>
+      <text x="26" y="20" class="section-head">Received Order (Wang Bi / Tang Standard)</text>
+
+      <!-- Step 1: Dao Jing (Chapters 1-37) -->
+      <g transform="translate(0, 38)" filter="url(#shadow)">
+        <rect width="330" height="74" rx="10" fill="url(#daoCardGrad)" stroke="#0284c7" stroke-width="1.5"/>
+        <rect x="0" y="0" width="6" height="74" rx="3" fill="#38bdf8"/>
+        <!-- Seal Character -->
+        <circle cx="34" cy="37" r="19" fill="#0369a1" fill-opacity="0.5"/>
+        <text x="25" y="44" class="chinese-char" font-size="22" fill="#bae6fd">道</text>
+        <!-- Info -->
+        <text x="64" y="25" class="card-title" fill="#38bdf8">Part 1: Dao Jing (道經)</text>
+        <text x="64" y="43" class="card-meta" fill="#93c5fd">Chapters 1 – 37 · The Classic of the Way</text>
+        <text x="64" y="61" class="card-desc">Cosmology, the nameless ground, emptiness</text>
+      </g>
+
+      <!-- Downward Sequence Arrow -->
+      <g transform="translate(155, 116)">
+        <path d="M0,0 L0,11" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M-4,7 L0,13 L4,7" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
+      </g>
+
+      <!-- Step 2: De Jing (Chapters 38-81) -->
+      <g transform="translate(0, 134)" filter="url(#shadow)">
+        <rect width="330" height="74" rx="10" fill="url(#deCardGrad)" stroke="#d97706" stroke-width="1.5"/>
+        <rect x="0" y="0" width="6" height="74" rx="3" fill="#f59e0b"/>
+        <!-- Seal Character -->
+        <circle cx="34" cy="37" r="19" fill="#b45309" fill-opacity="0.5"/>
+        <text x="25" y="44" class="chinese-char" font-size="22" fill="#fde68a">德</text>
+        <!-- Info -->
+        <text x="64" y="25" class="card-title" fill="#fbbf24">Part 2: De Jing (德經)</text>
+        <text x="64" y="43" class="card-meta" fill="#fcd34d">Chapters 38 – 81 · The Classic of Virtue</text>
+        <text x="64" y="61" class="card-desc">Power in action, statecraft, ethics &amp; wu wei</text>
+      </g>
+    </g>
+
+    <!-- CENTER INVERSION CONNECTOR (Archaeological Contrast) -->
+    <g transform="translate(330, 44)">
+      <!-- Crossed Inversion Arrows -->
+      <path d="M6,34 C20,34 20,128 34,128" fill="none" stroke="#fde047" stroke-width="2.2" stroke-dasharray="5,4" filter="url(#glow)"/>
+      <path d="M6,128 C20,128 20,34 34,34" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-dasharray="5,4" filter="url(#glow)"/>
+      <!-- Inversion Badge -->
+      <rect x="7" y="66" width="26" height="26" rx="13" fill="#0f172a" stroke="#fde047" stroke-width="1.6"/>
+      <text x="14" y="84" font-family="-apple-system, sans-serif" font-size="13.5" font-weight="900" fill="#fde047">⇄</text>
+    </g>
+
+    <!-- RIGHT COLUMN: Excavated Mawangdui Order (De First, 168 BCE) -->
+    <g transform="translate(370, 0)">
+      <!-- Column Header Banner -->
+      <rect width="326" height="30" rx="7" fill="url(#silkGrad)" stroke="#78350f" stroke-width="1.2"/>
+      <circle cx="14" cy="15" r="4" fill="#f59e0b"/>
+      <text x="26" y="20" class="section-head">Excavated Order (Mawangdui, 168 BCE)</text>
+
+      <!-- Step 1: De Jing First! -->
+      <g transform="translate(0, 38)" filter="url(#shadow)">
+        <rect width="326" height="74" rx="10" fill="url(#deCardGrad)" stroke="#d97706" stroke-width="1.5"/>
+        <rect x="0" y="0" width="6" height="74" rx="3" fill="#f59e0b"/>
+        <!-- Seal Character -->
+        <circle cx="34" cy="37" r="19" fill="#b45309" fill-opacity="0.5"/>
+        <text x="25" y="44" class="chinese-char" font-size="22" fill="#fde68a">德</text>
+        <!-- Info -->
+        <text x="64" y="25" class="card-title" fill="#fbbf24">Book 1: De Jing (First!)</text>
+        <text x="64" y="43" class="card-meta" fill="#fcd34d">Corresponds to received Ch 38 – 81</text>
+        <text x="64" y="61" class="card-desc">Opens with lived ethics &amp; social critique</text>
+      </g>
+
+      <!-- Downward Sequence Arrow -->
+      <g transform="translate(155, 116)">
+        <path d="M0,0 L0,11" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M-4,7 L0,13 L4,7" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
+      </g>
+
+      <!-- Step 2: Dao Jing Second -->
+      <g transform="translate(0, 134)" filter="url(#shadow)">
+        <rect width="326" height="74" rx="10" fill="url(#daoCardGrad)" stroke="#0284c7" stroke-width="1.5"/>
+        <rect x="0" y="0" width="6" height="74" rx="3" fill="#38bdf8"/>
+        <!-- Seal Character -->
+        <circle cx="34" cy="37" r="19" fill="#0369a1" fill-opacity="0.5"/>
+        <text x="25" y="44" class="chinese-char" font-size="22" fill="#bae6fd">道</text>
+        <!-- Info -->
+        <text x="64" y="25" class="card-title" fill="#38bdf8">Book 2: Dao Jing (Second)</text>
+        <text x="64" y="43" class="card-meta" fill="#93c5fd">Corresponds to received Ch 1 – 37</text>
+        <text x="64" y="61" class="card-desc">Grounds human power in cosmic mystery</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Archaeological Callout Banner: The Inversion Key -->
+  <g transform="translate(32, 330)" filter="url(#shadow)">
+    <rect width="696" height="34" rx="8" fill="#1c1917" stroke="#d97706" stroke-width="1.2"/>
+    <text x="16" y="22" class="inversion-label">⚡ The Archaeological Reality:</text>
+    <text x="216" y="22" class="card-desc">The book began as the <tspan font-weight="700" fill="#fbbf24">"De-Dao Jing"</tspan> — practical life came first; cosmology was the ground.</text>
+  </g>
+
+  <!-- Section 2: Thematic Clustering in the 81 Verses -->
+  <g transform="translate(32, 376)">
+    <rect width="696" height="152" rx="12" fill="url(#neutralCardGrad)" stroke="#334155" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect x="0" y="0" width="696" height="4" rx="2" fill="url(#goldGlow)"/>
+
+    <!-- Thematic Header -->
+    <g transform="translate(20, 18)">
+      <circle cx="4" cy="5" r="4" fill="#38bdf8"/>
+      <text x="16" y="10" class="section-head">Core Thematic Clusters Across Both Books</text>
+    </g>
+
+    <!-- 5 Thematic Capsules (Responsive Pills across 2 neat rows) -->
+    <g transform="translate(18, 42)">
+      <!-- Row 1: Pill 1 (Water & Softness) -->
+      <g transform="translate(0, 0)">
+        <rect width="210" height="34" rx="7" fill="#0c4a6e" stroke="#0284c7" stroke-width="1"/>
+        <text x="12" y="22" class="theme-pill-text">💧 Water &amp; Softness <tspan fill="#7dd3fc" font-size="13.5">(Ch 8, 28, 76)</tspan></text>
+      </g>
+
+      <!-- Row 1: Pill 2 (Wu Wei) -->
+      <g transform="translate(218, 0)">
+        <rect width="230" height="34" rx="7" fill="#14532d" stroke="#16a34a" stroke-width="1"/>
+        <text x="12" y="22" class="theme-pill-text">🌿 Wu Wei / Non-Action <tspan fill="#86efac" font-size="13.5">(Ch 2, 29, 37)</tspan></text>
+      </g>
+
+      <!-- Row 1: Pill 3 (The Nameless) -->
+      <g transform="translate(456, 0)">
+        <rect width="204" height="34" rx="7" fill="#312e81" stroke="#6366f1" stroke-width="1"/>
+        <text x="12" y="22" class="theme-pill-text">🌌 The Nameless <tspan fill="#a5b4fc" font-size="13.5">(Ch 1, 4, 14, 25)</tspan></text>
+      </g>
+
+      <!-- Row 2: Pill 4 (Somatic Nourishment / Belly over Eye) -->
+      <g transform="translate(0, 48)">
+        <rect width="324" height="34" rx="7" fill="#701a75" stroke="#c026d3" stroke-width="1"/>
+        <text x="12" y="22" class="theme-pill-text">🫀 Somatic: Belly over Eye <tspan fill="#f0abfc" font-size="13.5">(Ch 10, 12, 16, 55)</tspan></text>
+      </g>
+
+      <!-- Row 2: Pill 5 (Statecraft / Frying Small Fish) -->
+      <g transform="translate(334, 48)">
+        <rect width="326" height="34" rx="7" fill="#78350f" stroke="#d97706" stroke-width="1"/>
+        <text x="12" y="22" class="theme-pill-text">👑 Statecraft: Fry Small Fish <tspan fill="#fde68a" font-size="13.5">(Ch 17, 30, 57, 60)</tspan></text>
+      </g>
+    </g>
+  </g>
+</svg>

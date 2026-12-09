@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 120" width="480" height="120" role="img" aria-label="Shan-shui — mountains and water, in ink">
+  <g fill="none" stroke="#2b2824" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40,86 L96,34 L120,58 L150,30 L196,86 Z" stroke-width="2.6" opacity="0.9"/>
+    <path d="M170,86 L214,46 L240,68 L272,40 L316,86 Z" stroke-width="2.2" opacity="0.6"/>
+    <path d="M300,86 L336,54 L360,72 L392,48 L430,86" stroke-width="1.8" opacity="0.4"/>
+  </g>
+  <g fill="none" stroke="#3f7a86" stroke-linecap="round">
+    <path d="M28,98 C120,90 180,104 260,96 S400,90 452,98" stroke-width="2.2" opacity="0.8"/>
+    <path d="M28,108 C130,100 190,112 270,106 S408,100 452,108" stroke-width="1.5" opacity="0.5"/>
+  </g>
+  <rect x="440" y="18" width="22" height="22" rx="3" fill="none" stroke="#b5443a" stroke-width="2"/>
+  <path d="M445,29 h12 M451,23 v12" stroke="#b5443a" stroke-width="1.8" stroke-linecap="round"/>
+</svg>
