@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><title>The Economy Track</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Armageddon"/><meta property="og:title" content="The Economy Track"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="The Economy Track"/><meta name="twitter:description" content="What the AI war game does to money: three growth regimes, the race between automation and wages, what gets cheap and what stays scarce, the menu of ways to pay people when jobs shrink (UBI, dividends, compute and land taxes), and what history's Engels' pause says about 'chaos first, then good'."/><meta property="og:description" content="What the AI war game does to money: three growth regimes, the race between automation and wages, what gets cheap and what stays scarce, the menu of ways to pay people when jobs shrink (UBI, dividends, compute and land taxes), and what history's Engels' pause says about 'chaos first, then good'."/><meta property="og:image:alt" content="What the AI war game does to money: three growth regimes, the race between automation and wages, what gets cheap and what stays scarce, the menu of ways to pay people when jobs shrink (UBI, dividends, compute and land taxes), and what history's Engels' pause says about 'chaos first, then good'."/><meta property="og:image" content="https://roydsouza.github.io/armageddon/static/og-image.png"/><meta property="og:image:url" content="https://roydsouza.github.io/armageddon/static/og-image.png"/><meta name="twitter:image" content="https://roydsouza.github.io/armageddon/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="roydsouza.github.io/armageddon"/><meta property="og:url" content="https://roydsouza.github.io/armageddon/War-Games/The-Economy-Track"/><meta property="twitter:url" content="https://roydsouza.github.io/armageddon/War-Games/The-Economy-Track"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="What the AI war game does to money: three growth regimes, the race between automation and wages, what gets cheap and what stays scarce, the menu of ways to pay people when jobs shrink (UBI, dividends, compute and land taxes), and what history's Engels' pause says about 'chaos first, then good'."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" spa-preserve/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  padding: 2rem;
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}</style><script src="../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://roydsouza.github.io/armageddon/index.xml"/></head><body data-slug="War-Games/The-Economy-Track"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">Armageddon</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-272"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-272" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../War-Games/">War Games</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>The Economy Track</a></div></nav><h1 class="article-title">The Economy Track</h1><p show-comma="true" class="content-meta"><time datetime="2026-12-13T17:02:34.433Z">Dec 13, 2026</time><span>7 min read</span></p><ul class="tags"><li><a href="../tags/war-games" class="internal tag-link">war-games</a></li><li><a href="../tags/economy" class="internal tag-link">economy</a></li><li><a href="../tags/scenarios" class="internal tag-link">scenarios</a></li></ul></div></div><article class="popover-hint"><p>🌌 <a href="../" class="internal alias" data-slug="index">Armageddon</a> › 🎲 <a href="../War-Games/War-Games" class="internal alias" data-slug="War-Games/War-Games">War Games</a> › 💰 <strong>The Economy Track</strong></p>
+<h1 id="-the-economy-track-growth-wages-prices-and-who-gets-paid">💰 The Economy Track: Growth, Wages, Prices and Who Gets Paid<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-the-economy-track-growth-wages-prices-and-who-gets-paid" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<blockquote class="callout abstract" data-callout="abstract">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>In brief </p></div>
+                  
+                </div>
+<div class="callout-content">
+<p>The big promises (infinite productivity, universal basic income) and the big fears (mass unemployment, collapse) are both claims about <strong>four things</strong>: how fast the economy grows, whether <strong>wages</strong> keep up, what gets <strong>cheaper</strong>, and <strong>how income reaches people</strong> if jobs shrink. Serious economists disagree sharply on the first: one task-based estimate caps the ten-year productivity gain at well under 1%, while models of full automation allow far larger changes. The second is a <strong>race between automation and everything else</strong>. The third is easy: machine-made things get cheap, and land, energy and status don’t. The fourth is a political choice, and it is the one that decides which world we land in.</p>
+</div>
+</blockquote>
+<hr/>
+<h2 id="-three-growth-regimes">📈 Three growth regimes<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-three-growth-regimes" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Regime</th><th>What serious people argue</th><th>Fits worlds</th></tr></thead><tbody><tr><td>🧊 <strong>Modest</strong></td><td>One estimate puts AI’s ten-year boost to total factor productivity at no more than 0.66%, and under 0.53% once harder tasks are allowed for.[6] AI spreads like other big technologies, over decades.[4]</td><td>🧊 · 🌫️</td></tr><tr><td>⚪ <strong>A J-curve</strong></td><td>New general-purpose technologies need years of reorganisation first, so measured productivity dips and then rises: a <em>productivity J-curve</em>.[7]</td><td>🌄 · 🏰</td></tr><tr><td>🚀 <strong>Explosive</strong></td><td>If AI can eventually do <em>every</em> task, the outcome turns on a race between automation and capital; if AI automates the process of growth itself, gains could be broad-based, but bottlenecks in scarce, irreproducible factors could make the wage decline worse.[1]</td><td>🌅 · 🤖 · 👑</td></tr></tbody></table></div>
+<blockquote class="callout think" data-callout="think">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>Why the estimates differ so much </p></div>
+                  
+                </div>
+<div class="callout-content">
+<p>The modest camp measures <strong>what today’s AI does to today’s tasks</strong>. The explosive camp asks <strong>what happens if AI can do all tasks, including inventing better AI</strong>. They aren’t really disagreeing about the same question, which is why Move 1 of the game (engine speed) is the economic fork too.</p>
+</div>
+</blockquote>
+<h2 id="️-the-wage-race">⚖️ The wage race<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#️-the-wage-race" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Korinek and Suh model work as a long list of tasks of rising difficulty, with automation climbing the list.[1]</p>
+<pre><button class="expand-button" aria-label="Expand mermaid diagram" data-view-component="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path fill-rule="evenodd" d="M3.72 3.72a.75.75 0 011.06 1.06L2.56 7h10.88l-2.22-2.22a.75.75 0 011.06-1.06l3.5 3.5a.75.75 0 010 1.06l-3.5 3.5a.75.75 0 11-1.06-1.06l2.22-2.22H2.56l2.22 2.22a.75.75 0 11-1.06 1.06l-3.5-3.5a.75.75 0 010-1.06l3.5-3.5z"></path></svg></button><code class="mermaid" data-clipboard="&quot;flowchart LR\n  A[\&quot;🤖 Automation climbs&lt;br/>the task ladder\&quot;] --> R{\&quot;Who wins&lt;br/>the race?\&quot;}\n  B[\&quot;🏗️ Capital and new tasks&lt;br/>keep up\&quot;] --> R\n  R -->|\&quot;automation is slow enough\&quot;| W1[\&quot;💰 Wages can rise&lt;br/>indefinitely\&quot;]\n  R -->|\&quot;automation outruns capital\&quot;| W2[\&quot;📉 Wages fall&lt;br/>before full automation\&quot;]\n  R -->|\&quot;full automation\&quot;| W3[\&quot;⚠️ Wages collapse:&lt;br/>ownership or transfers\&quot;]&quot;">flowchart LR
+  A[&quot;🤖 Automation climbs&lt;br/>the task ladder&quot;] --> R{&quot;Who wins&lt;br/>the race?&quot;}
+  B[&quot;🏗️ Capital and new tasks&lt;br/>keep up&quot;] --> R
+  R -->|&quot;automation is slow enough&quot;| W1[&quot;💰 Wages can rise&lt;br/>indefinitely&quot;]
+  R -->|&quot;automation outruns capital&quot;| W2[&quot;📉 Wages fall&lt;br/>before full automation&quot;]
+  R -->|&quot;full automation&quot;| W3[&quot;⚠️ Wages collapse:&lt;br/>ownership or transfers&quot;]
+</code><div id="mermaid-container" role="dialog"><div id="mermaid-space"><div class="mermaid-content"></div></div></div></pre>
+<ul>
+<li><strong>The good branch:</strong> if automation proceeds slowly enough, there’s always enough work for humans, and wages may rise forever.[1]</li>
+<li><strong>The bad branch:</strong> if human abilities have a ceiling and full automation is reached, wages collapse; they can fall earlier if automation outpaces capital.[1]</li>
+<li><strong>What it means (🔮):</strong> if the engine takes off, <strong>jobs stop being a reliable way to share the wealth</strong>. Ownership and transfers have to take over. That is the economic reason Move 3 matters.</li>
+</ul>
+<h2 id="-what-gets-cheap-what-stays-scarce-">🛒 What gets cheap, what stays scarce (🔮)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-what-gets-cheap-what-stays-scarce-" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Gets cheaper</th><th>Stays scarce (or gets dearer)</th></tr></thead><tbody><tr><td>Anything made of <strong>information</strong>: advice, design, code, translation, tutoring</td><td><strong>Land</strong> and housing in good places</td></tr><tr><td><strong>Manufactured goods</strong>, once robots scale</td><td><strong>Energy</strong> (AI itself is hungry) → <a href="../Taxonomy/Compute-and-Energy" class="internal alias" data-slug="Taxonomy/Compute-and-Energy">Compute and Energy</a></td></tr><tr><td><strong>Logistics</strong>: driving, warehousing, delivery</td><td><strong>Human attention, trust and care</strong></td></tr><tr><td><strong>Medicine</strong> that can be designed and made by machines</td><td><strong>Status</strong> goods, live experiences, the handmade</td></tr></tbody></table></div>
+<p><em>The pattern: AI lowers the cost of what can be copied or automated; whatever is fixed in supply captures the gains. That is why rent can eat a wage even while goods get cheap (world 🤖).</em></p>
+<h2 id="-if-jobs-shrink-how-do-people-get-paid-">🧾 If jobs shrink, how do people get paid? (🔮)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-if-jobs-shrink-how-do-people-get-paid-" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Option</th><th>How it works</th><th>Trade-off</th></tr></thead><tbody><tr><td><strong>Universal basic income</strong><br/><em>fits 🌅</em></td><td>A flat monthly payment to everyone</td><td>➕ Simple, no stigma<br/>➖ Costly; does nothing about <em>meaning</em></td></tr><tr><td><strong>AI dividend / sovereign fund</strong><br/><em>fits 🌅 · 🌄</em></td><td>The public owns a slice of AI companies or compute, and pays dividends (like a national oil fund)</td><td>➕ Shares the upside; grows with the boom<br/>➖ Needs ownership stakes taken early</td></tr><tr><td><strong>Compute or token tax</strong><br/><em>fits 🌄 · 🏰</em></td><td>Tax AI use at the source</td><td>➕ Taxes the new engine of growth<br/>➖ Pushes compute offshore unless coordinated</td></tr><tr><td><strong>Land value tax</strong><br/><em>fits 🤖 → 🌄</em></td><td>Tax the scarce thing that captures the gains</td><td>➕ Hard to dodge; targets rent<br/>➖ Politically brutal</td></tr><tr><td><strong>Shorter working week</strong><br/><em>fits 🧊 · 🌄</em></td><td>Share the remaining work</td><td>➕ Keeps people working and connected<br/>➖ Doesn’t help if whole jobs vanish</td></tr><tr><td><strong>Job guarantee and care economy</strong><br/><em>fits 🌄 · 🏰</em></td><td>Public funding for human work AI can’t replace (care, teaching, community)</td><td>➕ Purpose as well as pay<br/>➖ Expensive; can feel make-work</td></tr></tbody></table></div>
+<blockquote class="callout think" data-callout="think">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>Our read (🔮) </p></div>
+                  
+                </div>
+<div class="callout-content">
+<p>None of these is enough alone, and all are easier to set up <strong>before</strong> the shock than during it. The worlds that land well (🌅, 🌄) are the ones where some version arrives during the dip, not a decade after it.</p>
+</div>
+</blockquote>
+<h2 id="️-chaos-first-then-good-the-engels-pause">🕰️ “Chaos first, then good?”: the Engels’ pause<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#️-chaos-first-then-good-the-engels-pause" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>The closest historical rehearsal is Britain’s industrial revolution. In the first half of the 19th century, <strong>the real wage stagnated while output per worker expanded</strong>; then, between 1840 and 1900, output per worker rose by 90% and real wages by 123%.[14] Economist Robert Allen named the stall <strong>Engels’ pause</strong>.</p>
+<p>What to take from it (🔮):</p>
+<ul>
+<li><strong>The good ending came:</strong> after 1840, real wages rose faster than output per worker.</li>
+<li><strong>It took about two generations.</strong> People who lost their livelihoods in the 1810s mostly didn’t live to see the recovery.</li>
+<li><strong>Why it ended is still argued.</strong> Allen’s own model points to capital accumulation finally catching up with the new technology;[14] other historians stress the reforms of the era (factory laws, wider voting rights, unions, schooling). The game takes the cautious lesson: <strong>the convergence is possible, but nothing promises it will be quick.</strong></li>
+</ul>
+<p>So the “chaos first, then good” hunch is the world 🌄 <strong>The Long J</strong>. The question the game keeps asking is: <strong>can we make the dip shorter this time?</strong></p>
+<h2 id="-what-to-watch">📡 What to watch<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-what-to-watch" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Indicator</th><th>Why it matters</th><th>Where we track it</th></tr></thead><tbody><tr><td><strong>Labour’s share of income</strong></td><td>Falling while GDP rises = the 🤖 road</td><td><a href="../Taxonomy/Work-and-the-Economy" class="internal alias" data-slug="Taxonomy/Work-and-the-Economy">Work and the Economy</a></td></tr><tr><td><strong>Productivity statistics</strong></td><td>A break upward = the J-curve turning</td><td><a href="../Taxonomy/Work-and-the-Economy" class="internal alias" data-slug="Taxonomy/Work-and-the-Economy">Work and the Economy</a></td></tr><tr><td><strong>Unemployment in exposed jobs</strong>, especially for young workers</td><td>The first place a shock shows</td><td><a href="../Playbooks/Jobs-and-Careers" class="internal alias" data-slug="Playbooks/Jobs-and-Careers">Jobs and Careers</a></td></tr><tr><td><strong>Price per unit of AI work</strong></td><td>Falling fast = the engine is spreading</td><td><a href="../Taxonomy/Money-and-Markets" class="internal alias" data-slug="Taxonomy/Money-and-Markets">Money and Markets</a></td></tr><tr><td><strong>Humanoid robot price and shipments</strong></td><td>Physical work enters the race</td><td><a href="../Taxonomy/Robotics-and-Embodied-AI" class="internal alias" data-slug="Taxonomy/Robotics-and-Embodied-AI">Robotics and Embodied AI</a></td></tr><tr><td><strong>New income-support laws</strong></td><td>Move 3 in action</td><td><a href="../Taxonomy/Governance-and-Policy" class="internal alias" data-slug="Taxonomy/Governance-and-Policy">Governance and Policy</a></td></tr></tbody></table></div>
+<p>Back to <strong><a href="../War-Games/War-Games" class="internal alias" data-slug="War-Games/War-Games">War Games</a></strong> · The worlds: <strong><a href="../War-Games/Landing-Worlds" class="internal alias" data-slug="War-Games/Landing-Worlds">Landing Worlds</a></strong></p>
+<h2 id="sources">Sources<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#sources" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>[1] <a href="https://www.nber.org/papers/w32255" class="external">https://www.nber.org/papers/w32255<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Korinek &amp; Suh (NBER, March 2024): Scenarios for the Transition to AGI
+> “The effects on wages depend on a race between automation and capital accumulation”
+> “if the complexity of tasks that humans can perform is bounded and full automation is reached, then wages collapse”
+[4] <a href="https://knightcolumbia.org/content/ai-as-normal-technology" class="external">https://knightcolumbia.org/content/ai-as-normal-technology<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Narayanan &amp; Kapoor (Knight Institute, 15 April 2025): AI as Normal Technology
+> “We articulate a vision of artificial intelligence (AI) as normal technology”
+[6] <a href="https://www.nber.org/papers/w32487" class="external">https://www.nber.org/papers/w32487<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Acemoglu (NBER, May 2024): The Simple Macroeconomics of AI
+> “no more than a 0.66% increase in total factor productivity (TFP) over 10 years”
+> “predicted to be less than 0.53%”
+[7] <a href="https://www.nber.org/papers/w25148" class="external">https://www.nber.org/papers/w25148<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Brynjolfsson, Rock &amp; Syverson (NBER, rev. January 2020): The Productivity J-Curve
+> “Our model generates a Productivity J-Curve that can explain the productivity slowdowns often accompanying the advent of GPTs, as well as the increase in productivity later”
+[14] <a href="https://doi.org/10.1016/j.eeh.2009.04.004" class="external">https://doi.org/10.1016/j.eeh.2009.04.004<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Allen (Explorations in Economic History, 2009): Engels’ pause (quotes checked against the author’s copy, Nuffield College)
+> “In the first half of the 19th century, the real wage stagnated while output per worker expanded”
+> “Between 1840 and 1900, output per worker increased by 90% and the real wage by 123%”</p></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-117" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#-the-economy-track-growth-wages-prices-and-who-gets-paid" data-for="-the-economy-track-growth-wages-prices-and-who-gets-paid">💰 The Economy Track: Growth, Wages, Prices and Who Gets Paid</a></li><li class="depth-1"><a href="#-three-growth-regimes" data-for="-three-growth-regimes">📈 Three growth regimes</a></li><li class="depth-1"><a href="#️-the-wage-race" data-for="️-the-wage-race">⚖️ The wage race</a></li><li class="depth-1"><a href="#-what-gets-cheap-what-stays-scarce-" data-for="-what-gets-cheap-what-stays-scarce-">🛒 What gets cheap, what stays scarce (🔮)</a></li><li class="depth-1"><a href="#-if-jobs-shrink-how-do-people-get-paid-" data-for="-if-jobs-shrink-how-do-people-get-paid-">🧾 If jobs shrink, how do people get paid? (🔮)</a></li><li class="depth-1"><a href="#️-chaos-first-then-good-the-engels-pause" data-for="️-chaos-first-then-good-the-engels-pause">🕰️ “Chaos first, then good?”: the Engels’ pause</a></li><li class="depth-1"><a href="#-what-to-watch" data-for="-what-to-watch">📡 What to watch</a></li><li class="depth-1"><a href="#sources" data-for="sources">Sources</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="../War-Games/The-Decision-Tree" class="internal">The Decision Tree</a></li><li><a href="../War-Games/War-Games" class="internal">War Games</a></li><li><a href="../" class="internal">Armageddon</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://roydsouza.github.io/">Roy Peter D'Souza</a></li></ul></footer></div></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module">function f(i,e){if(!i)return;function r(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function t(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}i?.addEventListener("click",r),window.addCleanup(()=>i?.removeEventListener("click",r)),document.addEventListener("keydown",t),window.addCleanup(()=>document.removeEventListener("keydown",t))}function y(i){for(;i.firstChild;)i.removeChild(i.firstChild)}var h=class{constructor(e,r){this.container=e;this.content=r;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),r=this.onMouseMove.bind(this),t=this.onMouseUp.bind(this),o=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",r),document.addEventListener("mouseup",t),window.addEventListener("resize",o),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",r),()=>document.removeEventListener("mouseup",t),()=>window.removeEventListener("resize",o))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let r=this.createButton("+",()=>this.zoom(.1)),t=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(t),e.appendChild(o),e.appendChild(r),this.container.appendChild(e)}createButton(e,r){let t=document.createElement("button");return t.textContent=e,t.className="mermaid-control-button",t.addEventListener("click",r),window.addCleanup(()=>t.removeEventListener("click",r)),t}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}zoom(e){let r=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),t=this.content.getBoundingClientRect(),o=t.width/2,n=t.height/2,c=r-this.scale;this.currentPan.x-=o*c,this.currentPan.y-=n*c,this.scale=r,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){this.scale=1;let e=this.content.querySelector("svg");this.currentPan={x:e.getBoundingClientRect().width/2,y:e.getBoundingClientRect().height/2},this.updateTransform()}},C=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],E;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;E||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let r=E.default,t=new WeakMap;for(let n of e)t.set(n,n.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let a=t.get(s);a&&(s.innerHTML=a)}let n=C.reduce((s,a)=>(s[a]=window.getComputedStyle(document.documentElement).getPropertyValue(a),s),{}),c=document.documentElement.getAttribute("saved-theme")==="dark";r.initialize({startOnLoad:!1,securityLevel:"loose",theme:c?"dark":"base",themeVariables:{fontFamily:n["--codeFont"],primaryColor:n["--light"],primaryTextColor:n["--darkgray"],primaryBorderColor:n["--tertiary"],lineColor:n["--darkgray"],secondaryColor:n["--secondary"],tertiaryColor:n["--tertiary"],clusterBkg:n["--light"],edgeLabelBackground:n["--highlight"]}}),await r.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let n=0;n<e.length;n++){let v=function(){let g=l.querySelector("#mermaid-space"),m=l.querySelector(".mermaid-content");if(!m)return;y(m);let w=c.querySelector("svg").cloneNode(!0);m.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new h(g,m)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},c=e[n],s=c.parentElement,a=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(a),L=a.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),f(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="../postscript.js" type="module"></script></html>

@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><title>Shock Cards</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Armageddon"/><meta property="og:title" content="Shock Cards"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Shock Cards"/><meta name="twitter:description" content="Ten wildcards for the AI war game (war, pandemic, climate, upheaval, a crash, cyber, a solar storm, a crypto break, a miracle and a scare): how often each happens, what it does to a slow-AI world and a fast-AI world, and which dials it turns."/><meta property="og:description" content="Ten wildcards for the AI war game (war, pandemic, climate, upheaval, a crash, cyber, a solar storm, a crypto break, a miracle and a scare): how often each happens, what it does to a slow-AI world and a fast-AI world, and which dials it turns."/><meta property="og:image:alt" content="Ten wildcards for the AI war game (war, pandemic, climate, upheaval, a crash, cyber, a solar storm, a crypto break, a miracle and a scare): how often each happens, what it does to a slow-AI world and a fast-AI world, and which dials it turns."/><meta property="og:image" content="https://roydsouza.github.io/armageddon/static/og-image.png"/><meta property="og:image:url" content="https://roydsouza.github.io/armageddon/static/og-image.png"/><meta name="twitter:image" content="https://roydsouza.github.io/armageddon/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="roydsouza.github.io/armageddon"/><meta property="og:url" content="https://roydsouza.github.io/armageddon/War-Games/Shock-Cards"/><meta property="twitter:url" content="https://roydsouza.github.io/armageddon/War-Games/Shock-Cards"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="Ten wildcards for the AI war game (war, pandemic, climate, upheaval, a crash, cyber, a solar storm, a crypto break, a miracle and a scare): how often each happens, what it does to a slow-AI world and a fast-AI world, and which dials it turns."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" spa-preserve/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  padding: 2rem;
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}</style><script src="../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://roydsouza.github.io/armageddon/index.xml"/></head><body data-slug="War-Games/Shock-Cards"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">Armageddon</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-269"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-269" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../War-Games/">War Games</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>Shock Cards</a></div></nav><h1 class="article-title">Shock Cards</h1><p show-comma="true" class="content-meta"><time datetime="2026-12-13T17:02:34.428Z">Dec 13, 2026</time><span>10 min read</span></p><ul class="tags"><li><a href="../tags/war-games" class="internal tag-link">war-games</a></li><li><a href="../tags/scenarios" class="internal tag-link">scenarios</a></li><li><a href="../tags/risk" class="internal tag-link">risk</a></li></ul></div></div><article class="popover-hint"><p>🌌 <a href="../" class="internal alias" data-slug="index">Armageddon</a> › 🎲 <a href="../War-Games/War-Games" class="internal alias" data-slug="War-Games/War-Games">War Games</a> › 🃏 <strong>Shock Cards</strong></p>
+<h1 id="-shock-cards-the-rest-of-the-world-doesnt-wait">🃏 Shock Cards: The Rest of the World Doesn’t Wait<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-shock-cards-the-rest-of-the-world-doesnt-wait" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<blockquote class="callout abstract" data-callout="abstract">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>In brief </p></div>
+                  
+                </div>
+<div class="callout-content">
+<p>AI won’t arrive in a quiet world. Wars, pandemics, heatwaves, elections and crashes will hit at the same time, and <strong>the same shock plays very differently depending on how far AI has got.</strong> A pandemic in a slow-AI world is 2020 again; in a fast-AI world it may be beaten in months, or it may have been <em>made</em> with AI’s help. Here are ten cards: eight hard ones, one lucky one, one warning. <strong>One of them, the crypto break, was partly drawn in December 2026.</strong> Each gives a rough frequency (sourced where a real base rate exists), its effect in a 🧊 slow world and a 🚀 fast world, and the dials it turns.</p>
+</div>
+</blockquote>
+<blockquote class="callout tip" data-callout="tip">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>🎲 In the game </p></div>
+                  
+                </div>
+<div class="callout-content">
+<p>At each move, roll one die: on a <strong>5 or 6</strong>, draw a card (roll two dice and use the table below). Shocks stack across moves (and, in the table version, Nature can hold a card back to land two at once): two hard cards in one game is a very bad decade. → <a href="../War-Games/Play-a-Game" class="internal alias" data-slug="War-Games/Play-a-Game">Play a Game</a></p>
+</div>
+</blockquote>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>2d6</th><th>Card</th></tr></thead><tbody><tr><td>2</td><td>☀️ Solar superstorm</td></tr><tr><td>3</td><td>🔐 Crypto break</td></tr><tr><td>4</td><td>💻 Cyber blackout</td></tr><tr><td>5</td><td>🦠 Pandemic</td></tr><tr><td>6</td><td>🌡️ Climate shock</td></tr><tr><td>7</td><td>🗳️ Upheaval</td></tr><tr><td>8</td><td>📉 The crash</td></tr><tr><td>9</td><td>🌡️ Climate shock</td></tr><tr><td>10</td><td>🚨 The scare</td></tr><tr><td>11</td><td>💊 The miracle</td></tr><tr><td>12</td><td>⚔️ Great-power war</td></tr></tbody></table></div>
+<p><em>The table is a game device: it makes common shocks common and rare ones rare, roughly (climate gets two rows because it is already under way). It is not a forecast.</em></p>
+<hr/>
+<h2 id="️-great-power-war-or-the-taiwan-blockade">⚔️ Great-power war (or the Taiwan blockade)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#️-great-power-war-or-the-taiwan-blockade" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>How often (🔮 plus one market reading):</strong> rare in any given year, catastrophic when it comes. The vault’s own bet on a Taiwan chip shock (blockade, quarantine or a halt at TSMC’s leading edge) by October 2027 stands at <strong>5%</strong>, in line with prediction markets at the time it was made. → <a href="../Forecasts/Prediction-Log" class="internal alias" data-slug="Forecasts/Prediction-Log">Prediction Log</a></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>In a 🧊 slow world</th><th>In a 🚀 fast world</th></tr></thead><tbody><tr><td>Chips stop; AI progress freezes for years; a global recession</td><td>AI becomes the decisive weapon; drones and autonomous systems at scale; a race with no brakes</td></tr></tbody></table></div>
+<p><strong>Turns:</strong> 🏰 Power → ⚔️ Race · 🚀 Engine → 🧊 (if the chips stop) · 🛡️ Control ↓</p>
+<h2 id="-pandemic-natural-or-engineered">🦠 Pandemic (natural or engineered)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-pandemic-natural-or-engineered" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>How often (✅ for natural ones, from one statistical model):</strong> a study of epidemics since 1600 (as corrected in 2023) puts the yearly probability of an outbreak as intense as the 1918 flu at 0.11–0.89%, a mean recurrence of about 879 years today; using the rate at which new diseases emerged in 2000–2019, an outbreak of COVID’s intensity recurs about every 129 years.[9][15] Those numbers rest on the model’s assumptions and its historical record, and the same study estimates that disease emergence linked to environmental change could make extreme epidemics up to three times as likely in the coming decades,[9] a link to the climate card below. <strong>Engineered</strong> pathogens are the worry that AI adds. → <a href="../Taxonomy/The-Flip-Side" class="internal alias" data-slug="Taxonomy/The-Flip-Side">The Flip Side</a></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>In a 🧊 slow world</th><th>In a 🚀 fast world</th></tr></thead><tbody><tr><td>2020 again: lockdowns, remote work, an automation push</td><td>Faster vaccines and treatments <em>if</em> the hoped-for compression of medicine arrives (an aspiration, not a fact);[3] <em>or</em> a pathogen designed with AI help</td></tr></tbody></table></div>
+<p><strong>Turns:</strong> 🤖 Robots ↑ (contactless work) · 🏛️ Institutions: tested · 🛡️ Control ↓ if engineered</p>
+<h2 id="️-climate-shock-heat-harvests-migration">🌡️ Climate shock (heat, harvests, migration)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#️-climate-shock-heat-harvests-migration" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>How often (✅ for the temperature trend; 🔮 for the shocks):</strong> 2024 was the first calendar year more than 1.5°C above the pre-industrial level, and much of the Northern Hemisphere saw more days than average of strong heat stress.[12] The WMO’s 2026 update gives a 91% chance that at least one year between 2026 and 2030 temporarily exceeds 1.5°C.[16] A single hot year is not the Paris threshold, which is about warming averaged over decades; in 2025 that long-term average was still below 1.5°C.[11] Those are temperature facts, not a rate for failed harvests or deadly heatwaves; our lean is that such shocks get more common as the line is crossed.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>In a 🧊 slow world</th><th>In a 🚀 fast world</th></tr></thead><tbody><tr><td>Food prices, migration pressure, politics hardens</td><td>AI’s power hunger collides with climate goals, <em>or</em> AI speeds up batteries, grids and materials</td></tr></tbody></table></div>
+<p><strong>Turns:</strong> 🏛️ Institutions ↓ · 🏰 Power: rich vs poor countries split → <a href="../Taxonomy/Compute-and-Energy" class="internal alias" data-slug="Taxonomy/Compute-and-Energy">Compute and Energy</a></p>
+<h2 id="️-upheaval-populism-unrest-a-coup-a-contested-election">🗳️ Upheaval (populism, unrest, a coup, a contested election)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#️-upheaval-populism-unrest-a-coup-a-contested-election" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>How often (🔮):</strong> one of the commonest cards. Every major democracy will hold several elections before 2040, and AI-made persuasion and fakes raise the temperature.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>In a 🧊 slow world</th><th>In a 🚀 fast world</th></tr></thead><tbody><tr><td>Familiar politics: trade wars, culture wars, gridlock</td><td>”The robot question” decides elections; AI-run propaganda; a party of the displaced</td></tr></tbody></table></div>
+<p><strong>Turns:</strong> 🏛️ Institutions ↓ · 🏰 Power → 🏰 or ⚔️</p>
+<h2 id="-the-crash-the-ai-investment-bust-or-a-debt-crisis">📉 The crash (the AI investment bust, or a debt crisis)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-the-crash-the-ai-investment-bust-or-a-debt-crisis" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>How often (🔮):</strong> every big infrastructure boom (canals, railways, telecoms) has had a bust; AI’s capital spending is historic. → <a href="../Forecasts/AI-Compute-Economics-—-Chips,-Power,-and-the-Capex-Cycle" class="internal alias" data-slug="Forecasts/AI-Compute-Economics-—-Chips,-Power,-and-the-Capex-Cycle">The capex cycle</a></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>In a 🧊 slow world</th><th>In a 🚀 fast world</th></tr></thead><tbody><tr><td>The bubble pops; a lost few years; AI moves on more slowly</td><td>A crash among the also-rans hands the winners everything</td></tr></tbody></table></div>
+<p><strong>Turns:</strong> 🚀 Engine ↓ (briefly) · 🏰 Power → 🏰 · 🏛️ Institutions: tested</p>
+<h2 id="-cyber-blackout-grid-banks-or-hospitals-down">💻 Cyber blackout (grid, banks or hospitals down)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-cyber-blackout-grid-banks-or-hospitals-down" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>How often (🔮):</strong> small ones are routine; a country-scale one is rare so far. AI helps attackers and defenders both. → <a href="../Taxonomy/The-Flip-Side" class="internal alias" data-slug="Taxonomy/The-Flip-Side">The Flip Side</a> · <a href="../Playbooks/Digital-Safety" class="internal alias" data-slug="Playbooks/Digital-Safety">Digital Safety</a></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>In a 🧊 slow world</th><th>In a 🚀 fast world</th></tr></thead><tbody><tr><td>A few bad days; a security spending spree</td><td>Machine-speed attacks <em>and</em> machine-speed defence; who wins is a race</td></tr></tbody></table></div>
+<p><strong>Turns:</strong> 🛡️ Control ↓ · 🏛️ Institutions: a scare can unite</p>
+<h2 id="️-solar-superstorm-a-carrington-event">☀️ Solar superstorm (a Carrington event)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#️-solar-superstorm-a-carrington-event" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>How often (✅ estimate):</strong> a 2012 study put the chance of another Carrington-scale storm in the following decade at about 12%.[10] What it would do to satellites and grids today is our sketch (🔮): damage could take a long time to repair.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>In a 🧊 slow world</th><th>In a 🚀 fast world</th></tr></thead><tbody><tr><td>Expensive, painful, survivable</td><td>A world that runs on data centres and robots stops harder, unless it was hardened</td></tr></tbody></table></div>
+<p><strong>Turns:</strong> 🚀 Engine ↓ (temporarily) · 🏛️ Institutions: tested</p>
+<h2 id="-crypto-break-q-day-or-ai-finds-the-crack-first">🔐 Crypto break (Q-Day, or AI finds the crack first)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-crypto-break-q-day-or-ai-finds-the-crack-first" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>How often (✅ this card is already on the table):</strong> the card used to mean “Q-Day”, a quantum computer breaking today’s encryption, and that still hasn’t happened. But in December 2026 a second road opened: US officials said American AI companies had <strong>disclosed discoveries that affect the security of some cryptography in use</strong>, while judging that they pose no immediate and widespread threat,[19] and NIST said organisations should <strong>aggressively accelerate</strong> their move to post-quantum cryptography, with a more aggressive deprecation timeline to come.[20] No method has been published. The living, sourced timeline is kept on <em>The Curve Alarm</em>.[21] → <a href="../Convergence/AI-×-Crypto-×-Quantum-×-DeFi" class="internal alias" data-slug="Convergence/AI-×-Crypto-×-Quantum-×-DeFi">AI × Crypto × Quantum × DeFi</a> · <a href="../Taxonomy/Quantum-Computing" class="internal alias" data-slug="Taxonomy/Quantum-Computing">Quantum Computing</a></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>In a 🧊 slow world</th><th>In a 🚀 fast world</th></tr></thead><tbody><tr><td>A scramble to replace encryption; old secrets exposed; payments and wallets on old curves at risk</td><td>The same, while AI agents hold the keys to everything; the labs that found the crack hold enormous power</td></tr></tbody></table></div>
+<p><strong>Turns:</strong> 🛡️ Control ↓ · 🏰 Power → whoever finds (or hides) the next break</p>
+<h2 id="-the-miracle-the-lucky-card">💊 The miracle (the lucky card)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-the-miracle-the-lucky-card" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>How often (🔮):</strong> a cure for a major disease, cheap fusion, a materials breakthrough. Rare, but AI raises the odds: one lab leader argues AI could compress 50–100 years of biology and medicine into 5–10.[3] Treat that as an aspiration to watch, not a fact.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>In a 🧊 slow world</th><th>In a 🚀 fast world</th></tr></thead><tbody><tr><td>One great gift, slowly distributed</td><td>Many at once; the fight becomes who gets them → <a href="../Playbooks/The-Access-Divide" class="internal alias" data-slug="Playbooks/The-Access-Divide">The Access Divide</a></td></tr></tbody></table></div>
+<p><strong>Turns:</strong> 🏛️ Institutions ↑ (legitimacy) · 🏰 Power: decides who benefits</p>
+<h2 id="-the-scare-a-serious-but-survivable-ai-incident">🚨 The scare (a serious but survivable AI incident)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-the-scare-a-serious-but-survivable-ai-incident" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>How often (🔮):</strong> as capability rises, likely at least once. What it does depends on the response. <em>AI 2027</em> turns on a moment like this; its authors found racing on the more plausible response, and wrote the “slowdown” as the branch where humans stay in control.[2]</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>In a 🧊 slow world</th><th>In a 🚀 fast world</th></tr></thead><tbody><tr><td>Rules tighten; a few products withdrawn</td><td>The fork: pause and verify, <em>or</em> ignore it and race on</td></tr></tbody></table></div>
+<p><strong>Turns:</strong> 🛡️ Control ↑ (if heeded) · 🏛️ Institutions ↑ · 🏰 Power: treaties become possible</p>
+<hr/>
+<blockquote class="callout think" data-callout="think">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>Why the cards matter more than they seem </p></div>
+                  
+                </div>
+<div class="callout-content">
+<p>Most AI forecasts imagine AI in a vacuum. The shocks are why the <strong>middle of the road is bumpy even in the good worlds</strong>: climate and upheaval are the commonest cards, and the climate deck gets thicker every year. It’s also why <strong>robust moves</strong> (savings, skills, community, safety rules) beat clever bets. → <a href="../Forecasts/Scenarios#-what-to-do-in-every-world-" class="internal alias" data-slug="Forecasts/Scenarios">What to do in every world</a></p>
+</div>
+</blockquote>
+<p>Next: how the shocks combine with the dials, move by move → <strong><a href="../War-Games/The-Decision-Tree" class="internal alias" data-slug="War-Games/The-Decision-Tree">The Decision Tree</a></strong></p>
+<h2 id="sources">Sources<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#sources" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>[2] <a href="https://ai-2027.com" class="external">https://ai-2027.com<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Kokotajlo et al. (April 2025): AI 2027
+> “We wrote two endings: a “slowdown” and a “race” ending”
+[3] <a href="https://www.darioamodei.com/essay/machines-of-loving-grace" class="external">https://www.darioamodei.com/essay/machines-of-loving-grace<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Amodei (October 2024): Machines of Loving Grace
+> “compress the progress that human biologists would have achieved over the next 50-100 years into 5-10 years”
+[9] <a href="https://www.pnas.org/doi/10.1073/pnas.2105482118" class="external">https://www.pnas.org/doi/10.1073/pnas.2105482118<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Marani et al. (PNAS, August 2021): Intensity and frequency of extreme novel epidemics
+> “varies between 0.27 and 1.9% from 1600 to present, while its mean recurrence time today is 400 y”
+> “the yearly probability of occurrence of extreme epidemics can increase up to threefold in the coming decades”
+[10] <a href="https://ntrs.nasa.gov/citations/20120003491" class="external">https://ntrs.nasa.gov/citations/20120003491<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Riley (Space Weather, 2012): On the Probability of Occurrence of Extreme Space Weather Events
+> “the probability of another Carrington event (based on Dst less than - 850 nT) occurring within the next decade is approximately 12%”
+[11] <a href="https://wmo.int/news/media-centre/global-climate-predictions-show-temperatures-expected-remain-or-near-record-levels-coming-5-years" class="external">https://wmo.int/news/media-centre/global-climate-predictions-show-temperatures-expected-remain-or-near-record-levels-coming-5-years<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — WMO (May 2025): Global Annual to Decadal Climate Update 2025-2029
+> “70% chance that 5-year average warming for 2025-2029 will be more than 1.5 °C”
+> “Long-term warming (averaged over decades) remains below 1.5°C”
+[12] <a href="https://climate.copernicus.eu/copernicus-2024-first-year-exceed-15degc-above-pre-industrial-level" class="external">https://climate.copernicus.eu/copernicus-2024-first-year-exceed-15degc-above-pre-industrial-level<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Copernicus (January 2025): 2024 the first year to exceed 1.5°C
+> “2024 is the first calendar year that has reached more than 1.5°C above the pre-industrial level”
+> “Much of the Northern Hemisphere experienced more days than average with at least ‘strong heat stress’ during 2024”
+[15] <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10041107" class="external">https://pmc.ncbi.nlm.nih.gov/articles/PMC10041107<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — PNAS (2023): Correction for Marani et al., Intensity and frequency of extreme novel epidemics
+> “varies between 0.11 and 0.89% from 1600 to present, while its mean recurrence time today is 879 y”
+> “this intensity corresponds to an average recurrence time of 129 y”
+[16] <a href="https://wmo.int/resources/publication-series/wmo-global-annual-decadal-climate-update/global-annual-decadal-climate-update-2026-2035" class="external">https://wmo.int/resources/publication-series/wmo-global-annual-decadal-climate-update/global-annual-decadal-climate-update-2026-2035<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — WMO (2026): Global Annual to Decadal Climate Update 2026-2035
+> “It is very likely (91% chance) that the global mean near-surface temperature will temporarily exceed 1.5°C above the 1850-1900 average levels for at least one year between 2026 and 2030”
+[19] <a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities" class="external">https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — ONCD, NSA &amp; CISA (2 December 2026): Joint statement on recent advances in cryptographic and cybersecurity capabilities
+> “recent SI advances do not present an immediate and widespread threat to that cryptography”
+[20] <a href="https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security" class="external">https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — NIST (3 December 2026): Statement on implications of recent research on cryptographic security
+> “organizations should aggressively accelerate their planned transition to post quantum cryptography (PQC)”
+[21] <a href="https://roydsouza.github.io/cryptocalypse/The-Curve-Alarm" class="external">https://roydsouza.github.io/cryptocalypse/The-Curve-Alarm<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Cryptocalypse (living status page): The Curve Alarm</p></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-114" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#-shock-cards-the-rest-of-the-world-doesnt-wait" data-for="-shock-cards-the-rest-of-the-world-doesnt-wait">🃏 Shock Cards: The Rest of the World Doesn’t Wait</a></li><li class="depth-1"><a href="#️-great-power-war-or-the-taiwan-blockade" data-for="️-great-power-war-or-the-taiwan-blockade">⚔️ Great-power war (or the Taiwan blockade)</a></li><li class="depth-1"><a href="#-pandemic-natural-or-engineered" data-for="-pandemic-natural-or-engineered">🦠 Pandemic (natural or engineered)</a></li><li class="depth-1"><a href="#️-climate-shock-heat-harvests-migration" data-for="️-climate-shock-heat-harvests-migration">🌡️ Climate shock (heat, harvests, migration)</a></li><li class="depth-1"><a href="#️-upheaval-populism-unrest-a-coup-a-contested-election" data-for="️-upheaval-populism-unrest-a-coup-a-contested-election">🗳️ Upheaval (populism, unrest, a coup, a contested election)</a></li><li class="depth-1"><a href="#-the-crash-the-ai-investment-bust-or-a-debt-crisis" data-for="-the-crash-the-ai-investment-bust-or-a-debt-crisis">📉 The crash (the AI investment bust, or a debt crisis)</a></li><li class="depth-1"><a href="#-cyber-blackout-grid-banks-or-hospitals-down" data-for="-cyber-blackout-grid-banks-or-hospitals-down">💻 Cyber blackout (grid, banks or hospitals down)</a></li><li class="depth-1"><a href="#️-solar-superstorm-a-carrington-event" data-for="️-solar-superstorm-a-carrington-event">☀️ Solar superstorm (a Carrington event)</a></li><li class="depth-1"><a href="#-crypto-break-q-day-or-ai-finds-the-crack-first" data-for="-crypto-break-q-day-or-ai-finds-the-crack-first">🔐 Crypto break (Q-Day, or AI finds the crack first)</a></li><li class="depth-1"><a href="#-the-miracle-the-lucky-card" data-for="-the-miracle-the-lucky-card">💊 The miracle (the lucky card)</a></li><li class="depth-1"><a href="#-the-scare-a-serious-but-survivable-ai-incident" data-for="-the-scare-a-serious-but-survivable-ai-incident">🚨 The scare (a serious but survivable AI incident)</a></li><li class="depth-1"><a href="#sources" data-for="sources">Sources</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="../War-Games/Play-a-Game" class="internal">Play a Game</a></li><li><a href="../War-Games/The-Board" class="internal">The Board</a></li><li><a href="../War-Games/War-Games" class="internal">War Games</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://roydsouza.github.io/">Roy Peter D'Souza</a></li></ul></footer></div></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module">function f(i,e){if(!i)return;function r(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function t(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}i?.addEventListener("click",r),window.addCleanup(()=>i?.removeEventListener("click",r)),document.addEventListener("keydown",t),window.addCleanup(()=>document.removeEventListener("keydown",t))}function y(i){for(;i.firstChild;)i.removeChild(i.firstChild)}var h=class{constructor(e,r){this.container=e;this.content=r;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),r=this.onMouseMove.bind(this),t=this.onMouseUp.bind(this),o=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",r),document.addEventListener("mouseup",t),window.addEventListener("resize",o),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",r),()=>document.removeEventListener("mouseup",t),()=>window.removeEventListener("resize",o))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let r=this.createButton("+",()=>this.zoom(.1)),t=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(t),e.appendChild(o),e.appendChild(r),this.container.appendChild(e)}createButton(e,r){let t=document.createElement("button");return t.textContent=e,t.className="mermaid-control-button",t.addEventListener("click",r),window.addCleanup(()=>t.removeEventListener("click",r)),t}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}zoom(e){let r=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),t=this.content.getBoundingClientRect(),o=t.width/2,n=t.height/2,c=r-this.scale;this.currentPan.x-=o*c,this.currentPan.y-=n*c,this.scale=r,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){this.scale=1;let e=this.content.querySelector("svg");this.currentPan={x:e.getBoundingClientRect().width/2,y:e.getBoundingClientRect().height/2},this.updateTransform()}},C=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],E;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;E||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let r=E.default,t=new WeakMap;for(let n of e)t.set(n,n.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let a=t.get(s);a&&(s.innerHTML=a)}let n=C.reduce((s,a)=>(s[a]=window.getComputedStyle(document.documentElement).getPropertyValue(a),s),{}),c=document.documentElement.getAttribute("saved-theme")==="dark";r.initialize({startOnLoad:!1,securityLevel:"loose",theme:c?"dark":"base",themeVariables:{fontFamily:n["--codeFont"],primaryColor:n["--light"],primaryTextColor:n["--darkgray"],primaryBorderColor:n["--tertiary"],lineColor:n["--darkgray"],secondaryColor:n["--secondary"],tertiaryColor:n["--tertiary"],clusterBkg:n["--light"],edgeLabelBackground:n["--highlight"]}}),await r.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let n=0;n<e.length;n++){let v=function(){let g=l.querySelector("#mermaid-space"),m=l.querySelector(".mermaid-content");if(!m)return;y(m);let w=c.querySelector("svg").cloneNode(!0);m.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new h(g,m)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},c=e[n],s=c.parentElement,a=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(a),L=a.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),f(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="../postscript.js" type="module"></script></html>
