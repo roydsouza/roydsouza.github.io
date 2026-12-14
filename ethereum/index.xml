@@ -6,65 +6,65 @@
       <description>Last 10 notes on Ethereum</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
-    <title>Progress Tracker</title>
-    <link>https://roydsouza.github.io/ethereum/Progress/Progress-Tracker</link>
-    <guid>https://roydsouza.github.io/ethereum/Progress/Progress-Tracker</guid>
-    <description><![CDATA[ ⟠ Ethereum › Progress Tracker 📈 Progress tracker What has actually happened, newest first. A devnet or a draft EIP is progress, not a decision. ]]></description>
-    <pubDate>Mon, 14 Dec 2026 18:19:48 GMT</pubDate>
-  </item><item>
-    <title>Roadmap</title>
-    <link>https://roydsouza.github.io/ethereum/Roadmap/Roadmap</link>
-    <guid>https://roydsouza.github.io/ethereum/Roadmap/Roadmap</guid>
-    <description><![CDATA[ ⟠ Ethereum › Roadmap 🗺️ The roadmap to a post-quantum Ethereum In short (as of 2026-12-14) Target: H1 2027 for a post-quantum Ethereum. ]]></description>
-    <pubDate>Mon, 14 Dec 2026 18:19:48 GMT</pubDate>
-  </item><item>
-    <title>Sources</title>
-    <link>https://roydsouza.github.io/ethereum/Sources</link>
-    <guid>https://roydsouza.github.io/ethereum/Sources</guid>
-    <description><![CDATA[ ⟠ Ethereum › Sources 📚 Sources Every page lists its own sources at the end, numbered. This page gathers them. ]]></description>
-    <pubDate>Mon, 14 Dec 2026 18:19:48 GMT</pubDate>
-  </item><item>
     <title>The Quantum Threat</title>
     <link>https://roydsouza.github.io/ethereum/Threat/The-Quantum-Threat</link>
     <guid>https://roydsouza.github.io/ethereum/Threat/The-Quantum-Threat</guid>
     <description><![CDATA[ ⟠ Ethereum › The Quantum Threat ⚡ The quantum threat to Ethereum In short No publicly known quantum computer can break Ethereum’s signatures today.[13] But three layers use cryptography a large quantum computer could break: ECDSA for accounts, BLS for validator signatures, and KZG commitments for bl... ]]></description>
-    <pubDate>Mon, 14 Dec 2026 18:19:48 GMT</pubDate>
+    <pubDate>Mon, 14 Dec 2026 20:15:25 GMT</pubDate>
   </item><item>
     <title>Glossary</title>
     <link>https://roydsouza.github.io/ethereum/Glossary</link>
     <guid>https://roydsouza.github.io/ethereum/Glossary</guid>
     <description><![CDATA[ ⟠ Ethereum › Glossary 📖 Glossary TermMeaningECDSAThe elliptic-curve signature Ethereum accounts use today.BLSThe aggregatable signature validators use today (96 bytes).KZGThe pairing-based commitment used for blob data.leanSPHINCSA stateless hash-based signature for accounts.leanXMSSA stateful hash... ]]></description>
-    <pubDate>Mon, 14 Dec 2026 18:19:48 GMT</pubDate>
+    <pubDate>Mon, 14 Dec 2026 20:15:25 GMT</pubDate>
   </item><item>
     <title>L2s and Bridges</title>
     <link>https://roydsouza.github.io/ethereum/L2s-and-Bridges/L2s-and-Bridges</link>
     <guid>https://roydsouza.github.io/ethereum/L2s-and-Bridges/L2s-and-Bridges</guid>
     <description><![CDATA[ ⟠ Ethereum › L2s and Bridges 🧩 L2 chains, rollups and bridges In short Rollups inherit Ethereum’s post-quantum upgrade only in part. ]]></description>
-    <pubDate>Mon, 14 Dec 2026 18:19:48 GMT</pubDate>
+    <pubDate>Mon, 14 Dec 2026 20:15:25 GMT</pubDate>
+  </item><item>
+    <title>Progress Tracker</title>
+    <link>https://roydsouza.github.io/ethereum/Progress/Progress-Tracker</link>
+    <guid>https://roydsouza.github.io/ethereum/Progress/Progress-Tracker</guid>
+    <description><![CDATA[ ⟠ Ethereum › Progress Tracker 📈 Progress tracker What has actually happened, newest first. A devnet or a draft EIP is progress, not a decision. ]]></description>
+    <pubDate>Mon, 14 Dec 2026 20:15:25 GMT</pubDate>
+  </item><item>
+    <title>Roadmap</title>
+    <link>https://roydsouza.github.io/ethereum/Roadmap/Roadmap</link>
+    <guid>https://roydsouza.github.io/ethereum/Roadmap/Roadmap</guid>
+    <description><![CDATA[ ⟠ Ethereum › Roadmap 🗺️ The roadmap to a post-quantum Ethereum In short (as of 2026-12-14) Target: H1 2027 for a post-quantum Ethereum. ]]></description>
+    <pubDate>Mon, 14 Dec 2026 20:15:25 GMT</pubDate>
+  </item><item>
+    <title>Sources</title>
+    <link>https://roydsouza.github.io/ethereum/Sources</link>
+    <guid>https://roydsouza.github.io/ethereum/Sources</guid>
+    <description><![CDATA[ ⟠ Ethereum › Sources 📚 Sources Every page lists its own sources at the end, numbered. This page gathers them. ]]></description>
+    <pubDate>Mon, 14 Dec 2026 20:15:25 GMT</pubDate>
   </item><item>
     <title>Ethereum</title>
     <link>https://roydsouza.github.io/ethereum/</link>
     <guid>https://roydsouza.github.io/ethereum/</guid>
     <description><![CDATA[  ⟠ Ethereum: changing the locks mid-flight The question this vault follows Ethereum’s accounts, its validators and its data layer all rest on cryptography a large quantum computer could break: ECDSA for accounts, BLS for validators, KZG for blob data. ]]></description>
-    <pubDate>Mon, 14 Dec 2026 18:19:48 GMT</pubDate>
-  </item><item>
-    <title>Accounts and Wallets</title>
-    <link>https://roydsouza.github.io/ethereum/Accounts/Accounts-and-Wallets</link>
-    <guid>https://roydsouza.github.io/ethereum/Accounts/Accounts-and-Wallets</guid>
-    <description><![CDATA[ ⟠ Ethereum › Accounts and Wallets 👛 Accounts and wallets In short For most holders there is nothing to do today. ]]></description>
-    <pubDate>Mon, 14 Dec 2026 18:19:48 GMT</pubDate>
-  </item><item>
-    <title>DeFi and Apps</title>
-    <link>https://roydsouza.github.io/ethereum/DeFi/DeFi-and-Apps</link>
-    <guid>https://roydsouza.github.io/ethereum/DeFi/DeFi-and-Apps</guid>
-    <description><![CDATA[ ⟠ Ethereum › DeFi and Apps 🏦 DeFi and apps In short Upgrading accounts isn’t enough if contracts still accept the old signatures. ]]></description>
-    <pubDate>Mon, 14 Dec 2026 18:19:48 GMT</pubDate>
+    <pubDate>Mon, 14 Dec 2026 20:15:25 GMT</pubDate>
   </item><item>
     <title>Follow Along</title>
     <link>https://roydsouza.github.io/ethereum/01-Start-Here/Follow-Along</link>
     <guid>https://roydsouza.github.io/ethereum/01-Start-Here/Follow-Along</guid>
     <description><![CDATA[ ⟠ Ethereum › Follow Along 📡 Follow along: where Ethereum’s quantum work happens WhereWhat you’ll findpq.ethereum.orgThe Foundation’s post-quantum hub: plan, transition, updates, guidance for each roleLean Consensus roadmapResearch tracks for hash-based signatures and aggregationForkcastThe public c... ]]></description>
-    <pubDate>Mon, 14 Dec 2026 18:19:48 GMT</pubDate>
+    <pubDate>Mon, 14 Dec 2026 20:15:25 GMT</pubDate>
+  </item><item>
+    <title>Welcome</title>
+    <link>https://roydsouza.github.io/ethereum/01-Start-Here/Welcome</link>
+    <guid>https://roydsouza.github.io/ethereum/01-Start-Here/Welcome</guid>
+    <description><![CDATA[ ⟠ Ethereum › Welcome 🌱 Welcome: Ethereum and the quantum question in five minutes 1. Three locks. ]]></description>
+    <pubDate>Mon, 14 Dec 2026 20:15:25 GMT</pubDate>
+  </item><item>
+    <title>Accounts and Wallets</title>
+    <link>https://roydsouza.github.io/ethereum/Accounts/Accounts-and-Wallets</link>
+    <guid>https://roydsouza.github.io/ethereum/Accounts/Accounts-and-Wallets</guid>
+    <description><![CDATA[ ⟠ Ethereum › Accounts and Wallets 👛 Accounts and wallets In short For most holders there is nothing to do today. ]]></description>
+    <pubDate>Mon, 14 Dec 2026 20:15:25 GMT</pubDate>
   </item>
     </channel>
   </rss>
