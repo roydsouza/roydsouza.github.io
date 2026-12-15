@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 880" width="1600" height="880">
+  <title>The Cholesterol Journey and Where Each Medicine Acts</title>
+  <desc>Diagram showing the three pathways controlling blood LDL cholesterol and where four medicine classes act: 1. Liver synthesis (ACL upstream blocked by bempedoic acid, liver-active only; HMG-CoA reductase blocked by statins); 2. Gut absorption (NPC1L1 transporter blocked by ezetimibe); 3. Blood clearance (liver LDL receptors pull LDL from blood; PCSK9 marks receptors for destruction, blocked by PCSK9 inhibitors so receptors keep working).</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070c18"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,1 L10,6 L0,11 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrPink" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,1 L10,6 L0,11 z" fill="#f472b6"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="880" rx="24" fill="url(#bg)"/>
+  <rect x="2" y="2" width="1596" height="876" rx="22" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <text x="60" y="68" font-family="-apple-system, sans-serif" font-size="38" font-weight="900" fill="#f8fafc">The Cholesterol Journey: Where Each Medicine Acts</text>
+  <text x="60" y="106" font-family="-apple-system, sans-serif" font-size="22" font-weight="600" fill="#f472b6">Three control points: liver synthesis, gut absorption, and LDL receptor clearance</text>
+
+  <!-- Pathway 1: Liver Synthesis -->
+  <rect x="55" y="145" width="940" height="310" rx="20" fill="#0d172e" stroke="#38bdf8" stroke-width="2.5"/>
+  <text x="85" y="195" font-family="-apple-system, sans-serif" font-size="28" font-weight="900" fill="#38bdf8">1. Liver Makes Cholesterol</text>
+
+  <rect x="90" y="230" width="240" height="82" rx="14" fill="#13264a" stroke="#64748b" stroke-width="2"/>
+  <text x="210" y="268" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">ACL Enzyme</text>
+  <text x="210" y="298" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#94a3b8">(upstream step)</text>
+
+  <line x1="335" y1="271" x2="395" y2="271" stroke="#38bdf8" stroke-width="4" marker-end="url(#arr)"/>
+
+  <rect x="405" y="230" width="265" height="82" rx="14" fill="#13264a" stroke="#64748b" stroke-width="2"/>
+  <text x="537" y="268" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">HMG-CoA Reductase</text>
+  <text x="537" y="298" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#94a3b8">(rate-limiting step)</text>
+
+  <line x1="675" y1="271" x2="735" y2="271" stroke="#38bdf8" stroke-width="4" marker-end="url(#arr)"/>
+
+  <rect x="745" y="230" width="220" height="82" rx="14" fill="#13264a" stroke="#38bdf8" stroke-width="2"/>
+  <text x="855" y="268" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">Cholesterol</text>
+  <text x="855" y="298" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#7dd3fc">made in liver</text>
+
+  <!-- Drugs on Pathway 1 -->
+  <rect x="75" y="340" width="305" height="92" rx="14" fill="#3b1228" stroke="#f472b6" stroke-width="2.5"/>
+  <text x="227" y="378" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="23" font-weight="900" fill="#f472b6">✖ Bempedoic Acid</text>
+  <text x="227" y="410" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">Active in liver, not muscle</text>
+  <line x1="210" y1="340" x2="210" y2="316" stroke="#f472b6" stroke-width="3" stroke-dasharray="5 4"/>
+
+  <rect x="405" y="340" width="295" height="92" rx="14" fill="#3b1228" stroke="#f472b6" stroke-width="2.5"/>
+  <text x="552" y="378" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="23" font-weight="900" fill="#f472b6">✖ Statins</text>
+  <text x="552" y="410" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">Block HMG-CoA reductase</text>
+  <line x1="537" y1="340" x2="537" y2="316" stroke="#f472b6" stroke-width="3" stroke-dasharray="5 4"/>
+
+  <!-- Pathway 2: Gut Absorption -->
+  <rect x="55" y="490" width="940" height="330" rx="20" fill="#0d172e" stroke="#4ade80" stroke-width="2.5"/>
+  <text x="85" y="540" font-family="-apple-system, sans-serif" font-size="28" font-weight="900" fill="#4ade80">2. Gut Absorbs Cholesterol</text>
+
+  <rect x="90" y="578" width="275" height="86" rx="14" fill="#13264a" stroke="#64748b" stroke-width="2"/>
+  <text x="227" y="616" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="23" font-weight="800" fill="#f8fafc">Food &amp; Bile Cholesterol</text>
+  <text x="227" y="646" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#94a3b8">in small intestine</text>
+
+  <line x1="370" y1="621" x2="435" y2="621" stroke="#4ade80" stroke-width="4" marker-end="url(#arr)"/>
+
+  <rect x="445" y="578" width="245" height="86" rx="14" fill="#13264a" stroke="#4ade80" stroke-width="2"/>
+  <text x="567" y="616" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">NPC1L1 Gate</text>
+  <text x="567" y="646" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#86efac">absorbs into blood</text>
+
+  <line x1="695" y1="621" x2="755" y2="621" stroke="#4ade80" stroke-width="4" marker-end="url(#arr)"/>
+
+  <rect x="765" y="578" width="200" height="86" rx="14" fill="#13264a" stroke="#64748b" stroke-width="2"/>
+  <text x="865" y="616" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="23" font-weight="800" fill="#f8fafc">To Liver</text>
+  <text x="865" y="646" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#94a3b8">via chylomicrons</text>
+
+  <rect x="385" y="696" width="365" height="92" rx="14" fill="#3b1228" stroke="#f472b6" stroke-width="2.5"/>
+  <text x="567" y="734" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="23" font-weight="900" fill="#f472b6">✖ Ezetimibe</text>
+  <text x="567" y="766" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">Blocks NPC1L1 uptake in gut</text>
+  <line x1="567" y1="696" x2="567" y2="668" stroke="#f472b6" stroke-width="3" stroke-dasharray="5 4"/>
+
+  <!-- Pathway 3: Blood Clearance (Right Column) -->
+  <rect x="1030" y="145" width="515" height="675" rx="20" fill="#17142b" stroke="#f472b6" stroke-width="2.5"/>
+  <text x="1060" y="195" font-family="-apple-system, sans-serif" font-size="28" font-weight="900" fill="#f472b6">3. Blood LDL Clearance</text>
+  <text x="1060" y="230" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">Liver LDL receptors pull LDL out</text>
+
+  <rect x="1075" y="268" width="425" height="96" rx="14" fill="#13264a" stroke="#38bdf8" stroke-width="2"/>
+  <text x="1287" y="310" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">LDL Receptors on Liver</text>
+  <text x="1287" y="344" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#7dd3fc">Grab &amp; clear LDL from blood</text>
+
+  <path d="M 1287 368 L 1287 430" stroke="#f472b6" stroke-width="4" marker-end="url(#arrPink)"/>
+
+  <rect x="1075" y="440" width="425" height="106" rx="14" fill="#3b1228" stroke="#f43f5e" stroke-width="2"/>
+  <text x="1287" y="484" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#fda4af">PCSK9 Protein</text>
+  <text x="1287" y="518" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#ffe4e6">Marks LDL receptors for destruction</text>
+
+  <rect x="1075" y="592" width="425" height="118" rx="14" fill="#064e3b" stroke="#4ade80" stroke-width="2.5"/>
+  <text x="1287" y="636" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="24" font-weight="900" fill="#4ade80">✖ PCSK9 Inhibitors</text>
+  <text x="1287" y="670" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#dcfce7">Stop PCSK9 → receptors stay</text>
+  <text x="1287" y="698" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#dcfce7">on liver &amp; keep clearing LDL</text>
+  <line x1="1287" y1="592" x2="1287" y2="552" stroke="#4ade80" stroke-width="3" stroke-dasharray="5 4"/>
+
+  <text x="1060" y="768" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">Statins &amp; bempedoic acid also</text>
+  <text x="1060" y="796" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">raise LDL receptors on the liver.</text>
+</svg>

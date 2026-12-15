@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 840" width="1600" height="840">
+  <title>From Dietary Fibre to Butyrate and Short-Chain Fatty Acids</title>
+  <desc>Flow diagram showing dietary fibre and resistant starch fermented by colon microbes into three short-chain fatty acids (SCFAs): Butyrate (fuels colon cells), Propionate (goes to the liver), and Acetate (enters circulation), yielding stronger gut barrier integrity and lower inflammation.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070c18"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,1 L10,6 L0,11 z" fill="#4ade80"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="840" rx="24" fill="url(#bg)"/>
+  <rect x="2" y="2" width="1596" height="836" rx="22" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <text x="60" y="68" font-family="-apple-system, sans-serif" font-size="38" font-weight="900" fill="#f8fafc">Fibre to Butyrate: How Microbes Feed Your Gut</text>
+  <text x="60" y="106" font-family="-apple-system, sans-serif" font-size="22" font-weight="600" fill="#4ade80">Indigestible plant fibres become short-chain fatty acids (SCFAs) that seal the barrier &amp; calm inflammation</text>
+
+  <!-- Step 1: Fibre -->
+  <rect x="60" y="295" width="320" height="220" rx="18" fill="#0f1b33" stroke="#4ade80" stroke-width="2.5"/>
+  <text x="220" y="365" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="27" font-weight="900" fill="#4ade80">Fibre &amp;</text>
+  <text x="220" y="400" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="27" font-weight="900" fill="#4ade80">Resistant Starch</text>
+  <text x="220" y="448" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">Beans, oats, onions,</text>
+  <text x="220" y="478" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">cooled potatoes, greens</text>
+
+  <line x1="385" y1="405" x2="450" y2="405" stroke="#4ade80" stroke-width="4" marker-end="url(#arr)"/>
+
+  <!-- Step 2: Colon Microbes -->
+  <rect x="460" y="295" width="330" height="220" rx="18" fill="#064e3b" stroke="#4ade80" stroke-width="3"/>
+  <text x="625" y="365" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="27" font-weight="900" fill="#f8fafc">Fermented by</text>
+  <text x="625" y="400" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="27" font-weight="900" fill="#f8fafc">Colon Microbes</text>
+  <text x="625" y="448" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#dcfce7">Anaerobic bacteria break</text>
+  <text x="625" y="478" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#dcfce7">carbs into SCFAs</text>
+
+  <!-- Branch to 3 SCFAs -->
+  <path d="M 790 360 L 875 235" fill="none" stroke="#4ade80" stroke-width="4" marker-end="url(#arr)"/>
+  <path d="M 790 405 L 875 405" fill="none" stroke="#4ade80" stroke-width="4" marker-end="url(#arr)"/>
+  <path d="M 790 450 L 875 575" fill="none" stroke="#4ade80" stroke-width="4" marker-end="url(#arr)"/>
+
+  <!-- Butyrate -->
+  <rect x="885" y="160" width="655" height="145" rx="18" fill="#064e3b" stroke="#4ade80" stroke-width="2.5"/>
+  <text x="915" y="212" font-family="-apple-system, sans-serif" font-size="27" font-weight="900" fill="#4ade80">Butyrate (Local Power Plant)</text>
+  <text x="915" y="250" font-family="-apple-system, sans-serif" font-size="22" fill="#dcfce7">Primary fuel for the colon's own cells (~70% of energy);</text>
+  <text x="915" y="280" font-family="-apple-system, sans-serif" font-size="22" fill="#dcfce7">tightens junctions &amp; thickens protective mucus.</text>
+
+  <!-- Propionate -->
+  <rect x="885" y="332" width="655" height="145" rx="18" fill="#0f1b33" stroke="#38bdf8" stroke-width="2.5"/>
+  <text x="915" y="384" font-family="-apple-system, sans-serif" font-size="27" font-weight="900" fill="#38bdf8">Propionate → Goes to Liver</text>
+  <text x="915" y="422" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">Travels via portal vein to the liver; helps regulate</text>
+  <text x="915" y="452" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">glucose production, cholesterol, and satiety.</text>
+
+  <!-- Acetate -->
+  <rect x="885" y="504" width="655" height="145" rx="18" fill="#0f1b33" stroke="#a78bfa" stroke-width="2.5"/>
+  <text x="915" y="556" font-family="-apple-system, sans-serif" font-size="27" font-weight="900" fill="#a78bfa">Acetate → Enters Circulation</text>
+  <text x="915" y="594" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">Most abundant SCFA; circulates to muscles, fat,</text>
+  <text x="915" y="624" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">and brain to support metabolism &amp; immune tone.</text>
+
+  <!-- Bottom Outcome Banner -->
+  <rect x="60" y="690" width="1480" height="96" rx="16" fill="#0d2b24" stroke="#4ade80" stroke-width="2"/>
+  <text x="800" y="732" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="26" font-weight="900" fill="#4ade80">Net Payoff: Stronger Gut Barrier + Less Systemic Inflammation</text>
+  <text x="800" y="766" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#dcfce7">More plant diversity → broader SCFA production → calmer immune &amp; cardiovascular signalling</text>
+</svg>

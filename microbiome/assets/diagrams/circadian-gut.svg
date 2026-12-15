@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 880" width="1600" height="880">
+  <title>The 24-Hour Circadian Gut Clock</title>
+  <desc>24-hour clock diagram showing how gut microbes follow daily circadian rhythms. Left side shows the clock from 06:00 Wake, 12:00 Midday Meals, 18:00 Evening Wind-Down, to 00:00 Overnight Fast and Repair. Right side compares In Sync (regular sleep and meal times keep microbes cycling smoothly) vs Out of Sync (jet lag, late-night eating, and irregular meals desynchronize microbial rhythms and weaken barrier repair).</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070c18"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="880" rx="24" fill="url(#bg)"/>
+  <rect x="2" y="2" width="1596" height="876" rx="22" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <text x="60" y="68" font-family="-apple-system, sans-serif" font-size="38" font-weight="900" fill="#f8fafc">The 24-Hour Circadian Gut Clock</text>
+  <text x="60" y="106" font-family="-apple-system, sans-serif" font-size="22" font-weight="600" fill="#4ade80">Microbes run on a daily schedule — regular meals &amp; sleep keep them in sync</text>
+
+  <!-- Left: 24-Hour Clock -->
+  <circle cx="445" cy="500" r="265" fill="#0d172e" stroke="#38bdf8" stroke-width="3"/>
+  <circle cx="445" cy="500" r="195" fill="none" stroke="#1e293b" stroke-width="2" stroke-dasharray="8 6"/>
+  <circle cx="445" cy="500" r="14" fill="#4ade80"/>
+
+  <!-- Clock hands -->
+  <line x1="445" y1="500" x2="445" y2="330" stroke="#4ade80" stroke-width="5" stroke-linecap="round"/>
+  <line x1="445" y1="500" x2="585" y2="500" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- 12:00 Top -->
+  <rect x="305" y="160" width="280" height="72" rx="12" fill="#064e3b" stroke="#4ade80" stroke-width="2"/>
+  <text x="445" y="194" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="23" font-weight="900" fill="#4ade80">12:00 · Active Feeding</text>
+  <text x="445" y="222" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#dcfce7">Fibre digestion &amp; SCFAs peak</text>
+
+  <!-- 18:00 Right -->
+  <rect x="610" y="464" width="245" height="72" rx="12" fill="#13264a" stroke="#38bdf8" stroke-width="2"/>
+  <text x="732" y="498" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="23" font-weight="900" fill="#7dd3fc">18:00 · Dinner</text>
+  <text x="732" y="526" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">Kitchen closes early</text>
+
+  <!-- 00:00 Bottom -->
+  <rect x="295" y="748" width="300" height="72" rx="12" fill="#17142b" stroke="#a78bfa" stroke-width="2"/>
+  <text x="445" y="782" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="23" font-weight="900" fill="#c4b5fd">00:00 · Overnight Repair</text>
+  <text x="445" y="810" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">Mucus &amp; barrier rebuild</text>
+
+  <!-- 06:00 Left -->
+  <rect x="40" y="464" width="245" height="72" rx="12" fill="#13264a" stroke="#fbbf24" stroke-width="2"/>
+  <text x="162" y="498" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="23" font-weight="900" fill="#fbbf24">06:00 · Wake</text>
+  <text x="162" y="526" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#fef3c7">Motility &amp; morning cue</text>
+
+  <!-- Right: In Sync vs Out of Sync -->
+  <rect x="905" y="160" width="635" height="315" rx="20" fill="#064e3b" stroke="#4ade80" stroke-width="2.5"/>
+  <text x="935" y="212" font-family="-apple-system, sans-serif" font-size="28" font-weight="900" fill="#4ade80">✓ In Sync (Regular Rhythms)</text>
+  <text x="935" y="258" font-family="-apple-system, sans-serif" font-size="22" fill="#dcfce7">• Regular sleep &amp; consistent meal windows</text>
+  <text x="935" y="294" font-family="-apple-system, sans-serif" font-size="22" fill="#dcfce7">• Overnight fast (12+ h) gives Akkermansia &amp;</text>
+  <text x="935" y="324" font-family="-apple-system, sans-serif" font-size="22" fill="#dcfce7">  epithelial cells time to renew the mucus shield</text>
+  <text x="935" y="366" font-family="-apple-system, sans-serif" font-size="22" fill="#a7f3d0">• Predictable SCFA &amp; bile-acid cycles support</text>
+  <text x="935" y="396" font-family="-apple-system, sans-serif" font-size="22" fill="#a7f3d0">  glucose tolerance and calm immunity</text>
+
+  <rect x="905" y="505" width="635" height="315" rx="20" fill="#2b1424" stroke="#f43f5e" stroke-width="2.5"/>
+  <text x="935" y="557" font-family="-apple-system, sans-serif" font-size="28" font-weight="900" fill="#fda4af">⚠ Out of Sync (Jet Lag &amp; Irregular Meals)</text>
+  <text x="935" y="603" font-family="-apple-system, sans-serif" font-size="22" fill="#ffe4e6">• Jet lag, shift work, or late-night snacking</text>
+  <text x="935" y="639" font-family="-apple-system, sans-serif" font-size="22" fill="#ffe4e6">• Host clock &amp; microbial clock drift apart</text>
+  <text x="935" y="675" font-family="-apple-system, sans-serif" font-size="22" fill="#ffe4e6">• Less overnight barrier repair + blunted</text>
+  <text x="935" y="705" font-family="-apple-system, sans-serif" font-size="22" fill="#ffe4e6">  daily microbial oscillations</text>
+  <text x="935" y="750" font-family="-apple-system, sans-serif" font-size="22" fill="#fda4af">→ Worse post-meal glucose &amp; higher gut stress</text>
+</svg>

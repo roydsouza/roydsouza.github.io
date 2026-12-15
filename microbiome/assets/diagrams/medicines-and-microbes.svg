@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 780" width="1600" height="780">
+  <title>Common Medicines and How They Affect Gut Microbes</title>
+  <desc>Three-panel comparison of how common medicines affect the gut ecosystem: 1. PPIs lower the stomach acid barrier, letting oral bacteria travel down into the gut; 2. NSAIDs irritate the mucosa and loosen epithelial tight junctions; 3. Antibiotics cause a broad wipe-out of both helpful and harmful microbes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070c18"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,1 L10,6 L0,11 z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arrRed" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,1 L10,6 L0,11 z" fill="#f43f5e"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="780" rx="24" fill="url(#bg)"/>
+  <rect x="2" y="2" width="1596" height="776" rx="22" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <text x="60" y="68" font-family="-apple-system, sans-serif" font-size="38" font-weight="900" fill="#f8fafc">Common Medicines &amp; Your Gut Microbes</text>
+  <text x="60" y="106" font-family="-apple-system, sans-serif" font-size="22" font-weight="600" fill="#4ade80">Three common drug classes and the specific gut defence each one disrupts</text>
+
+  <!-- Card 1: PPIs -->
+  <rect x="60" y="155" width="468" height="555" rx="20" fill="#0f1b33" stroke="#fbbf24" stroke-width="2.5"/>
+  <text x="294" y="210" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="28" font-weight="900" fill="#fbbf24">1. PPIs (Acid Blockers)</text>
+  <text x="294" y="246" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">e.g., omeprazole</text>
+
+  <rect x="92" y="285" width="404" height="115" rx="14" fill="#2a1810" stroke="#fbbf24" stroke-width="2"/>
+  <text x="294" y="330" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="23" font-weight="800" fill="#fef3c7">Stomach Acid Barrier Lowered</text>
+  <text x="294" y="366" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#fde68a">Gastric pH rises (less sterilizing)</text>
+
+  <line x1="294" y1="400" x2="294" y2="455" stroke="#fbbf24" stroke-width="4" marker-end="url(#arr)"/>
+
+  <rect x="92" y="465" width="404" height="205" rx="14" fill="#1e293b" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="294" y="512" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">Oral Bacteria Travel Down</text>
+  <text x="294" y="555" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">Mouth microbes survive the</text>
+  <text x="294" y="587" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">stomach and colonize lower</text>
+  <text x="294" y="619" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">gut ("oralization" of flora).</text>
+
+  <!-- Card 2: NSAIDs -->
+  <rect x="566" y="155" width="468" height="555" rx="20" fill="#0f1b33" stroke="#f472b6" stroke-width="2.5"/>
+  <text x="800" y="210" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="28" font-weight="900" fill="#f472b6">2. NSAIDs (Painkillers)</text>
+  <text x="800" y="246" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">e.g., ibuprofen, naproxen</text>
+
+  <rect x="598" y="285" width="404" height="115" rx="14" fill="#3b1228" stroke="#f472b6" stroke-width="2"/>
+  <text x="800" y="330" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="23" font-weight="800" fill="#ffe4e6">Tight Junctions Loosened</text>
+  <text x="800" y="366" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#fbcfe8">Blocks protective prostaglandins</text>
+
+  <line x1="800" y1="400" x2="800" y2="455" stroke="#f43f5e" stroke-width="4" marker-end="url(#arrRed)"/>
+
+  <rect x="598" y="465" width="404" height="205" rx="14" fill="#1e293b" stroke="#f472b6" stroke-width="1.5"/>
+  <text x="800" y="512" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">More Permeability &amp; Irritation</text>
+  <text x="800" y="555" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">Mucosal lining thins and</text>
+  <text x="800" y="587" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">epithelial gaps widen with</text>
+  <text x="800" y="619" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">frequent or chronic use.</text>
+
+  <!-- Card 3: Antibiotics -->
+  <rect x="1072" y="155" width="468" height="555" rx="20" fill="#1c1124" stroke="#f43f5e" stroke-width="2.5"/>
+  <text x="1306" y="210" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="28" font-weight="900" fill="#fda4af">3. Antibiotics</text>
+  <text x="1306" y="246" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">broad-spectrum courses</text>
+
+  <rect x="1104" y="285" width="404" height="115" rx="14" fill="#3b1228" stroke="#f43f5e" stroke-width="2"/>
+  <text x="1306" y="330" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="23" font-weight="800" fill="#ffe4e6">Broad Wipe-Out (Good &amp; Bad)</text>
+  <text x="1306" y="366" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#fda4af">Clears pathogens &amp; allies alike</text>
+
+  <line x1="1306" y1="400" x2="1306" y2="455" stroke="#f43f5e" stroke-width="4" marker-end="url(#arrRed)"/>
+
+  <rect x="1104" y="465" width="404" height="205" rx="14" fill="#1e293b" stroke="#f43f5e" stroke-width="1.5"/>
+  <text x="1306" y="512" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">Diversity Drop &amp; Slow Rebuild</text>
+  <text x="1306" y="555" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">Butyrate makers fall; recovery</text>
+  <text x="1306" y="587" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">takes weeks–months (faster</text>
+  <text x="1306" y="619" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">with diverse fibre &amp; ferments).</text>
+</svg>

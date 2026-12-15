@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 840" width="1600" height="840">
+  <title>Gut Anatomy: Digestive Tract, Acid Barrier, Bile, and Microbiome Hub</title>
+  <desc>Flow diagram of the human digestive tract: Mouth -> Oesophagus -> Stomach (acid barrier) -> Small Intestine (receives bile from Liver and Gallbladder) -> Large Intestine / Colon (where most gut microbes live) -> Rectum.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070c18"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,1 L10,6 L0,11 z" fill="#4ade80"/>
+    </marker>
+    <marker id="arrGold" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,1 L10,6 L0,11 z" fill="#fbbf24"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="840" rx="24" fill="url(#bg)"/>
+  <rect x="2" y="2" width="1596" height="836" rx="22" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <text x="60" y="68" font-family="-apple-system, sans-serif" font-size="38" font-weight="900" fill="#f8fafc">Gut Anatomy: From Mouth to Microbiome</text>
+  <text x="60" y="106" font-family="-apple-system, sans-serif" font-size="22" font-weight="600" fill="#4ade80">Each region filters, digests, or ferments — with the colon hosting the densest microbial city</text>
+
+  <!-- Row 1: Mouth -> Oesophagus -> Stomach -->
+  <rect x="65" y="185" width="320" height="150" rx="18" fill="#0f1b33" stroke="#38bdf8" stroke-width="2.5"/>
+  <text x="225" y="245" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="28" font-weight="900" fill="#f8fafc">1. Mouth</text>
+  <text x="225" y="285" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#7dd3fc">Chewing + saliva enzymes</text>
+
+  <line x1="390" y1="260" x2="455" y2="260" stroke="#4ade80" stroke-width="4" marker-end="url(#arr)"/>
+
+  <rect x="465" y="185" width="330" height="150" rx="18" fill="#0f1b33" stroke="#38bdf8" stroke-width="2.5"/>
+  <text x="630" y="245" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="28" font-weight="900" fill="#f8fafc">2. Oesophagus</text>
+  <text x="630" y="285" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#7dd3fc">Muscular transit tube</text>
+
+  <line x1="800" y1="260" x2="865" y2="260" stroke="#4ade80" stroke-width="4" marker-end="url(#arr)"/>
+
+  <rect x="875" y="165" width="660" height="190" rx="20" fill="#2a1810" stroke="#fbbf24" stroke-width="3"/>
+  <text x="1205" y="222" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="28" font-weight="900" fill="#fbbf24">3. Stomach — Acid Barrier</text>
+  <text x="1205" y="264" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#fef3c7">Strong acid (pH ~1.5–2) breaks down protein and</text>
+  <text x="1205" y="296" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#fef3c7">kills most swallowed oral &amp; foodborne microbes</text>
+
+  <!-- Liver & Gallbladder feeding into Small Intestine -->
+  <rect x="1110" y="395" width="425" height="120" rx="16" fill="#1e1b2e" stroke="#fbbf24" stroke-width="2.5"/>
+  <text x="1322" y="442" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="25" font-weight="900" fill="#fbbf24">Liver &amp; Gallbladder → Bile</text>
+  <text x="1322" y="480" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#fde68a">Releases bile salts to emulsify fats</text>
+
+  <!-- Connector Stomach -> Small Intestine -->
+  <path d="M 1030 355 L 1030 490 L 920 490" fill="none" stroke="#4ade80" stroke-width="4" marker-end="url(#arr)"/>
+  <!-- Bile arrow into Small Intestine -->
+  <path d="M 1110 455 L 920 455" fill="none" stroke="#fbbf24" stroke-width="4" marker-end="url(#arrGold)"/>
+
+  <!-- Row 2: Small Intestine -> Colon -> Rectum -->
+  <rect x="520" y="410" width="390" height="185" rx="18" fill="#0f1b33" stroke="#38bdf8" stroke-width="2.5"/>
+  <text x="715" y="465" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="28" font-weight="900" fill="#f8fafc">4. Small Intestine</text>
+  <text x="715" y="505" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#7dd3fc">Absorbs nutrients &amp; 5–10%</text>
+  <text x="715" y="537" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#7dd3fc">of polyphenols; sparse microbes</text>
+
+  <path d="M 715 595 L 715 612" fill="none" stroke="#4ade80" stroke-width="4" marker-end="url(#arr)"/>
+
+  <rect x="380" y="615" width="845" height="165" rx="20" fill="#064e3b" stroke="#4ade80" stroke-width="3.5"/>
+  <text x="802" y="670" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="27" font-weight="900" fill="#4ade80">5. Large Intestine / Colon — Where Most Gut Microbes Live</text>
+  <text x="802" y="712" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#dcfce7">Trillions of anaerobes ferment fibre into SCFAs (butyrate, propionate, acetate)</text>
+  <text x="802" y="744" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#a7f3d0">and transform 90–95% of dietary polyphenols</text>
+
+  <line x1="1230" y1="697" x2="1275" y2="697" stroke="#4ade80" stroke-width="4" marker-end="url(#arr)"/>
+
+  <rect x="1285" y="635" width="250" height="125" rx="18" fill="#0f1b33" stroke="#64748b" stroke-width="2.5"/>
+  <text x="1410" y="692" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="26" font-weight="900" fill="#f8fafc">6. Rectum</text>
+  <text x="1410" y="726" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#94a3b8">Waste exit</text>
+</svg>

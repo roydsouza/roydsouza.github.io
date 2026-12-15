@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 920" width="1600" height="920">
+  <title>The Two-Way Statin and Gut Microbiome Loop</title>
+  <desc>Two-way interaction diagram between statins and the gut microbiome. Left side (Statins -> Gut): 1. Statins reduce gut Clostridium, lowering conversion of bile acid CDCA to UDCA, reducing TGR5 signalling and GLP-1, leading to insulin resistance (higher blood sugar). 2. On the beneficial side, statins reduce inflammatory Bacteroides2 enterotype and lower TMAO. Right side (Gut -> Statin): baseline gut enterotype shapes statin response — Bacteroides-rich gives strong LDL drop with more glucose disruption; Ruminococcaceae-rich with Akkermansia gives strong LDL drop without glucose disruption.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070c18"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <marker id="arrPink" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,1 L10,6 L0,11 z" fill="#f472b6"/>
+    </marker>
+    <marker id="arrGreen" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,1 L10,6 L0,11 z" fill="#4ade80"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="920" rx="24" fill="url(#bg)"/>
+  <rect x="2" y="2" width="1596" height="916" rx="22" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <text x="60" y="68" font-family="-apple-system, sans-serif" font-size="38" font-weight="900" fill="#f8fafc">The Two-Way Statin ↔ Gut Microbiome Loop</text>
+  <text x="60" y="106" font-family="-apple-system, sans-serif" font-size="22" font-weight="600" fill="#f472b6">Statins reshape gut microbes &amp; bile acids — and your baseline microbes shape statin results</text>
+
+  <!-- Left: Statin -> Gut -->
+  <rect x="55" y="145" width="730" height="720" rx="20" fill="#17142b" stroke="#f472b6" stroke-width="2.5"/>
+  <text x="85" y="195" font-family="-apple-system, sans-serif" font-size="28" font-weight="900" fill="#f472b6">Statins → Gut Microbiome</text>
+
+  <!-- Glucose branch -->
+  <rect x="85" y="228" width="670" height="390" rx="16" fill="#0f1b33" stroke="#fbbf24" stroke-width="2"/>
+  <text x="110" y="268" font-family="-apple-system, sans-serif" font-size="24" font-weight="900" fill="#fbbf24">Path A: Blood Sugar / Insulin Resistance Effect</text>
+
+  <rect x="115" y="290" width="610" height="54" rx="10" fill="#1e293b"/>
+  <text x="420" y="325" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Statins → Fewer gut Clostridium</text>
+  <line x1="420" y1="344" x2="420" y2="368" stroke="#f472b6" stroke-width="3" marker-end="url(#arrPink)"/>
+
+  <rect x="115" y="372" width="610" height="54" rx="10" fill="#1e293b"/>
+  <text x="420" y="407" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Less conversion of bile acid CDCA → UDCA</text>
+  <line x1="420" y1="426" x2="420" y2="450" stroke="#f472b6" stroke-width="3" marker-end="url(#arrPink)"/>
+
+  <rect x="115" y="454" width="610" height="54" rx="10" fill="#1e293b"/>
+  <text x="420" y="489" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Less TGR5 signalling → Less GLP-1</text>
+  <line x1="420" y1="508" x2="420" y2="532" stroke="#f472b6" stroke-width="3" marker-end="url(#arrPink)"/>
+
+  <rect x="115" y="536" width="610" height="58" rx="10" fill="#3b1228" stroke="#f43f5e" stroke-width="2"/>
+  <text x="420" y="573" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" font-weight="800" fill="#fda4af">Insulin resistance (higher blood sugar)</text>
+
+  <!-- Beneficial branch -->
+  <rect x="85" y="642" width="670" height="196" rx="16" fill="#064e3b" stroke="#4ade80" stroke-width="2"/>
+  <text x="110" y="685" font-family="-apple-system, sans-serif" font-size="24" font-weight="900" fill="#4ade80">Path B: Anti-Inflammatory Gut Shift</text>
+  <text x="110" y="730" font-family="-apple-system, sans-serif" font-size="22" fill="#dcfce7">• Fewer inflammatory Bacteroides2 enterotype</text>
+  <text x="110" y="768" font-family="-apple-system, sans-serif" font-size="22" fill="#dcfce7">• Lower TMAO (vascular-inflammation metabolite)</text>
+  <text x="110" y="806" font-family="-apple-system, sans-serif" font-size="22" fill="#86efac">→ Possible benefit beyond LDL (not yet proven)</text>
+
+  <!-- Right: Gut -> Statin -->
+  <rect x="820" y="145" width="725" height="720" rx="20" fill="#0d172e" stroke="#4ade80" stroke-width="2.5"/>
+  <text x="850" y="195" font-family="-apple-system, sans-serif" font-size="28" font-weight="900" fill="#4ade80">Gut Microbiome → Statin Response</text>
+  <text x="850" y="232" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">Early findings: baseline microbes may shape LDL &amp; glucose</text>
+
+  <rect x="850" y="272" width="665" height="255" rx="16" fill="#1e1b2e" stroke="#fbbf24" stroke-width="2.5"/>
+  <text x="880" y="320" font-family="-apple-system, sans-serif" font-size="26" font-weight="900" fill="#fbbf24">Bacteroides-Rich Enterotype</text>
+  <text x="880" y="368" font-family="-apple-system, sans-serif" font-size="23" font-weight="700" fill="#4ade80">✓ Strong LDL reduction</text>
+  <text x="880" y="408" font-family="-apple-system, sans-serif" font-size="23" font-weight="700" fill="#fda4af">⚠ More glucose disruption</text>
+  <text x="880" y="456" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">Worth watching HbA1c / fasting glucose and</text>
+  <text x="880" y="488" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">supporting gut fibre &amp; barrier health.</text>
+
+  <rect x="850" y="562" width="665" height="275" rx="16" fill="#064e3b" stroke="#4ade80" stroke-width="2.5"/>
+  <text x="880" y="610" font-family="-apple-system, sans-serif" font-size="26" font-weight="900" fill="#4ade80">Ruminococcaceae-Rich + Akkermansia</text>
+  <text x="880" y="658" font-family="-apple-system, sans-serif" font-size="23" font-weight="700" fill="#dcfce7">✓ Strong LDL reduction</text>
+  <text x="880" y="698" font-family="-apple-system, sans-serif" font-size="23" font-weight="700" fill="#dcfce7">✓ Without glucose disruption</text>
+  <text x="880" y="748" font-family="-apple-system, sans-serif" font-size="22" fill="#a7f3d0">Diverse, butyrate-producing &amp; mucin-supporting</text>
+  <text x="880" y="780" font-family="-apple-system, sans-serif" font-size="22" fill="#a7f3d0">microbiome buffers against metabolic side effects.</text>
+</svg>

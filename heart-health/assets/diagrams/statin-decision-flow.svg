@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 940" width="1600" height="940">
+  <title>Statin Decision Flowchart with AHA PREVENT, CAC, and Geriatrics 5Ms</title>
+  <desc>Clinical decision flowchart: First asks if the person already had a heart attack or stroke (secondary prevention: statin is well supported). Otherwise primary prevention: age 65-75 with a risk factor and 10-year risk >= 10% recommends a statin; age 76+ is an individual decision. Recalculate risk with AHA PREVENT; CAC = 0 indicates low risk and may defer; CAC >= 100 supports treatment. Then apply the Geriatrics 5Ms: Mind, Mobility, Medications, Multi-complexity, Matters Most.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070c18"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,1 L10,6 L0,11 z" fill="#f472b6"/>
+    </marker>
+    <marker id="arrBlue" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,1 L10,6 L0,11 z" fill="#38bdf8"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="940" rx="24" fill="url(#bg)"/>
+  <rect x="2" y="2" width="1596" height="936" rx="22" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <text x="60" y="68" font-family="-apple-system, sans-serif" font-size="38" font-weight="900" fill="#f8fafc">Statin Decision Flow: Prevention, PREVENT, CAC &amp; 5Ms</text>
+  <text x="60" y="106" font-family="-apple-system, sans-serif" font-size="22" font-weight="600" fill="#f472b6">Structured decision path for older adults — balancing risk reduction with what matters most</text>
+
+  <!-- Step 1: Secondary vs Primary -->
+  <rect x="490" y="138" width="620" height="92" rx="18" fill="#17142b" stroke="#f472b6" stroke-width="3"/>
+  <text x="800" y="178" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="25" font-weight="900" fill="#f8fafc">Already had a heart attack or stroke?</text>
+  <text x="800" y="210" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#fbcfe8">First fork: secondary vs. primary prevention</text>
+
+  <!-- YES -> Secondary -->
+  <path d="M 490 184 L 365 184 L 365 255" fill="none" stroke="#4ade80" stroke-width="4" marker-end="url(#arr)"/>
+  <text x="415" y="172" font-family="-apple-system, sans-serif" font-size="22" font-weight="900" fill="#4ade80">YES</text>
+  <rect x="65" y="265" width="590" height="106" rx="16" fill="#064e3b" stroke="#4ade80" stroke-width="2.5"/>
+  <text x="360" y="308" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="25" font-weight="900" fill="#4ade80">Secondary Prevention</text>
+  <text x="360" y="344" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#dcfce7">A statin is well supported to prevent repeat events</text>
+
+  <!-- NO -> Primary -->
+  <path d="M 1110 184 L 1220 184 L 1220 255" fill="none" stroke="#38bdf8" stroke-width="4" marker-end="url(#arrBlue)"/>
+  <text x="1145" y="172" font-family="-apple-system, sans-serif" font-size="22" font-weight="900" fill="#38bdf8">NO</text>
+
+  <rect x="850" y="265" width="690" height="106" rx="16" fill="#0d172e" stroke="#38bdf8" stroke-width="2.5"/>
+  <text x="1195" y="304" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="24" font-weight="900" fill="#38bdf8">Primary Prevention — Age &amp; Risk</text>
+  <text x="1195" y="336" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">• Age 40–75 + risk factor &amp; 10-yr risk ≥10% → statin recommended</text>
+  <text x="1195" y="362" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">• Age 76+ → individual shared decision</text>
+
+  <!-- Arrow to PREVENT -->
+  <path d="M 1195 371 L 1195 415" fill="none" stroke="#38bdf8" stroke-width="4" marker-end="url(#arrBlue)"/>
+
+  <!-- AHA PREVENT + CAC -->
+  <rect x="65" y="425" width="1475" height="215" rx="18" fill="#0f1b33" stroke="#38bdf8" stroke-width="2.5"/>
+  <text x="95" y="472" font-family="-apple-system, sans-serif" font-size="27" font-weight="900" fill="#f8fafc">Refine Risk: Recalculate with AHA PREVENT + Coronary Calcium (CAC) Scan</text>
+
+  <rect x="95" y="500" width="440" height="114" rx="14" fill="#13264a" stroke="#64748b" stroke-width="2"/>
+  <text x="315" y="542" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#7dd3fc">AHA PREVENT Score</text>
+  <text x="315" y="576" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">Updated 10- &amp; 30-year cardiovascular</text>
+  <text x="315" y="602" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">risk (includes kidney/metabolic health)</text>
+
+  <line x1="540" y1="557" x2="590" y2="557" stroke="#38bdf8" stroke-width="4" marker-end="url(#arrBlue)"/>
+
+  <rect x="600" y="500" width="435" height="114" rx="14" fill="#064e3b" stroke="#4ade80" stroke-width="2.5"/>
+  <text x="817" y="542" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="24" font-weight="900" fill="#4ade80">CAC = 0</text>
+  <text x="817" y="576" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#dcfce7">Low near-term calcified plaque risk</text>
+  <text x="817" y="602" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#dcfce7">→ may defer statin &amp; recheck</text>
+
+  <rect x="1065" y="500" width="445" height="114" rx="14" fill="#3b1228" stroke="#f472b6" stroke-width="2.5"/>
+  <text x="1287" y="542" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="24" font-weight="900" fill="#f472b6">CAC ≥ 100</text>
+  <text x="1287" y="576" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#ffe4e6">Established calcified plaque</text>
+  <text x="1287" y="602" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#ffe4e6">→ supports starting treatment</text>
+
+  <!-- Arrow to Geriatrics 5Ms -->
+  <path d="M 800 640 L 800 682" fill="none" stroke="#f472b6" stroke-width="4" marker-end="url(#arr)"/>
+
+  <!-- Geriatrics 5Ms -->
+  <rect x="65" y="692" width="1475" height="198" rx="18" fill="#17142b" stroke="#f472b6" stroke-width="2.5"/>
+  <text x="95" y="738" font-family="-apple-system, sans-serif" font-size="27" font-weight="900" fill="#f472b6">Then Check the Geriatrics 5Ms Before Deciding</text>
+
+  <rect x="95" y="762" width="262" height="102" rx="12" fill="#1e293b" stroke="#f472b6" stroke-width="1.5"/>
+  <text x="226" y="802" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="23" font-weight="800" fill="#f8fafc">1. Mind</text>
+  <text x="226" y="836" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">Cognition &amp; memory</text>
+
+  <rect x="382" y="762" width="262" height="102" rx="12" fill="#1e293b" stroke="#f472b6" stroke-width="1.5"/>
+  <text x="513" y="802" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="23" font-weight="800" fill="#f8fafc">2. Mobility</text>
+  <text x="513" y="836" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">Strength &amp; falls</text>
+
+  <rect x="669" y="762" width="262" height="102" rx="12" fill="#1e293b" stroke="#f472b6" stroke-width="1.5"/>
+  <text x="800" y="802" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="23" font-weight="800" fill="#f8fafc">3. Medications</text>
+  <text x="800" y="836" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">Interactions &amp; load</text>
+
+  <rect x="956" y="762" width="262" height="102" rx="12" fill="#1e293b" stroke="#f472b6" stroke-width="1.5"/>
+  <text x="1087" y="802" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="23" font-weight="800" fill="#f8fafc">4. Multi-complexity</text>
+  <text x="1087" y="836" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">Other conditions</text>
+
+  <rect x="1243" y="762" width="267" height="102" rx="12" fill="#1e293b" stroke="#f472b6" stroke-width="1.5"/>
+  <text x="1376" y="802" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="23" font-weight="800" fill="#f8fafc">5. Matters Most</text>
+  <text x="1376" y="836" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">Your life goals</text>
+</svg>

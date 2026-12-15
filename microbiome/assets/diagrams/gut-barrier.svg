@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <title>The Gut Barrier: Healthy vs Damaged Cross-Section</title>
+  <desc>Side-by-side cross-section of the colon wall. Left (Healthy): Lumen with bacteria separated by a two-layer mucus barrier — outer loose mucus where bacteria live, and inner dense mucus kept nearly bacteria-free — above epithelial cells joined by tight junctions, with calm immune cells below. Right (Damaged): Emulsifiers thin the mucus, bacteria reach the epithelial cells, tight junctions loosen, and LPS leaks through to trigger immune inflammation.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070c18"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <marker id="arrRed" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,1 L10,6 L0,11 z" fill="#f43f5e"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" rx="24" fill="url(#bg)"/>
+  <rect x="2" y="2" width="1596" height="896" rx="22" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <text x="60" y="68" font-family="-apple-system, sans-serif" font-size="38" font-weight="900" fill="#f8fafc">The Gut Barrier: Healthy vs. Damaged</text>
+  <text x="60" y="106" font-family="-apple-system, sans-serif" font-size="22" font-weight="600" fill="#4ade80">Two mucus layers + tight epithelial junctions keep microbes in the lumen and inflammation out</text>
+
+  <!-- Left Panel: Healthy -->
+  <rect x="55" y="140" width="715" height="710" rx="20" fill="#0b172a" stroke="#4ade80" stroke-width="2.5"/>
+  <text x="85" y="188" font-family="-apple-system, sans-serif" font-size="28" font-weight="900" fill="#4ade80">✓ HEALTHY BARRIER</text>
+
+  <!-- Lumen -->
+  <rect x="85" y="212" width="655" height="95" rx="12" fill="#13264a"/>
+  <text x="110" y="252" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">Lumen (Gut Interior) + Bacteria</text>
+  <text x="110" y="286" font-family="-apple-system, sans-serif" font-size="22" fill="#86efac">Friendly microbes fed by fibre; harmlessly contained</text>
+
+  <!-- Outer loose mucus -->
+  <rect x="85" y="315" width="655" height="95" rx="12" fill="#064e3b" opacity="0.7"/>
+  <text x="110" y="355" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#a7f3d0">Outer Mucus (Loose)</text>
+  <text x="110" y="389" font-family="-apple-system, sans-serif" font-size="22" fill="#dcfce7">Bacteria live here and feed on mucin &amp; fibre</text>
+
+  <!-- Inner dense mucus -->
+  <rect x="85" y="418" width="655" height="95" rx="12" fill="#047857" stroke="#4ade80" stroke-width="2"/>
+  <text x="110" y="458" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">Inner Mucus (Dense Shield)</text>
+  <text x="110" y="492" font-family="-apple-system, sans-serif" font-size="22" fill="#dcfce7">Kept nearly bacteria-free — protects the wall</text>
+
+  <!-- Epithelial cells + tight junctions -->
+  <rect x="85" y="528" width="152" height="110" rx="10" fill="#1e3a5f" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="252" y="528" width="152" height="110" rx="10" fill="#1e3a5f" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="419" y="528" width="152" height="110" rx="10" fill="#1e3a5f" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="586" y="528" width="154" height="110" rx="10" fill="#1e3a5f" stroke="#38bdf8" stroke-width="2"/>
+  <!-- Tight junction seals -->
+  <rect x="236" y="538" width="17" height="28" rx="4" fill="#4ade80"/>
+  <rect x="403" y="538" width="17" height="28" rx="4" fill="#4ade80"/>
+  <rect x="570" y="538" width="17" height="28" rx="4" fill="#4ade80"/>
+  <text x="412" y="592" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="23" font-weight="800" fill="#f8fafc">Epithelial Cells + Tight Junctions</text>
+
+  <!-- Immune cells below -->
+  <rect x="85" y="658" width="655" height="162" rx="14" fill="#0f1b33" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="110" y="704" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#7dd3fc">Immune Cells Below</text>
+  <text x="110" y="742" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">Calm surveillance · butyrate keeps barrier tight</text>
+  <text x="110" y="776" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">and suppresses unnecessary inflammation</text>
+
+  <!-- Right Panel: Damaged -->
+  <rect x="830" y="140" width="715" height="710" rx="20" fill="#1c1124" stroke="#f43f5e" stroke-width="2.5"/>
+  <text x="860" y="188" font-family="-apple-system, sans-serif" font-size="28" font-weight="900" fill="#fda4af">⚠ DAMAGED BARRIER</text>
+
+  <!-- Lumen with emulsifiers -->
+  <rect x="860" y="212" width="655" height="125" rx="12" fill="#3b1228"/>
+  <text x="885" y="252" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#ffe4e6">Lumen + Emulsifiers / Low Fibre</text>
+  <text x="885" y="286" font-family="-apple-system, sans-serif" font-size="22" fill="#fda4af">Emulsifiers thin mucus; hungry microbes eat</text>
+  <text x="885" y="316" font-family="-apple-system, sans-serif" font-size="22" fill="#fda4af">the mucus layer itself</text>
+
+  <!-- Thinned mucus -->
+  <rect x="860" y="348" width="655" height="90" rx="12" fill="#4c1d24" stroke="#f43f5e" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="885" y="388" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#fda4af">Thinned / Breached Mucus</text>
+  <text x="885" y="420" font-family="-apple-system, sans-serif" font-size="22" fill="#ffe4e6">Bacteria reach epithelial cells directly</text>
+
+  <!-- Loosened epithelial cells + LPS leaking -->
+  <rect x="860" y="478" width="138" height="110" rx="10" fill="#3b1f33" stroke="#f43f5e" stroke-width="2"/>
+  <rect x="1032" y="478" width="138" height="110" rx="10" fill="#3b1f33" stroke="#f43f5e" stroke-width="2"/>
+  <rect x="1204" y="478" width="138" height="110" rx="10" fill="#3b1f33" stroke="#f43f5e" stroke-width="2"/>
+  <rect x="1376" y="478" width="139" height="110" rx="10" fill="#3b1f33" stroke="#f43f5e" stroke-width="2"/>
+  <!-- Leak arrows through gaps -->
+  <path d="M 1015 442 L 1015 642" stroke="#f43f5e" stroke-width="5" marker-end="url(#arrRed)"/>
+  <path d="M 1187 442 L 1187 642" stroke="#f43f5e" stroke-width="5" marker-end="url(#arrRed)"/>
+  <path d="M 1359 442 L 1359 642" stroke="#f43f5e" stroke-width="5" marker-end="url(#arrRed)"/>
+  <text x="1187" y="618" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" font-weight="800" fill="#fda4af">Tight Junctions Loosen → LPS Leaks Through</text>
+
+  <!-- Inflamed immune cells -->
+  <rect x="860" y="658" width="655" height="162" rx="14" fill="#3b1228" stroke="#f43f5e" stroke-width="2"/>
+  <text x="885" y="704" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#fda4af">Immune Alarm &amp; Inflammation</text>
+  <text x="885" y="742" font-family="-apple-system, sans-serif" font-size="22" fill="#ffe4e6">LPS endotoxin triggers systemic immune</text>
+  <text x="885" y="776" font-family="-apple-system, sans-serif" font-size="22" fill="#ffe4e6">cytokines ("leaky gut" → vascular &amp; metabolic stress)</text>
+</svg>

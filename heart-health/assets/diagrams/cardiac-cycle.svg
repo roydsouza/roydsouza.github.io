@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 840" width="1600" height="840">
+  <title>The Cardiac Cycle: Diastole and Systole</title>
+  <desc>Two-panel diagram comparing Diastole (relaxation and filling, where tricuspid and mitral AV valves are open and pulmonary and aortic semilunar valves are closed) with Systole (contraction and ejection, where AV valves snap closed and semilunar valves open to push blood into the pulmonary artery and aorta).</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070c18"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <marker id="arrCyan" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,1 L10,6 L0,11 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrPink" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,1 L10,6 L0,11 z" fill="#f472b6"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="840" rx="24" fill="url(#bg)"/>
+  <rect x="2" y="2" width="1596" height="836" rx="22" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <text x="60" y="68" font-family="-apple-system, sans-serif" font-size="38" font-weight="900" fill="#f8fafc">The Cardiac Cycle: Diastole &amp; Systole</text>
+  <text x="60" y="106" font-family="-apple-system, sans-serif" font-size="22" font-weight="600" fill="#f472b6">Every heartbeat alternates between filling (diastole) and pumping (systole) — valves prevent backflow</text>
+
+  <!-- Panel 1: Diastole -->
+  <rect x="55" y="145" width="715" height="635" rx="20" fill="#0d172e" stroke="#38bdf8" stroke-width="2.5"/>
+  <text x="90" y="200" font-family="-apple-system, sans-serif" font-size="30" font-weight="900" fill="#38bdf8">1. DIASTOLE — Relax &amp; Fill</text>
+  <text x="90" y="236" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">Ventricles relax; blood flows down from the atria</text>
+
+  <rect x="140" y="280" width="540" height="115" rx="16" fill="#13264a" stroke="#38bdf8" stroke-width="2"/>
+  <text x="410" y="330" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="26" font-weight="800" fill="#f8fafc">Atria (Right &amp; Left)</text>
+  <text x="410" y="366" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#7dd3fc">Blood enters ventricles passively, then atria top off</text>
+
+  <!-- AV Valves OPEN -->
+  <path d="M 320 398 L 320 512" stroke="#38bdf8" stroke-width="5" marker-end="url(#arrCyan)"/>
+  <path d="M 500 398 L 500 512" stroke="#f472b6" stroke-width="5" marker-end="url(#arrPink)"/>
+  <rect x="170" y="425" width="480" height="58" rx="12" fill="#064e3b" stroke="#4ade80" stroke-width="2.5"/>
+  <text x="410" y="462" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="23" font-weight="800" fill="#dcfce7">AV Valves (Tricuspid &amp; Mitral): OPEN</text>
+
+  <rect x="140" y="520" width="540" height="125" rx="16" fill="#13264a" stroke="#38bdf8" stroke-width="2"/>
+  <text x="410" y="575" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="26" font-weight="800" fill="#f8fafc">Ventricles Fill (Relaxed)</text>
+  <text x="410" y="613" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">Coronary arteries also perfuse muscle during diastole</text>
+
+  <!-- Semilunar CLOSED -->
+  <rect x="130" y="678" width="560" height="58" rx="12" fill="#3b1228" stroke="#f43f5e" stroke-width="2.5"/>
+  <text x="410" y="715" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" font-weight="800" fill="#ffe4e6">Semilunar Valves (Pulmonary &amp; Aortic): CLOSED</text>
+
+  <!-- Panel 2: Systole -->
+  <rect x="830" y="145" width="715" height="635" rx="20" fill="#1a122b" stroke="#f472b6" stroke-width="2.5"/>
+  <text x="865" y="200" font-family="-apple-system, sans-serif" font-size="30" font-weight="900" fill="#f472b6">2. SYSTOLE — Contract &amp; Eject</text>
+  <text x="865" y="236" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">Ventricles squeeze; blood shoots out to lungs &amp; body</text>
+
+  <!-- AV Valves CLOSED -->
+  <rect x="905" y="280" width="560" height="58" rx="12" fill="#3b1228" stroke="#f43f5e" stroke-width="2.5"/>
+  <text x="1185" y="317" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="23" font-weight="800" fill="#ffe4e6">AV Valves (Tricuspid &amp; Mitral): CLOSED ("Lub")</text>
+
+  <rect x="915" y="370" width="540" height="145" rx="16" fill="#3b1228" stroke="#f472b6" stroke-width="3"/>
+  <text x="1185" y="432" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="26" font-weight="800" fill="#f8fafc">Ventricles Contract Strongly</text>
+  <text x="1185" y="470" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#fbcfe8">Pressure rises, snapping AV valves shut</text>
+
+  <!-- Semilunar OPEN -->
+  <path d="M 1095 518 L 1095 638" stroke="#38bdf8" stroke-width="5" marker-end="url(#arrCyan)"/>
+  <path d="M 1275 518 L 1275 638" stroke="#f472b6" stroke-width="5" marker-end="url(#arrPink)"/>
+  <rect x="905" y="548" width="560" height="58" rx="12" fill="#064e3b" stroke="#4ade80" stroke-width="2.5"/>
+  <text x="1185" y="585" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" font-weight="800" fill="#dcfce7">Semilunar Valves (Pulmonary &amp; Aortic): OPEN</text>
+
+  <rect x="915" y="646" width="540" height="92" rx="16" fill="#13264a" stroke="#f472b6" stroke-width="2"/>
+  <text x="1185" y="688" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">Pulmonary Artery → Lungs · Aorta → Body</text>
+  <text x="1185" y="720" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">Semilunar valves snap shut after ejection ("Dub")</text>
+</svg>

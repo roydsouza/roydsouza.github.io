@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 860" width="1600" height="860">
+  <title>Arterial Plaque Formation in Six Steps</title>
+  <desc>Six-step progression of atherosclerosis: 1. LDL particles cross into the artery wall; 2. LDL becomes oxidized; 3. Monocytes enter and become macrophages; 4. Macrophages engulf oxidized LDL into foam cells forming a fatty streak; 5. Plaque grows with a fibrous cap; 6. Two outcomes: stable calcification (seen on a CAC scan) or cap rupture causing a blood clot.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070c18"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,1 L10,6 L0,11 z" fill="#f472b6"/>
+    </marker>
+    <marker id="arrWarn" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,1 L10,6 L0,11 z" fill="#f43f5e"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="860" rx="24" fill="url(#bg)"/>
+  <rect x="2" y="2" width="1596" height="856" rx="22" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <text x="60" y="68" font-family="-apple-system, sans-serif" font-size="38" font-weight="900" fill="#f8fafc">How Arterial Plaque Forms (6 Steps)</text>
+  <text x="60" y="106" font-family="-apple-system, sans-serif" font-size="22" font-weight="600" fill="#f472b6">From ApoB / LDL particles entering the artery wall to calcification (CAC) or rupture</text>
+
+  <!-- Row 1: Steps 1 -> 2 -> 3 -->
+  <rect x="60" y="155" width="445" height="235" rx="18" fill="#0f1b33" stroke="#38bdf8" stroke-width="2.5"/>
+  <text x="88" y="205" font-family="-apple-system, sans-serif" font-size="26" font-weight="900" fill="#38bdf8">1. LDL Enters Wall</text>
+  <text x="88" y="250" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">LDL (ApoB) particles slip past</text>
+  <text x="88" y="282" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">the inner endothelium and get</text>
+  <text x="88" y="314" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">trapped inside the artery wall.</text>
+
+  <line x1="510" y1="272" x2="565" y2="272" stroke="#f472b6" stroke-width="4" marker-end="url(#arr)"/>
+
+  <rect x="575" y="155" width="445" height="235" rx="18" fill="#0f1b33" stroke="#fbbf24" stroke-width="2.5"/>
+  <text x="603" y="205" font-family="-apple-system, sans-serif" font-size="26" font-weight="900" fill="#fbbf24">2. LDL Oxidizes</text>
+  <text x="603" y="250" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">Trapped LDL becomes oxidized,</text>
+  <text x="603" y="282" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">triggering an inflammatory</text>
+  <text x="603" y="314" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">alarm in the vessel wall.</text>
+
+  <line x1="1025" y1="272" x2="1080" y2="272" stroke="#f472b6" stroke-width="4" marker-end="url(#arr)"/>
+
+  <rect x="1090" y="155" width="450" height="235" rx="18" fill="#0f1b33" stroke="#a78bfa" stroke-width="2.5"/>
+  <text x="1118" y="205" font-family="-apple-system, sans-serif" font-size="26" font-weight="900" fill="#a78bfa">3. Monocytes → Macrophages</text>
+  <text x="1118" y="250" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">Immune monocytes enter the</text>
+  <text x="1118" y="282" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">wall and transform into cleanup</text>
+  <text x="1118" y="314" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">macrophages.</text>
+
+  <!-- Connector 3 -> 4 -->
+  <path d="M 1315 395 L 1315 435 L 282 435 L 282 468" fill="none" stroke="#f472b6" stroke-width="4" marker-end="url(#arr)"/>
+
+  <!-- Row 2: Steps 4 -> 5 -> 6 (two outcomes) -->
+  <rect x="60" y="478" width="445" height="260" rx="18" fill="#17142b" stroke="#f472b6" stroke-width="2.5"/>
+  <text x="88" y="528" font-family="-apple-system, sans-serif" font-size="26" font-weight="900" fill="#f472b6">4. Foam Cells &amp; Fatty Streak</text>
+  <text x="88" y="573" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">Macrophages gorge on oxidized</text>
+  <text x="88" y="605" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">LDL, turn into lipid-filled foam</text>
+  <text x="88" y="637" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">cells, and form a fatty streak.</text>
+
+  <line x1="510" y1="608" x2="565" y2="608" stroke="#f472b6" stroke-width="4" marker-end="url(#arr)"/>
+
+  <rect x="575" y="478" width="445" height="260" rx="18" fill="#17142b" stroke="#f472b6" stroke-width="2.5"/>
+  <text x="603" y="528" font-family="-apple-system, sans-serif" font-size="26" font-weight="900" fill="#f472b6">5. Plaque + Fibrous Cap</text>
+  <text x="603" y="573" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">Smooth muscle cells build a</text>
+  <text x="603" y="605" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">fibrous cap over a growing</text>
+  <text x="603" y="637" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">necrotic lipid core.</text>
+
+  <!-- Fork 5 -> 6a and 6b -->
+  <path d="M 1020 555 L 1080 555" fill="none" stroke="#38bdf8" stroke-width="4" marker-end="url(#arr)"/>
+  <path d="M 1020 675 L 1080 675" fill="none" stroke="#f43f5e" stroke-width="4" marker-end="url(#arrWarn)"/>
+
+  <rect x="1090" y="478" width="450" height="122" rx="16" fill="#0c2647" stroke="#38bdf8" stroke-width="2.5"/>
+  <text x="1118" y="522" font-family="-apple-system, sans-serif" font-size="24" font-weight="900" fill="#7dd3fc">6a. Calcification (CAC Scan)</text>
+  <text x="1118" y="558" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">Calcium builds up in plaque — visible</text>
+  <text x="1118" y="586" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">on a coronary calcium (CAC) CT.</text>
+
+  <rect x="1090" y="616" width="450" height="122" rx="16" fill="#3b1228" stroke="#f43f5e" stroke-width="2.5"/>
+  <text x="1118" y="660" font-family="-apple-system, sans-serif" font-size="24" font-weight="900" fill="#fda4af">6b. Rupture &amp; Blood Clot</text>
+  <text x="1118" y="696" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">Thin cap tears → platelets form a</text>
+  <text x="1118" y="724" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">clot → acute heart attack or stroke.</text>
+
+  <text x="60" y="808" font-family="-apple-system, sans-serif" font-size="22" font-weight="600" fill="#94a3b8">Lowering ApoB/LDL early starves steps 1–4 and helps stabilize existing fibrous caps.</text>
+</svg>
