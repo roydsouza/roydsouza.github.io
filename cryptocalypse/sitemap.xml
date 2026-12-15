@@ -1,133 +1,136 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml"><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Analysis/Analysis</loc>
-    <lastmod>2026-12-14T20:15:24.201Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.847Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Foundations/Attacks/Generic-Bounds-and-Cube-Root-Attacks</loc>
-    <lastmod>2026-12-14T20:15:24.202Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.848Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Foundations/Attacks/How-Attacks-Work</loc>
-    <lastmod>2026-12-14T20:15:24.202Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.848Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Foundations/Attacks/Index-Calculus</loc>
-    <lastmod>2026-12-14T20:15:24.203Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.848Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Foundations/Attacks/Information-Set-Decoding</loc>
-    <lastmod>2026-12-14T20:15:24.203Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.849Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Foundations/Attacks/Lattice-Reduction</loc>
-    <lastmod>2026-12-14T20:15:24.203Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.849Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Foundations/Attacks/Pollard-Rho</loc>
-    <lastmod>2026-12-14T20:15:24.204Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.849Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Foundations/Attacks/Shor-and-Grover</loc>
-    <lastmod>2026-12-14T20:15:24.204Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.850Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Foundations/Foundations</loc>
-    <lastmod>2026-12-14T20:15:24.204Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.850Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Foundations/Post-Quantum/Additional-Signatures-Round-3</loc>
-    <lastmod>2026-12-14T20:15:24.205Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.850Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Foundations/Post-Quantum/Classic-McEliece</loc>
-    <lastmod>2026-12-14T20:15:24.205Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.851Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Foundations/Post-Quantum/Codes</loc>
-    <lastmod>2026-12-14T20:15:24.205Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.851Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Foundations/Post-Quantum/FN-DSA</loc>
-    <lastmod>2026-12-14T20:15:24.205Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.851Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Foundations/Post-Quantum/FrodoKEM</loc>
-    <lastmod>2026-12-14T20:15:24.205Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.851Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Foundations/Post-Quantum/HQC</loc>
-    <lastmod>2026-12-14T20:15:24.205Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.852Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Foundations/Post-Quantum/Hash-Based-Signatures</loc>
-    <lastmod>2026-12-14T20:15:24.206Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.852Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Foundations/Post-Quantum/Isogenies</loc>
-    <lastmod>2026-12-14T20:15:24.206Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.852Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Foundations/Post-Quantum/LMS-and-XMSS</loc>
-    <lastmod>2026-12-14T20:15:24.206Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.852Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Foundations/Post-Quantum/Lattices</loc>
-    <lastmod>2026-12-14T20:15:24.206Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.853Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Foundations/Post-Quantum/ML-DSA</loc>
-    <lastmod>2026-12-14T20:15:24.207Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.853Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Foundations/Post-Quantum/ML-KEM</loc>
-    <lastmod>2026-12-14T20:15:24.207Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.853Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Foundations/Post-Quantum/Multivariate</loc>
-    <lastmod>2026-12-14T20:15:24.207Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.853Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Foundations/Post-Quantum/Post-Quantum-Field-Guide</loc>
-    <lastmod>2026-12-14T20:15:24.207Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.854Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Foundations/Post-Quantum/SLH-DSA</loc>
-    <lastmod>2026-12-14T20:15:24.208Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.854Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Glossary</loc>
-    <lastmod>2026-12-14T20:15:24.208Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.854Z</lastmod>
+  </url><url>
+    <loc>https://roydsouza.github.io/cryptocalypse/News/Factory-Headlines</loc>
+    <lastmod>2026-12-15T14:50:39.854Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/News/News-Log</loc>
-    <lastmod>2026-12-14T20:15:24.208Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.855Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Open-Questions</loc>
-    <lastmod>2026-12-14T20:15:24.208Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.855Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Readiness/Readiness</loc>
-    <lastmod>2026-12-14T20:15:24.209Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.855Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Rumors/Rumor-Board</loc>
-    <lastmod>2026-12-14T20:15:24.209Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.856Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Sources</loc>
-    <lastmod>2026-12-14T20:15:24.209Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.856Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Standards-and-Deadlines/Standards-and-Deadlines</loc>
-    <lastmod>2026-12-14T20:15:24.209Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.856Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Stories/01-The-Secret-Nobody-Was-Allowed-to-Tell</loc>
-    <lastmod>2026-12-14T20:15:24.210Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.856Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Stories/02-Squeamish-Ossifrage</loc>
-    <lastmod>2026-12-14T20:15:24.210Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.857Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Stories/03-The-Curve</loc>
-    <lastmod>2026-12-14T20:15:24.210Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.857Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Stories/04-The-Algorithm-That-Waits</loc>
-    <lastmod>2026-12-14T20:15:24.210Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.857Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Stories/05-The-Key-Under-the-Mat</loc>
-    <lastmod>2026-12-14T20:15:24.210Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.857Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Stories/06-The-Contest</loc>
-    <lastmod>2026-12-14T20:15:24.211Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.857Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Stories/07-December</loc>
-    <lastmod>2026-12-14T20:15:24.211Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.858Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Stories/Epilogue---Changing-the-Locks</loc>
-    <lastmod>2026-12-14T20:15:24.211Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.858Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Stories/Stories</loc>
-    <lastmod>2026-12-14T20:15:24.211Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.858Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/The-Curve-Alarm</loc>
-    <lastmod>2026-12-14T20:15:24.213Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.859Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Threats/Threats</loc>
-    <lastmod>2026-12-14T20:15:24.213Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.860Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/Timeline</loc>
-    <lastmod>2026-12-14T20:15:24.213Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.860Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/cryptocalypse/</loc>
-    <lastmod>2026-12-14T20:15:24.202Z</lastmod>
+    <lastmod>2026-12-15T14:50:39.847Z</lastmod>
   </url></urlset>
