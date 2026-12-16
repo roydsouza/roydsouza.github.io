@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" width="1600" height="720">
+  <title>Prebiotics vs. Probiotics vs. Postbiotics</title>
+  <desc>Three-panel diagram explaining prebiotics (food for your microbes: fibres and polyphenols), probiotics (live beneficial microbes you eat), and postbiotics (beneficial compounds microbes make, such as butyrate and other short-chain fatty acids).</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070c18"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,1 L10,6 L0,11 z" fill="#4ade80"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="720" rx="24" fill="url(#bg)"/>
+  <rect x="2" y="2" width="1596" height="716" rx="22" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <text x="60" y="68" font-family="-apple-system, sans-serif" font-size="38" font-weight="900" fill="#f8fafc">Prebiotics vs. Probiotics vs. Postbiotics</text>
+  <text x="60" y="106" font-family="-apple-system, sans-serif" font-size="22" font-weight="600" fill="#4ade80">The fuel, the workers, and the finished medicine they build inside your colon</text>
+
+  <!-- Panel 1: Prebiotics -->
+  <rect x="60" y="155" width="450" height="495" rx="20" fill="#0f1b33" stroke="#4ade80" stroke-width="3"/>
+  <text x="285" y="218" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="30" font-weight="900" fill="#4ade80">1. Prebiotics</text>
+  <text x="285" y="258" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">Food for Your Microbes</text>
+
+  <rect x="92" y="295" width="386" height="165" rx="14" fill="#13264a" stroke="#4ade80" stroke-width="1.5"/>
+  <text x="285" y="340" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="23" font-weight="800" fill="#86efac">Fibres &amp; Polyphenols</text>
+  <text x="285" y="380" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">Oats, psyllium, inulin, beans,</text>
+  <text x="285" y="412" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">cooled starch, berries, olive oil</text>
+
+  <text x="285" y="518" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">Reach the colon undigested so</text>
+  <text x="285" y="550" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">your resident microbes can</text>
+  <text x="285" y="582" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">ferment and multiply.</text>
+
+  <line x1="515" y1="402" x2="565" y2="402" stroke="#4ade80" stroke-width="5" marker-end="url(#arr)"/>
+
+  <!-- Panel 2: Probiotics -->
+  <rect x="575" y="155" width="450" height="495" rx="20" fill="#0f1b33" stroke="#38bdf8" stroke-width="3"/>
+  <text x="800" y="218" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="30" font-weight="900" fill="#38bdf8">2. Probiotics</text>
+  <text x="800" y="258" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">Live Microbes You Eat</text>
+
+  <rect x="607" y="295" width="386" height="165" rx="14" fill="#13264a" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="800" y="340" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="23" font-weight="800" fill="#7dd3fc">Fermented Foods &amp; Strains</text>
+  <text x="800" y="380" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">Yogurt, kefir, kimchi, miso,</text>
+  <text x="800" y="412" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#e2e8f0">L. reuteri, Bifidobacteria</text>
+
+  <text x="800" y="518" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">Live bacteria &amp; yeasts that</text>
+  <text x="800" y="550" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">visit, crowd out pathogens, and</text>
+  <text x="800" y="582" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#cbd5e1">help process bile &amp; fibre.</text>
+
+  <line x1="1030" y1="402" x2="1080" y2="402" stroke="#4ade80" stroke-width="5" marker-end="url(#arr)"/>
+
+  <!-- Panel 3: Postbiotics -->
+  <rect x="1090" y="155" width="450" height="495" rx="20" fill="#064e3b" stroke="#4ade80" stroke-width="3"/>
+  <text x="1315" y="218" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="30" font-weight="900" fill="#4ade80">3. Postbiotics</text>
+  <text x="1315" y="258" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">What Microbes Make</text>
+
+  <rect x="1122" y="295" width="386" height="165" rx="14" fill="#0d2b24" stroke="#4ade80" stroke-width="1.5"/>
+  <text x="1315" y="340" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="23" font-weight="800" fill="#dcfce7">Butyrate &amp; Other SCFAs</text>
+  <text x="1315" y="380" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#a7f3d0">Plus bioactive polyphenol</text>
+  <text x="1315" y="412" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#a7f3d0">metabolites &amp; vitamins</text>
+
+  <text x="1315" y="518" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#dcfce7">The actual payoff molecules:</text>
+  <text x="1315" y="550" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#dcfce7">fuel colon cells, seal the gut</text>
+  <text x="1315" y="582" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="22" fill="#dcfce7">barrier &amp; calm inflammation.</text>
+</svg>

@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><title>Statins and Your Gut</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Microbiome"/><meta property="og:title" content="Statins and Your Gut"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Statins and Your Gut"/><meta name="twitter:description" content="💊 Statins and Your Gut Breadcrumb: Microbiome › Statins and Your Gut The short version Statins are among the best-studied drugs on Earth, and for most people who are prescribed one the benefits win by a mile."/><meta property="og:description" content="💊 Statins and Your Gut Breadcrumb: Microbiome › Statins and Your Gut The short version Statins are among the best-studied drugs on Earth, and for most people who are prescribed one the benefits win by a mile."/><meta property="og:image:alt" content="💊 Statins and Your Gut Breadcrumb: Microbiome › Statins and Your Gut The short version Statins are among the best-studied drugs on Earth, and for most people who are prescribed one the benefits win by a mile."/><meta property="og:image" content="https://roydsouza.github.io/microbiome/static/og-image.png"/><meta property="og:image:url" content="https://roydsouza.github.io/microbiome/static/og-image.png"/><meta name="twitter:image" content="https://roydsouza.github.io/microbiome/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="roydsouza.github.io/microbiome"/><meta property="og:url" content="https://roydsouza.github.io/microbiome/Statins-and-Your-Gut/Statins-and-Your-Gut"/><meta property="twitter:url" content="https://roydsouza.github.io/microbiome/Statins-and-Your-Gut/Statins-and-Your-Gut"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="💊 Statins and Your Gut Breadcrumb: Microbiome › Statins and Your Gut The short version Statins are among the best-studied drugs on Earth, and for most people who are prescribed one the benefits win by a mile."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" spa-preserve/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  padding: 2rem;
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}</style><script src="../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://roydsouza.github.io/microbiome/index.xml"/></head><body data-slug="Statins-and-Your-Gut/Statins-and-Your-Gut"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">Microbiome</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-43"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-43" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../Statins-and-Your-Gut/">Statins and Your Gut</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>Statins and Your Gut</a></div></nav><h1 class="article-title">Statins and Your Gut</h1><p show-comma="true" class="content-meta"><time datetime="2026-12-16T14:59:19.759Z">Dec 16, 2026</time><span>15 min read</span></p><ul class="tags"><li><a href="../tags/statins" class="internal tag-link">statins</a></li><li><a href="../tags/section-hub" class="internal tag-link">section-hub</a></li></ul></div></div><article class="popover-hint dashboard"><p><img src="../assets/banners/banner-statins-gut.jpg" width="auto" height="auto" alt/></p>
+<h1 id="-statins-and-your-gut">💊 Statins and Your Gut<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-statins-and-your-gut" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<p><strong>Breadcrumb:</strong> <a href="../" class="internal alias" data-slug="index">Microbiome</a> › Statins and Your Gut</p>
+<blockquote class="callout tip" data-callout="tip">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>The short version </p></div>
+                  
+                </div>
+<div class="callout-content">
+<p>Statins are among the best-studied drugs on Earth, and for most people who are prescribed one the benefits win by a mile. Your gut microbes help shape how well a statin works, and the right <strong>fibres and microbes</strong> can add extra LDL-lowering on top. This section is your playbook: <strong>pros and cons, then the best prebiotics and probiotics to team up with your statin.</strong></p>
+</div>
+</blockquote>
+<h2 id="️-how-a-statin-works-and-where-your-microbes-come-in">⚙️ How a statin works, and where your microbes come in<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#️-how-a-statin-works-and-where-your-microbes-come-in" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><img src="../assets/diagrams/cholesterol-loop.svg" width="auto" height="auto" alt/></p>
+<p>Your liver makes cholesterol. A statin <strong>slows the factory</strong> (the HMG-CoA reductase step), so the liver pulls more LDL out of your blood. Your gut joins in on the <strong>bile loop</strong>: the liver turns cholesterol into bile acids, and most of them are recycled. <strong>Soluble fibre traps bile acids</strong> so they leave in stool, and some <strong>bacteria “unlock” bile acids</strong> so less gets reabsorbed. Either way, the liver has to grab more LDL to make new bile. That’s three levers on the same machine.</p>
+<h2 id="-the-pros">✅ The pros<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-the-pros" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>Heart attacks and strokes prevented.</strong> The cardiovascular evidence is covered in depth in the <em>Heart Health</em> vault’s Statins page.</li>
+<li><strong>Muscle aches are mostly not the statin.</strong> In large blinded trials, <strong>over 90% of muscle-symptom reports in people taking a statin weren’t caused by the statin</strong>,[28] and after the first year there was <strong>no significant excess</strong>.[28] The small risk is “much lower than the known cardiovascular benefits”.[28]</li>
+<li><strong>Most label warnings didn’t hold up.</strong> A 2026 analysis of blinded trials found that, beyond muscle and diabetes effects, <strong>only four of 66 suspected side effects</strong> were real.[30] Trial data <strong>don’t support</strong> blaming statins for memory problems, depression, sleep trouble or nerve pain.[30]</li>
+<li><strong>A possible gut bonus.</strong> In a large European study, people taking statins were <strong>less likely to have an inflamed “dysbiotic” gut pattern</strong>.[6] That’s an association, not proof.</li>
+</ul>
+<h2 id="️-the-cons-honestly">⚠️ The cons, honestly<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#️-the-cons-honestly" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Concern</th><th>What the best evidence says</th><th>What to do</th></tr></thead><tbody><tr><td>🍬 <strong>Blood sugar</strong></td><td>Low or moderate-intensity statins raised new diabetes diagnoses by <strong>about 10%</strong> (relative).[29] Most new cases were in people <strong>already close to the threshold</strong>.[29]</td><td>Get HbA1c checked; lean on fibre, <a href="../Statins-and-Your-Gut/Prebiotics/Resistant-Starch" class="internal alias" data-slug="Statins-and-Your-Gut/Prebiotics/Resistant-Starch">Resistant Starch</a>, yogurt and movement</td></tr><tr><td>🫁 <strong>Liver tests</strong></td><td>A significant, dose-dependent excess of abnormal liver enzymes (transaminases).[30]</td><td>Routine blood tests at your doctor’s discretion</td></tr><tr><td>💪 <strong>Muscle aches</strong></td><td>Real but uncommon, mostly in year 1, and higher on high-intensity doses (40 to 80 mg atorvastatin).[28]</td><td>Don’t stop on your own; talk to your doctor (dose changes or a switch often fix it)</td></tr><tr><td>🍊 <strong>Grapefruit</strong></td><td>Grapefruit juice can raise atorvastatin levels by <strong>about 80%, whenever it’s taken</strong>, yet the authors concluded grapefruit juice <strong>should not be ruled out</strong> for statin users.[32] In patients on atorvastatin, daily juice in typical amounts <strong>slightly raised</strong> drug levels, with <strong>no meaningful effect on lipids</strong> and <strong>no detectable liver or muscle harm</strong>.[31]</td><td>Typical amounts look fine with atorvastatin; mention a daily habit to your doctor</td></tr><tr><td>🔋 <strong>CoQ10</strong></td><td>The evidence <strong>conflicts</strong>. One meta-analysis found CoQ10 eased muscle symptoms;[33] another found <strong>no significant benefit</strong>.[34]</td><td>Optional; we weight the blinded trial data[28] more: most aches aren’t the statin anyway</td></tr></tbody></table></div>
+<blockquote class="callout info" data-callout="info">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>Gut microbes and your statin: a two-way street </p></div>
+                  
+                </div>
+<div class="callout-content">
+<ul>
+<li><strong>Microbes help the drug work.</strong> In mice, wiping out gut bacteria <strong>blunted atorvastatin’s cholesterol lowering</strong>.[35] In people, bile acids made by gut bacteria helped <strong>predict who responded best</strong> to simvastatin.[36]</li>
+<li><strong>The drug changes the microbes.</strong> In a small study of people on atorvastatin, <em>Clostridium</em> fell and bile acids shifted, and in mice this explained part of statins’ effect on blood sugar.[37] This is early science, but it points to a real link between your gut and your statin.</li>
+</ul>
+</div>
+</blockquote>
+<h2 id="-best-prebiotics-to-add-food-for-your-microbes">🌾 Best prebiotics to add (food for your microbes)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-best-prebiotics-to-add-food-for-your-microbes" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><img src="../assets/diagrams/prebiotic-vs-probiotic.svg" width="auto" height="auto" alt/></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Rank</th><th>Prebiotic</th><th>Evidence</th><th>Why it suits a statin-taker</th></tr></thead><tbody><tr><td>1</td><td><a href="../Statins-and-Your-Gut/Prebiotics/Psyllium" class="internal" data-slug="Statins-and-Your-Gut/Prebiotics/Psyllium">Psyllium</a></td><td>⭐⭐⭐ Strong</td><td>Lowered LDL in 28 trials;[38] with a low-dose statin it matched <strong>doubling the dose</strong>[39]</td></tr><tr><td>2</td><td><a href="../Statins-and-Your-Gut/Prebiotics/Oat-and-Barley-Beta-Glucan" class="internal alias" data-slug="Statins-and-Your-Gut/Prebiotics/Oat-and-Barley-Beta-Glucan">Oat and Barley Beta-Glucan</a></td><td>⭐⭐⭐ Strong</td><td>Across 28 trials: LDL down 0.25 mmol/L and total cholesterol down 0.30 mmol/L, with HDL and triglycerides unchanged[40]</td></tr><tr><td>3</td><td><a href="../Statins-and-Your-Gut/Prebiotics/Resistant-Starch" class="internal alias" data-slug="Statins-and-Your-Gut/Prebiotics/Resistant-Starch">Resistant Starch</a></td><td>⭐⭐ Good</td><td>Improved insulin resistance in a trial:[44] a counterweight to the statin’s sugar nudge</td></tr><tr><td>4</td><td><a href="../Statins-and-Your-Gut/Prebiotics/Polyphenols" class="internal" data-slug="Statins-and-Your-Gut/Prebiotics/Polyphenols">Polyphenols</a> (cocoa, berries, olive oil, tea)</td><td>⭐⭐ Good</td><td>Cocoa flavanols raised good microbes and lowered CRP and triglycerides[45]</td></tr><tr><td>5</td><td><a href="../Statins-and-Your-Gut/Prebiotics/Inulin-and-FOS" class="internal alias" data-slug="Statins-and-Your-Gut/Prebiotics/Inulin-and-FOS">Inulin and FOS</a></td><td>⭐ Modest</td><td>Small LDL drop, low-certainty evidence;[42] feeds <em>Bifidobacterium</em>[43]</td></tr></tbody></table></div>
+<h2 id="-best-probiotics-to-add-microbes-you-eat">🦠 Best probiotics to add (microbes you eat)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-best-probiotics-to-add-microbes-you-eat" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Rank</th><th>Probiotic</th><th>Evidence</th><th>Why it suits a statin-taker</th></tr></thead><tbody><tr><td>1</td><td><a href="../Statins-and-Your-Gut/Probiotics/Lactobacillus-reuteri" class="internal alias" data-slug="Statins-and-Your-Gut/Probiotics/Lactobacillus-reuteri">Lactobacillus reuteri</a> NCIMB 30242</td><td>⭐⭐ Good</td><td>Lowered LDL by 11.64% versus placebo (the bile-unlocking strain)[47]</td></tr><tr><td>2</td><td><a href="../Statins-and-Your-Gut/Probiotics/Lactobacillus-plantarum" class="internal alias" data-slug="Statins-and-Your-Gut/Probiotics/Lactobacillus-plantarum">Lactobacillus plantarum</a></td><td>⭐⭐ Good</td><td>26 trials show modest LDL drops;[49] found in kimchi and sauerkraut</td></tr><tr><td>3</td><td><a href="../Statins-and-Your-Gut/Probiotics/Akkermansia" class="internal" data-slug="Statins-and-Your-Gut/Probiotics/Akkermansia">Akkermansia</a></td><td>⭐ Early</td><td>Improved insulin sensitivity in a pilot trial[53]</td></tr><tr><td>4</td><td><a href="../Statins-and-Your-Gut/Probiotics/Bifidobacteria" class="internal" data-slug="Statins-and-Your-Gut/Probiotics/Bifidobacteria">Bifidobacteria</a></td><td>⭐ Mixed</td><td>One strain didn’t move lipids;[51] better to <strong>feed</strong> your own</td></tr></tbody></table></div>
+<h2 id="-newer-findings-on-atorvastatin-and-the-gut-added-15-dec-2026">🆕 Newer findings on atorvastatin and the gut (added 15 Dec 2026)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-newer-findings-on-atorvastatin-and-the-gut-added-15-dec-2026" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Finding</th><th>Evidence</th><th>What it means</th></tr></thead><tbody><tr><td><strong>Probiotics alongside atorvastatin 20 mg.</strong> In 33 patients, a three-strain blend (<em>L. casei</em> Zhang, <em>B. lactis</em> V9, <em>L. plantarum</em> P-8) taken with atorvastatin 20 mg[62] raised <strong><em>Bifidobacterium</em>, <em>Lactobacillus</em> and <em>Akkermansia</em></strong> and lowered <em>Escherichia</em> compared with statin plus placebo[62]</td><td>⭐ One small trial</td><td>Promising for the gut; it says nothing yet about heart outcomes</td></tr><tr><td><strong>Probiotics don’t boost the LDL drop.</strong> A meta-analysis found combined therapy <strong>did not significantly enhance LDL lowering</strong> versus the statin alone,[63] but probiotics lowered the inflammation marker TNF-α.[63] Side effects were lower (<strong>15.7% vs 25%</strong>), a signal the authors call <strong>preliminary</strong>[63]</td><td>⭐⭐ Few trials</td><td>Take probiotics for your gut, not to replace statin power</td></tr><tr><td><strong>Statin + high-fat diet + mice.</strong> Mice on a high-fat diet plus atorvastatin for 16 weeks[66] had <strong>suppressed <em>Akkermansia</em></strong> and impaired glucose tolerance,[66] and <em>Akkermansia</em> culture fluid helped restore barrier proteins in cells[66]</td><td>⭐ Animal and cell work</td><td>Another reason to pair a statin with a plant-rich, lower-fat plate</td></tr><tr><td><strong>Short-term in healthy men.</strong> Two weeks of high-dose atorvastatin (40 then 80 mg)[67] <strong>didn’t change microbiota composition</strong> but <strong>raised glucagon</strong>[67]</td><td>⭐⭐ Small, short trial</td><td>Glucose and insulin didn’t change either;[67] gut effects, if any, may take longer or depend on diet</td></tr></tbody></table></div>
+<blockquote class="callout danger" data-callout="danger">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>Two supplements to skip with atorvastatin </p></div>
+                  
+                </div>
+<div class="callout-content">
+<ul>
+<li><strong>Berberine</strong> blocks the enzyme and pump that clear atorvastatin (CYP3A4 and P-gp),[64] and in rats it <strong>raised atorvastatin levels</strong>.[64] Don’t add it without your doctor.</li>
+<li><strong>“Cholesterol probiotics” packaged with red yeast rice.</strong> The <em>L. plantarum</em> CECT7527/7528/7529 blend tested for cholesterol came <strong>combined with red yeast rice containing 10 mg of monacolin K</strong>,[65] and was tested in people who were <strong>statin-naïve or had stopped statins because of intolerance</strong>.[65] Check labels for “red yeast rice” or “monacolin K”.</li>
+</ul>
+</div>
+</blockquote>
+<blockquote class="callout tip" data-callout="tip">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>The statin-friendly daily stack (food first) </p></div>
+                  
+                </div>
+<div class="callout-content">
+<ul>
+<li>🥣 <strong>Breakfast:</strong> oatmeal with ground flax and berries (beta-glucan and polyphenols)</li>
+<li>🥄 <strong>Psyllium:</strong> a heaped teaspoon in water, building up slowly</li>
+<li>🥛 <strong>One fermented food:</strong> <a href="../Fermented-Foods/Yogurt" class="internal" data-slug="Fermented-Foods/Yogurt">Yogurt</a>, <a href="../Fermented-Foods/Kefir" class="internal" data-slug="Fermented-Foods/Kefir">Kefir</a>, <a href="../Fermented-Foods/Kimchi-and-Sauerkraut" class="internal alias" data-slug="Fermented-Foods/Kimchi-and-Sauerkraut">Kimchi and Sauerkraut</a> or <a href="../Fermented-Foods/Miso" class="internal" data-slug="Fermented-Foods/Miso">Miso</a></li>
+<li>🥔 <strong>Cooled starches:</strong> potato salad, overnight oats, beans</li>
+<li>🍫 <strong>Dessert:</strong> two squares of 85% dark chocolate</li>
+</ul>
+</div>
+</blockquote>
+<blockquote class="callout danger" data-callout="danger">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>Golden rule </p></div>
+                  
+                </div>
+<div class="callout-content">
+<p><strong>Never stop or change your statin dose without your doctor.</strong> These foods and microbes work <em>alongside</em> it, not instead of it. Bring this page to your next appointment.</p>
+</div>
+</blockquote>
+<hr/>
+<p><strong>Also see:</strong> <a href="../Gut-Wreckers/Gut-Wreckers" class="internal alias" data-slug="Gut-Wreckers/Gut-Wreckers">Gut Wreckers</a> (medicines and microbes) · <a href="../Fermented-Foods/Fermented-Foods" class="internal alias" data-slug="Fermented-Foods/Fermented-Foods">Fermented Foods</a> · <a href="../Feed-Your-Microbes/Feed-Your-Microbes" class="internal alias" data-slug="Feed-Your-Microbes/Feed-Your-Microbes">Feed Your Microbes</a> · <em>Heart Health</em> vault › Statins</p>
+<blockquote class="callout warning" data-callout="warning">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>Not medical advice </p></div>
+                  
+                </div>
+<div class="callout-content">
+<p>This vault is a cheerful field guide to your inner ecosystem, not a prescription. Talk to your clinician before changing medicines, and especially before stopping any.</p>
+</div>
+</blockquote>
+<h2 id="sources">Sources<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#sources" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>[6] <a href="https://pubmed.ncbi.nlm.nih.gov/32433607" class="external">https://pubmed.ncbi.nlm.nih.gov/32433607<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Vieira-Silva et al., Statin therapy is associated with lower prevalence of gut microbiota dysbiosis (Nature, 2020)
+> “obesity-associated microbiota dysbiosis is negatively associated with statin treatment”
+[28] <a href="https://pubmed.ncbi.nlm.nih.gov/36049498" class="external">https://pubmed.ncbi.nlm.nih.gov/36049498<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Cholesterol Treatment Trialists’ Collaboration, Effect of statin therapy on muscle symptoms (Lancet, 2022)
+> “Most (>90%) of all reports of muscle symptoms by participants allocated statin therapy were not due to the statin”
+> “The small risks of muscle symptoms are much lower than the known cardiovascular benefits”
+> “After year 1, there was no significant excess in first reports of muscle pain or weakness”
+> “more intensive statin regimens (ie, 40-80 mg atorvastatin or 20-40 mg rosuvastatin once per day)”
+[29] <a href="https://pubmed.ncbi.nlm.nih.gov/38554713" class="external">https://pubmed.ncbi.nlm.nih.gov/38554713<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Cholesterol Treatment Trialists’ Collaboration, Effects of statin therapy on diagnoses of new-onset diabetes and worsening glycaemia (Lancet Diabetes Endocrinol, 2024)
+> “allocation to low-intensity or moderate-intensity statin therapy resulted in a 10% proportional increase in new-onset diabetes”
+> “with the majority of new diagnoses of diabetes occurring in people with baseline glycaemic markers that are close to the diagnostic threshold for diabetes”
+[30] <a href="https://pubmed.ncbi.nlm.nih.gov/41655587" class="external">https://pubmed.ncbi.nlm.nih.gov/41655587<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Cholesterol Treatment Trialists’ Collaboration, Assessment of adverse effects attributed to statin therapy in product labels (Lancet, 2026)
+> “Adverse event data from blinded randomised trials do not support causal relationships between statin therapy and most of the conditions (including cognitive impairment, depression, sleep disturbance, and peripheral neuropathy)”
+> “only four of 66 further undesirable outcomes that had been attributed to statins were FDR significant”
+> “Analysis of the four trials of more intensive versus less intensive statin regimens also found significant excesses for abnormal liver transaminases and other liver function test abnormalities (supporting a dose-dependent effect)”
+[31] <a href="https://pubmed.ncbi.nlm.nih.gov/21501216" class="external">https://pubmed.ncbi.nlm.nih.gov/21501216<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Reddy et al., Serum concentrations and clinical effects of atorvastatin in patients taking grapefruit juice daily (Br J Clin Pharmacol, 2011)
+> “addition of daily GFJ in typical quantities slightly elevates serum atorvastatin concentrations, but has no meaningful effect on the serum lipid profile, and causes no detectable adverse liver or muscle effects”
+> “received 300 ml day(-1) of 100% GFJ for a period of 90 days”
+[32] <a href="https://pubmed.ncbi.nlm.nih.gov/26299317" class="external">https://pubmed.ncbi.nlm.nih.gov/26299317<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Lee et al., Grapefruit Juice and Statins (Am J Med, 2016)
+> “and atorvastatin by about 80% (whenever taken)”
+> “Grapefruit juice should not be contraindicated in people taking statins”
+[33] <a href="https://pubmed.ncbi.nlm.nih.gov/30371340" class="external">https://pubmed.ncbi.nlm.nih.gov/30371340<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Qu et al., Effects of Coenzyme Q10 on Statin-Induced Myopathy: An Updated Meta-Analysis (J Am Heart Assoc, 2018)
+> “CoQ10 supplementation ameliorated statin-associated muscle symptoms”
+[34] <a href="https://pubmed.ncbi.nlm.nih.gov/33999383" class="external">https://pubmed.ncbi.nlm.nih.gov/33999383<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Effects of coenzyme Q10 supplementation on statin-induced myopathy: a meta-analysis of randomized controlled trials (Ir J Med Sci, 2022)
+> “supplementation with CoQ10 did not have any significant benefit in improving statin-induced myopathy”
+[35] <a href="https://pubmed.ncbi.nlm.nih.gov/32466086" class="external">https://pubmed.ncbi.nlm.nih.gov/32466086<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Zimmermann et al., Impact of the Gut Microbiota on Atorvastatin Mediated Effects on Blood Lipids (J Clin Med, 2020)
+> “The cholesterol lowering effect of atorvastatin was significantly attenuated in mice with depleted gut microbiota”
+[36] <a href="https://pubmed.ncbi.nlm.nih.gov/22022402" class="external">https://pubmed.ncbi.nlm.nih.gov/22022402<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Kaddurah-Daouk et al., Enteric microbiome metabolites correlate with response to simvastatin treatment (PLoS One, 2011)
+> “We identified three secondary, bacterial-derived bile acids that contribute to predicting the magnitude of statin-induced LDL-C lowering in good responders”
+[37] <a href="https://pubmed.ncbi.nlm.nih.gov/38325336" class="external">https://pubmed.ncbi.nlm.nih.gov/38325336<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Statins aggravate insulin resistance through reduced blood glucagon-like peptide-1 levels in a microbiota-dependent manner (Cell Metab, 2024)
+> “found a decreased abundance of the genus Clostridium in feces and altered serum and fecal bile acid profiles among patients with atorvastatin therapy”
+[38] <a href="https://pubmed.ncbi.nlm.nih.gov/30239559" class="external">https://pubmed.ncbi.nlm.nih.gov/30239559<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Jovanovski et al., Effect of psyllium fiber on LDL cholesterol, non-HDL cholesterol and apolipoprotein B (Am J Clin Nutr, 2018)
+> “Psyllium fiber effectively improves conventional and alternative lipids markers”
+> “We included 28 trials in our analysis (n = 1924)”
+> “Supplementation of a median dose of ∼10.2 g psyllium significantly reduced LDL cholesterol”
+> “Supplementation of a median dose of ∼10.2 g psyllium significantly reduced LDL cholesterol (MD = -0.33 mmol/L; 95% CI: -0.38, -0.27 mmol/L; P &lt; 0.00001), non-HDL cholesterol (MD = -0.39 mmol/L; 95% CI: -0.50, -0.27 mmol/L; P &lt; 0.00001), and apoB”
+[39] <a href="https://pubmed.ncbi.nlm.nih.gov/15911730" class="external">https://pubmed.ncbi.nlm.nih.gov/15911730<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Moreyra et al., Effect of combining psyllium fiber with simvastatin in lowering cholesterol (Arch Intern Med, 2005)
+> “Dietary psyllium supplementation in patients taking 10 mg of simvastatin is as effective in lowering cholesterol as 20 mg of simvastatin alone”
+> “In a 12-week blinded placebo-controlled study”
+> “10 mg of simvastatin plus 15 g of psyllium (Metamucil) daily”
+[40] <a href="https://pubmed.ncbi.nlm.nih.gov/25411276" class="external">https://pubmed.ncbi.nlm.nih.gov/25411276<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Whitehead et al., Cholesterol-lowering effects of oat beta-glucan: a meta-analysis of randomized controlled trials (Am J Clin Nutr, 2014)
+> “reduces LDL and total cholesterol by 0.25 mmol/L and 0.30 mmol/L, respectively, without changing HDL cholesterol or triglycerides”
+> “LDL cholesterol lowering was significantly greater with higher baseline LDL cholesterol”
+> “A meta-analysis was performed on 28 RCTs”
+> “OBG in doses of ≥3 g/d reduced low-density lipoprotein (LDL) and total cholesterol relative to control by 0.25 mmol/L”
+[42] <a href="https://pubmed.ncbi.nlm.nih.gov/38309832" class="external">https://pubmed.ncbi.nlm.nih.gov/38309832<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — The effects of inulin-type fructans on cardiovascular disease risk factors: systematic review and meta-analysis (Am J Clin Nutr, 2024)
+> “ITF may reduce low-density lipoprotein, triglycerides, and body weight”
+> “due to low to very low CoE, further well-designed and executed trials are needed to confirm these effects”
+> “The effects were larger when study duration was”
+> “included 55 RCTs with 2518 participants in meta-analyses”
+[43] <a href="https://pubmed.ncbi.nlm.nih.gov/28213610" class="external">https://pubmed.ncbi.nlm.nih.gov/28213610<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Vandeputte et al., Prebiotic inulin-type fructans induce specific changes in the human gut microbiota (Gut, 2017)
+> “specific inulin-induced changes in relative abundances of Anaerostipes, Bilophila and Bifidobacterium were identified”
+> “The observed decrease in Bilophila abundances following inulin consumption was associated with both softer stools”
+[44] <a href="https://pubmed.ncbi.nlm.nih.gov/38409604" class="external">https://pubmed.ncbi.nlm.nih.gov/38409604<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Li et al., Resistant starch intake facilitates weight loss in humans by reshaping the gut microbiota (Nat Metab, 2024)
+> “RS supplementation for 8 weeks can help to achieve weight loss (mean -2.8 kg) and improve insulin resistance in individuals with excess body weight”
+> “Supplementation with Bifidobacterium adolescentis, a species that is markedly associated with the alleviation of obesity in the study participants, protects male mice from diet-induced obesity”
+> “in 37 participants with overweight or obesity”
+[45] <a href="https://pubmed.ncbi.nlm.nih.gov/21068351" class="external">https://pubmed.ncbi.nlm.nih.gov/21068351<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Tzounis et al., Prebiotic evaluation of cocoa-derived flavanols in healthy humans (Am J Clin Nutr, 2011)
+> “significantly increased the bifidobacterial (P &lt; 0.01) and lactobacilli (P &lt; 0.001) populations”
+> “significant reductions in plasma triacylglycerol (P &lt; 0.05) and C-reactive protein (P &lt; 0.05) concentrations”
+[47] <a href="https://pubmed.ncbi.nlm.nih.gov/22990854" class="external">https://pubmed.ncbi.nlm.nih.gov/22990854<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Jones et al., Cholesterol lowering and inhibition of sterol absorption by Lactobacillus reuteri NCIMB 30242 (Eur J Clin Nutr, 2012)
+> “L. reuteri NCIMB 30242 capsules reduced LDL-C by 11.64% (P&lt;0.001)”
+> “may be useful as an adjunctive therapy for treating hypercholesterolemia”
+> “High-sensitivity C-reactive protein and fibrinogen were reduced by 1.05 mg/l (P = 0.005)”
+> “A total of 127 subjects completed a randomized, double-blind, placebo-controlled, parallel-arm, multicenter study”
+> “consume L. reuteri NCIMB 30242 capsules or placebo capsules over a 9-week intervention period”
+[49] <a href="https://pubmed.ncbi.nlm.nih.gov/41097469" class="external">https://pubmed.ncbi.nlm.nih.gov/41097469<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Effect of Probiotics Containing Lactobacillus plantarum on Blood Lipids: Systematic Review and Meta-Analysis (Foods, 2025)
+> “Subgroup analyses revealed greater efficacy with interventions lasting >8 weeks and single-strain formulations”
+> “Twenty-six randomized controlled trials (RCTS) involving 2104 participants were included”
+> “L. plantarum demonstrates significant lipid-lowering effects, particularly for TC, TG, and LDL-C”
+[51] <a href="https://pubmed.ncbi.nlm.nih.gov/28662676" class="external">https://pubmed.ncbi.nlm.nih.gov/28662676<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Effects of Bifidobacterium animalis subsp. lactis BB-12 on the lipid/lipoprotein profile and short chain fatty acids (Nutr J, 2017)
+> “supplementation did not improve lipids, lipoproteins and total and individual fecal SCFAs”
+[53] <a href="https://pubmed.ncbi.nlm.nih.gov/31263284" class="external">https://pubmed.ncbi.nlm.nih.gov/31263284<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Depommier et al., Supplementation with Akkermansia muciniphila in overweight and obese human volunteers (Nat Med, 2019)
+> “pasteurized A. muciniphila improved insulin sensitivity”
+> “the intervention was safe and well tolerated and that supplementation with A. muciniphila improves several metabolic parameters”
+> “daily oral supplementation of 1010 A. muciniphila bacteria either live or pasteurized for three months was safe and well tolerated”
+> “40 were enrolled and 32 completed the trial”
+[62] <a href="https://pubmed.ncbi.nlm.nih.gov/38788020" class="external">https://pubmed.ncbi.nlm.nih.gov/38788020<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Probiotics combined with atorvastatin administration in the treatment of hyperlipidemia: a randomized, double-blind, placebo-controlled clinical trial (Medicine, 2024)
+> “Thirty three patients with hyperlipidemia were randomly divided into a probiotic group (n = 18) and a control group (n = 15)”
+> “The probiotic group was administered probiotics (2 g once daily) and atorvastatin 20 mg (once daily)”
+> “Lactobacillus casei Zhang, Bifidobactetium animalis subsp. lactis V9, and Lactobacillus plantarum P-8”
+> “probiotics increased the relative abundance of Bifidobacterium, Lactobacillus, and Akkermansia, and decreased that of Escherichia, Eggerthella, and Sutterella relative to the control group”
+> “the control group was administered a placebo (2 g once daily) and atorvastatin 20 mg (once daily)”
+[63] <a href="https://pubmed.ncbi.nlm.nih.gov/42662239" class="external">https://pubmed.ncbi.nlm.nih.gov/42662239<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Effects of probiotics combined with statins on blood lipids, TMAO, and inflammatory and oxidative stress markers in patients with atherosclerosis: a systematic review and meta-analysis (Front Cardiovasc Med, 2026)
+> “Combined therapy did not significantly enhance LDL-C reduction compared to statin alone”
+> “Probiotics significantly reduced TNF-α (-1.51 vs. +1.43 pg/mL, P &lt; 0.05) and MDA (P &lt; 0.001)”
+> “Adverse events were lower in the combined group (15.7% vs. 25%; RR = 0.67)”
+> “tolerability appeared favorable in the single small trial that reported safety data, but this signal is preliminary”
+[64] <a href="https://pubmed.ncbi.nlm.nih.gov/38054840" class="external">https://pubmed.ncbi.nlm.nih.gov/38054840<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Effect of berberine on pharmacokinetics and pharmacodynamics of atorvastatin in hyperlipidemia rats (Xenobiotica, 2023)
+> “Atorvastatin is the substrate of CYP3A4 and P-gp. However, berberine is the inhibitor”
+> “Cmax, tmax, and AUC0-t of atorvastatin in combination group significantly increased both in normal and model rats (p &lt; 0.01)”
+[65] <a href="https://pubmed.ncbi.nlm.nih.gov/33917503" class="external">https://pubmed.ncbi.nlm.nih.gov/33917503<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — A combination of Lactoplantibacillus plantarum strains CECT7527, CECT7528, and CECT7529 plus monacolin K reduces blood cholesterol (Nutrients, 2021)
+> “This study was conducted to evaluate the efficacy of RYR (containing 10 mg of monacolin K) combined with 109 CFU of three Lactoplantibacillus plantarum strains”
+> “being statin-naïve or having recently stopped statin treatment because of intolerance”
+> “A Combination of Lactoplantibacillus plantarum Strains CECT7527, CECT7528, and CECT7529 Plus Monacolin K Reduces Blood Cholesterol”
+[66] <a href="https://pubmed.ncbi.nlm.nih.gov/35185821" class="external">https://pubmed.ncbi.nlm.nih.gov/35185821<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — The Intestinal Effect of Atorvastatin: Akkermansia muciniphila and Barrier Function (Front Microbiol, 2022)
+> “Mice at 8-week age were fed with high-fat diet (HFD) or HFD with Ator (HFD+Ator) for 16 weeks”
+> “HFD+Ator induced more weight gain, impaired glucose tolerance, and led to gut microbiota dysbiosis, such as suppressing Akkermansia muciniphila in mice”
+> “treatment of supernatant of A. Muciniphila culture could decrease the intestinal permeability and recover the attenuated expression of TJ proteins induced by Ator”
+> “long-term use of Ator with HFD may alter gut microbiota, induce intestinal barrier dysfunction”
+> “A human colon carcinoma cell line (Caco2) was used for in vitro experiments on barrier function”
+[67] <a href="https://pubmed.ncbi.nlm.nih.gov/41738774" class="external">https://pubmed.ncbi.nlm.nih.gov/41738774<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Metabolic, enterohepatic and gut microbial effects of atorvastatin in healthy men (Endocr Connect, 2026)
+> “Fifteen healthy men came in for a mixed meal test following 14 days of treatment with atorvastatin (40 mg once-daily during week one and 80 mg once-daily during week two) or placebo”
+> “Microbiota composition was not affected by atorvastatin treatment”
+> “atorvastatin treatment increased fasting and postprandial glucagon concentrations”
+> “Treatment with atorvastatin did not affect postprandial plasma glucose or insulin concentrations”</p></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-21" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#-statins-and-your-gut" data-for="-statins-and-your-gut">💊 Statins and Your Gut</a></li><li class="depth-1"><a href="#️-how-a-statin-works-and-where-your-microbes-come-in" data-for="️-how-a-statin-works-and-where-your-microbes-come-in">⚙️ How a statin works, and where your microbes come in</a></li><li class="depth-1"><a href="#-the-pros" data-for="-the-pros">✅ The pros</a></li><li class="depth-1"><a href="#️-the-cons-honestly" data-for="️-the-cons-honestly">⚠️ The cons, honestly</a></li><li class="depth-1"><a href="#-best-prebiotics-to-add-food-for-your-microbes" data-for="-best-prebiotics-to-add-food-for-your-microbes">🌾 Best prebiotics to add (food for your microbes)</a></li><li class="depth-1"><a href="#-best-probiotics-to-add-microbes-you-eat" data-for="-best-probiotics-to-add-microbes-you-eat">🦠 Best probiotics to add (microbes you eat)</a></li><li class="depth-1"><a href="#-newer-findings-on-atorvastatin-and-the-gut-added-15-dec-2026" data-for="-newer-findings-on-atorvastatin-and-the-gut-added-15-dec-2026">🆕 Newer findings on atorvastatin and the gut (added 15 Dec 2026)</a></li><li class="depth-1"><a href="#sources" data-for="sources">Sources</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="../Fermented-Foods/Fermented-Foods" class="internal">Fermented Foods</a></li><li><a href="../Fermented-Foods/Yogurt" class="internal">Yogurt</a></li><li><a href="../Glossary" class="internal">Glossary</a></li><li><a href="../Gut-Wreckers/Gut-Wreckers" class="internal">Gut Wreckers</a></li><li><a href="../Statins-and-Your-Gut/Prebiotics/Inulin-and-FOS" class="internal">Inulin and FOS</a></li><li><a href="../Statins-and-Your-Gut/Prebiotics/Oat-and-Barley-Beta-Glucan" class="internal">Oat and Barley Beta-Glucan</a></li><li><a href="../Statins-and-Your-Gut/Prebiotics/Polyphenols" class="internal">Polyphenols</a></li><li><a href="../Statins-and-Your-Gut/Prebiotics/Psyllium" class="internal">Psyllium</a></li><li><a href="../Statins-and-Your-Gut/Prebiotics/Resistant-Starch" class="internal">Resistant Starch</a></li><li><a href="../Statins-and-Your-Gut/Probiotics/Akkermansia" class="internal">Akkermansia</a></li><li><a href="../Statins-and-Your-Gut/Probiotics/Bifidobacteria" class="internal">Bifidobacteria</a></li><li><a href="../Statins-and-Your-Gut/Probiotics/Lactobacillus-plantarum" class="internal">Lactobacillus plantarum</a></li><li><a href="../Statins-and-Your-Gut/Probiotics/Lactobacillus-reuteri" class="internal">Lactobacillus reuteri</a></li><li><a href="../" class="internal">Microbiome</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://roydsouza.github.io/">Roy Peter D'Souza</a></li></ul></footer></div></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module">function f(i,e){if(!i)return;function r(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function t(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}i?.addEventListener("click",r),window.addCleanup(()=>i?.removeEventListener("click",r)),document.addEventListener("keydown",t),window.addCleanup(()=>document.removeEventListener("keydown",t))}function y(i){for(;i.firstChild;)i.removeChild(i.firstChild)}var h=class{constructor(e,r){this.container=e;this.content=r;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),r=this.onMouseMove.bind(this),t=this.onMouseUp.bind(this),o=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",r),document.addEventListener("mouseup",t),window.addEventListener("resize",o),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",r),()=>document.removeEventListener("mouseup",t),()=>window.removeEventListener("resize",o))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let r=this.createButton("+",()=>this.zoom(.1)),t=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(t),e.appendChild(o),e.appendChild(r),this.container.appendChild(e)}createButton(e,r){let t=document.createElement("button");return t.textContent=e,t.className="mermaid-control-button",t.addEventListener("click",r),window.addCleanup(()=>t.removeEventListener("click",r)),t}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}zoom(e){let r=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),t=this.content.getBoundingClientRect(),o=t.width/2,n=t.height/2,c=r-this.scale;this.currentPan.x-=o*c,this.currentPan.y-=n*c,this.scale=r,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){this.scale=1;let e=this.content.querySelector("svg");this.currentPan={x:e.getBoundingClientRect().width/2,y:e.getBoundingClientRect().height/2},this.updateTransform()}},C=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],E;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;E||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let r=E.default,t=new WeakMap;for(let n of e)t.set(n,n.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let a=t.get(s);a&&(s.innerHTML=a)}let n=C.reduce((s,a)=>(s[a]=window.getComputedStyle(document.documentElement).getPropertyValue(a),s),{}),c=document.documentElement.getAttribute("saved-theme")==="dark";r.initialize({startOnLoad:!1,securityLevel:"loose",theme:c?"dark":"base",themeVariables:{fontFamily:n["--codeFont"],primaryColor:n["--light"],primaryTextColor:n["--darkgray"],primaryBorderColor:n["--tertiary"],lineColor:n["--darkgray"],secondaryColor:n["--secondary"],tertiaryColor:n["--tertiary"],clusterBkg:n["--light"],edgeLabelBackground:n["--highlight"]}}),await r.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let n=0;n<e.length;n++){let v=function(){let g=l.querySelector("#mermaid-space"),m=l.querySelector(".mermaid-content");if(!m)return;y(m);let w=c.querySelector("svg").cloneNode(!0);m.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new h(g,m)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},c=e[n],s=c.parentElement,a=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(a),L=a.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),f(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="../postscript.js" type="module"></script></html>
