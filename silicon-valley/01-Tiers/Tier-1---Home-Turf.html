@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><title>Tier 1 - Home Turf</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Silicon Valley"/><meta property="og:title" content="Tier 1 - Home Turf"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Tier 1 - Home Turf"/><meta name="twitter:description" content="🏠 Tier 1: Home Turf (under 30 minutes) 🏠 Dashboard · Tier 1 · Tier 2 → · Tier 3 · Tier 4 · Tier 5 Welcome to the valley that gave the world the microchip, the search engine, the smartphone and the phrase “let’s circle back.” Everything on this page is under half an hour’s drive from Mountain View ..."/><meta property="og:description" content="🏠 Tier 1: Home Turf (under 30 minutes) 🏠 Dashboard · Tier 1 · Tier 2 → · Tier 3 · Tier 4 · Tier 5 Welcome to the valley that gave the world the microchip, the search engine, the smartphone and the phrase “let’s circle back.” Everything on this page is under half an hour’s drive from Mountain View ..."/><meta property="og:image:alt" content="🏠 Tier 1: Home Turf (under 30 minutes) 🏠 Dashboard · Tier 1 · Tier 2 → · Tier 3 · Tier 4 · Tier 5 Welcome to the valley that gave the world the microchip, the search engine, the smartphone and the phrase “let’s circle back.” Everything on this page is under half an hour’s drive from Mountain View ..."/><meta property="og:image" content="https://roydsouza.github.io/silicon-valley/static/og-image.png"/><meta property="og:image:url" content="https://roydsouza.github.io/silicon-valley/static/og-image.png"/><meta name="twitter:image" content="https://roydsouza.github.io/silicon-valley/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="roydsouza.github.io/silicon-valley"/><meta property="og:url" content="https://roydsouza.github.io/silicon-valley/01-Tiers/Tier-1---Home-Turf"/><meta property="twitter:url" content="https://roydsouza.github.io/silicon-valley/01-Tiers/Tier-1---Home-Turf"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="🏠 Tier 1: Home Turf (under 30 minutes) 🏠 Dashboard · Tier 1 · Tier 2 → · Tier 3 · Tier 4 · Tier 5 Welcome to the valley that gave the world the microchip, the search engine, the smartphone and the phrase “let’s circle back.” Everything on this page is under half an hour’s drive from Mountain View ..."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" spa-preserve/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  padding: 2rem;
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}</style><script src="../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://roydsouza.github.io/silicon-valley/index.xml"/></head><body data-slug="01-Tiers/Tier-1---Home-Turf"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">Silicon Valley</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-9"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-9" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../01-Tiers/">01 Tiers</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>Tier 1   Home Turf</a></div></nav><h1 class="article-title">Tier 1 - Home Turf</h1><p show-comma="true" class="content-meta"><time datetime="2026-12-16T18:11:51.031Z">Dec 16, 2026</time><span>13 min read</span></p></div></div><article class="popover-hint"><h1 id="-tier-1-home-turf-under-30-minutes">🏠 Tier 1: Home Turf (under 30 minutes)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-tier-1-home-turf-under-30-minutes" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<p><a href="../" class="internal alias" data-slug="index">🏠 Dashboard</a> · <strong>Tier 1</strong> · <a href="../01-Tiers/Tier-2---Half-Hour-Hops" class="internal alias" data-slug="01-Tiers/Tier-2---Half-Hour-Hops">Tier 2 →</a> · <a href="../01-Tiers/Tier-3---Day-Trips" class="internal alias" data-slug="01-Tiers/Tier-3---Day-Trips">Tier 3</a> · <a href="../01-Tiers/Tier-4---Big-Days-Out" class="internal alias" data-slug="01-Tiers/Tier-4---Big-Days-Out">Tier 4</a> · <a href="../01-Tiers/Tier-5---Overnighters" class="internal alias" data-slug="01-Tiers/Tier-5---Overnighters">Tier 5</a></p>
+<p>Welcome to the valley that gave the world the microchip, the search engine, the smartphone and the phrase “let’s circle back.” Everything on this page is <strong>under half an hour’s drive from Mountain View</strong> outside rush hour. (At rush hour, everything in Silicon Valley is forty-five minutes away, including your own driveway.)</p>
+<blockquote class="callout tip" data-callout="tip">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>🐕 The three dog-friendly sure things </p></div>
+                  
+                </div>
+<div class="callout-content">
+<ol>
+<li><strong>Lazy Dog</strong> in Cupertino: it has a real <strong>dog menu</strong> (a grilled burger patty or grilled chicken with brown rice) and staff bring a water bowl to the table.<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup> Locals also report heaters on the patio.<sup><a href="#user-content-fn-reddit-sj" id="user-content-fnref-reddit-sj" data-footnote-ref aria-describedby="footnote-label" class="internal alias">2</a></sup> Open until midnight every night, so it doubles as our most dog-friendly late-night spot.<sup><a href="#user-content-fn-maps" id="user-content-fnref-maps" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup></li>
+<li><strong>Puesto</strong> in Santa Clara: modern Mexican with a big patio that welcomes leashed, well-behaved dogs.<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-2" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup> 🌮</li>
+<li><strong>Castro Street</strong>, Mountain View: a whole downtown strip of dog-friendly patios. Start at Steins’ huge beer garden and work your way down.<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-3" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup></li>
+</ol>
+</div>
+</blockquote>
+<p><strong>Jump to:</strong> <a href="#-dog-friendly-patios" class="internal alias">🐕 Dog-friendly patios</a> · <a href="#-eat-seafood-first" class="internal alias">🦞 Eat (seafood first)</a> · <a href="#-laurens-corner" class="internal alias">💚 Lauren’s corner</a> · <a href="#-after-dark" class="internal alias">🍸 After dark</a> · <a href="#-hiking" class="internal alias">🥾 Hiking</a> · <a href="#-tech-hqs-and-museums" class="internal alias">💾 Tech HQs and museums</a> · <a href="#-history-and-oddities" class="internal alias">🔔 History and oddities</a> · <a href="#%EF%B8%8F-events-while-youre-here" class="internal alias">🎟️ Events while you’re here</a></p>
+<hr/>
+<h2 id="-dog-friendly-patios">🐕 Dog-friendly patios<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-dog-friendly-patios" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Badge key: 🐕 dogs welcome on the patio · 🔥 heaters reported · ☂️ covered · 🍸 cocktails · 🥗 lighter or low-oil options · 🦞 seafood</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Place</th><th>Where</th><th>What</th><th>Badges</th></tr></thead><tbody><tr><td><strong>Lazy Dog Restaurant &amp; Bar</strong></td><td>Cupertino (Main Street)</td><td>American comfort food with a real dog menu; open until midnight daily<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-4" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup><sup><a href="#user-content-fn-maps" id="user-content-fnref-maps-2" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup></td><td>🐕 🔥 🍸</td></tr><tr><td><strong>Puesto</strong></td><td>Santa Clara, near Levi’s Stadium</td><td>Mexico City-meets-California tacos, guacamole, margaritas<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-5" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup><sup><a href="#user-content-fn-puesto" id="user-content-fnref-puesto" data-footnote-ref aria-describedby="footnote-label" class="internal alias">4</a></sup></td><td>🐕 🍸</td></tr><tr><td><strong>Steins Beer Garden</strong></td><td>Mountain View (Villa St, off Castro)</td><td>30-plus taps, big open-air beer garden<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-6" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup></td><td>🐕</td></tr><tr><td><strong>Ludwig’s Biergarten</strong></td><td>Mountain View (Castro St)</td><td>Steins of German beer, pretzels, schnitzel, communal tables<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-7" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup></td><td>🐕</td></tr><tr><td><strong>Limón</strong></td><td>Mountain View (California &amp; Castro)</td><td>Peruvian: ceviche, lomo saltado, pisco cocktails<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-8" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup></td><td>🐕 🦞 🍸 🥗</td></tr><tr><td><strong>Blue Line Pizza</strong></td><td>Mountain View (Castro St)</td><td>Chicago deep-dish; the <strong>heated</strong> patio works year-round<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-9" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup></td><td>🐕 🔥</td></tr><tr><td><strong>Udon Mugizo</strong></td><td>Mountain View (Castro St)</td><td>Handmade udon and tempura at sidewalk tables<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-10" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup></td><td>🐕</td></tr><tr><td><strong>Doppio Zero</strong> · <strong>Eureka!</strong> · <strong>Rootstock Wine Bar</strong></td><td>Mountain View (Castro St)</td><td>Neapolitan pizza · burgers and beer · Santa Cruz Mountains wines<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-11" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup></td><td>🐕</td></tr><tr><td><strong>Savvy Cellar</strong></td><td>Mountain View (old train depot)</td><td>Wine bar where the trains rumble past the patio<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-12" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup></td><td>🐕</td></tr><tr><td><strong>Il Fornaio</strong></td><td>Mountain View (San Antonio Center)</td><td>Regional Italian, roomy patio<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-13" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup></td><td>🐕</td></tr><tr><td><strong>Valley Goat</strong></td><td>Sunnyvale (Treehouse Hotel)</td><td>Seasonal California food, craft cocktails, <strong>fire-pit lounge</strong><sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-14" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup></td><td>🐕 🔥 🍸</td></tr><tr><td><strong>The Oxford Kitchen &amp; Gastropub</strong></td><td>Sunnyvale (Murphy Ave)</td><td>British-leaning pub on a car-free street<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-15" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup></td><td>🐕</td></tr><tr><td><strong>Urban Plates</strong></td><td>Sunnyvale</td><td>Scratch-made plates, grass-fed options, <strong>covered</strong> patio<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-16" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup></td><td>🐕 ☂️ 🥗</td></tr><tr><td><strong>Laughing Monk Brewing</strong></td><td>Sunnyvale</td><td>Brewery and gastropub with a big patio<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-17" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup></td><td>🐕</td></tr><tr><td><strong>Sweet Maple</strong></td><td>Palo Alto (University Ave)</td><td>Brunch, home of “Millionaire’s Bacon”; water bowls provided<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-18" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup></td><td>🐕</td></tr><tr><td><strong>Sun of the Wolf</strong></td><td>Palo Alto (California Ave)</td><td>Mexican and bright cocktails, water bowls on request<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-19" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup></td><td>🐕 🍸</td></tr><tr><td><strong>Dinah’s Poolside</strong></td><td>Palo Alto (El Camino)</td><td>Tropical garden courtyard, koi ponds, brunch<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-20" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup></td><td>🐕 🥗</td></tr><tr><td><strong>Bloom</strong></td><td>Santa Clara</td><td>Bright brunch spot, walk-in only, so go early<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-21" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup></td><td>🐕 🥗</td></tr><tr><td><strong>Barebottle Brewing</strong></td><td>Santa Clara</td><td>Rotating house beers, games, sunny patio<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-22" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup></td><td>🐕</td></tr><tr><td><strong>Poor House Bistro</strong></td><td>San Jose (Little Italy)</td><td>New Orleans Cajun food with live blues on the patio<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-23" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup></td><td>🐕</td></tr><tr><td><strong>The Table</strong></td><td>San Jose (Willow Glen)</td><td>Seasonal New American, famous brunch line<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-24" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup></td><td>🐕 🍸</td></tr><tr><td><strong>Bill’s Cafe</strong></td><td>San Jose</td><td>Patio is <strong>covered with heaters</strong>, dogs welcome<sup><a href="#user-content-fn-bringfido-sj" id="user-content-fnref-bringfido-sj" data-footnote-ref aria-describedby="footnote-label" class="internal alias">5</a></sup></td><td>🐕 🔥 ☂️</td></tr><tr><td><strong>Water Tower Kitchen</strong></td><td>Campbell</td><td>Elevated comfort food and cocktails<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-25" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup></td><td>🐕 🍸</td></tr><tr><td><strong>Hapa’s Brewing</strong> · <strong>Out of the Barrel</strong></td><td>Los Gatos / Campbell</td><td>Taprooms with dog-friendly patios (Out of the Barrel is 21+)<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-26" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup></td><td>🐕</td></tr><tr><td><strong>Testarossa Winery</strong></td><td>Los Gatos (the historic Novitiate)</td><td>Pinot and Chardonnay; dogs on the <strong>outdoor</strong> tasting patio only<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-27" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup></td><td>🐕</td></tr><tr><td><strong>Cooper-Garrod Estate Vineyards</strong></td><td>Saratoga foothills</td><td>Estate wine on a deck over the vines<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-28" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup></td><td>🐕</td></tr></tbody></table></div>
+<blockquote class="callout warning" data-callout="warning">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>January reality check </p></div>
+                  
+                </div>
+<div class="callout-content">
+<p>Patios here are lovely at 2 p.m. and brisk at 8 p.m. When this page says 🔥 or ☂️, that is what the venue or its reviewers report. When it doesn’t, <strong>assume open sky and pack a fleece</strong>. Call ahead on rainy days: patios close when it pours.</p>
+</div>
+</blockquote>
+<p>More: <a href="../02-Topics/Dog-Friendly-Everything" class="internal alias" data-slug="02-Topics/Dog-Friendly-Everything">🐕 every dog-friendly pick in every tier</a>.</p>
+<hr/>
+<h2 id="-eat-seafood-first">🦞 Eat (seafood first)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-eat-seafood-first" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>Seafood</strong></p>
+<ul>
+<li><strong>Rustic House Oyster Bar &amp; Grill</strong>, Los Altos (Main St): oysters and grilled fish. It appears on OpenTable’s list of dog-friendly restaurants near Sunnyvale.<sup><a href="#user-content-fn-opentable-dog" id="user-content-fnref-opentable-dog" data-footnote-ref aria-describedby="footnote-label" class="internal alias">6</a></sup><sup><a href="#user-content-fn-rustic" id="user-content-fnref-rustic" data-footnote-ref aria-describedby="footnote-label" class="internal alias">7</a></sup> 🦞 🐕</li>
+<li><strong>Pacific Catch</strong>, Mountain View: BringFido lists it among Mountain View’s top-rated dog-friendly restaurants.<sup><a href="#user-content-fn-bringfido-mv" id="user-content-fnref-bringfido-mv" data-footnote-ref aria-describedby="footnote-label" class="internal alias">8</a></sup> Poke bowls and grilled fish keep the oil down. 🦞 🐕 🥗</li>
+<li><strong>Limón</strong>, Mountain View: Peruvian ceviche on a dog-friendly corner patio.<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-29" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup> 🦞 🐕</li>
+</ul>
+<p><strong>Lebanese and Mediterranean</strong></p>
+<ul>
+<li><strong>Zaytinya</strong>, Palo Alto (Stanford Shopping Center): José Andrés’s Lebanese, Greek and Turkish mezze.<sup><a href="#user-content-fn-maps" id="user-content-fnref-maps-3" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup></li>
+<li><strong>Dishdash</strong>, Sunnyvale (Murphy Ave): a local institution, rated 4.6 from more than 6,500 reviews.<sup><a href="#user-content-fn-maps" id="user-content-fnref-maps-4" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup> Grilled kebabs make it an easy pick for Lauren’s light eating. 🥗</li>
+<li><strong>NAR</strong>, Mountain View (El Camino).<sup><a href="#user-content-fn-maps" id="user-content-fnref-maps-5" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup></li>
+</ul>
+<p><strong>Burmese</strong> (the Bay Area is the Burmese-food capital of North America, and nobody can explain why)</p>
+<ul>
+<li><strong>Burma Taste</strong>, Sunnyvale (Murphy Ave).<sup><a href="#user-content-fn-maps" id="user-content-fnref-maps-6" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup></li>
+<li><strong>Rangoon Ruby</strong>, Palo Alto (Emerson St), with chef Max Lee.<sup><a href="#user-content-fn-rangoon" id="user-content-fnref-rangoon" data-footnote-ref aria-describedby="footnote-label" class="internal alias">9</a></sup></li>
+<li><strong>Burma Love</strong>, Menlo Park.<sup><a href="#user-content-fn-maps" id="user-content-fnref-maps-7" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup></li>
+<li>Order the <strong>tea leaf salad</strong>. Waiters mix it at the table, like a little magic act.</li>
+</ul>
+<p><strong>Thai</strong></p>
+<ul>
+<li><strong>Amarin Thai</strong>, on Castro St.<sup><a href="#user-content-fn-maps" id="user-content-fnref-maps-8" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup></li>
+<li><strong>Shana Thai</strong>, on Moffett Blvd.<sup><a href="#user-content-fn-maps" id="user-content-fnref-maps-9" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup></li>
+<li><strong>Lungo Thai Eatery</strong>, on El Camino.<sup><a href="#user-content-fn-maps" id="user-content-fnref-maps-10" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup></li>
+<li><strong>Thai Spoons</strong>, Sunnyvale.<sup><a href="#user-content-fn-maps" id="user-content-fnref-maps-11" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup></li>
+</ul>
+<p><strong>Malaysian and Singaporean</strong></p>
+<ul>
+<li><strong>Straits</strong>, Santana Row: Singaporean and Malaysian.<sup><a href="#user-content-fn-straits" id="user-content-fnref-straits" data-footnote-ref aria-describedby="footnote-label" class="internal alias">10</a></sup></li>
+<li><strong>Banana Leaf</strong>, Milpitas: Malaysian and Thai.<sup><a href="#user-content-fn-bananaleaf" id="user-content-fnref-bananaleaf" data-footnote-ref aria-describedby="footnote-label" class="internal alias">11</a></sup></li>
+</ul>
+<p><strong>Japanese</strong></p>
+<ul>
+<li><strong>San Jose Japantown</strong> is one of only three historic Japantowns left in the US, and its Jackson Street is a sushi corridor:
+<ul>
+<li><strong>Kazoo</strong>, a sushi-boat restaurant;</li>
+<li><strong>Sushi Maru</strong>;</li>
+<li><strong>Okayama Sushi</strong>, a Japantown fixture since 1967;</li>
+<li><strong>Minato</strong>, home cooking around the corner.<sup><a href="#user-content-fn-maps" id="user-content-fnref-maps-12" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup><sup><a href="#user-content-fn-okayama" id="user-content-fnref-okayama" data-footnote-ref aria-describedby="footnote-label" class="internal alias">12</a></sup></li>
+</ul>
+</li>
+<li>In Mountain View, <strong>Udon Mugizo</strong> has dog-friendly sidewalk seating.<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-30" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup> 🐕</li>
+</ul>
+<p><strong>Mexican and South American</strong></p>
+<ul>
+<li><strong>Puesto</strong><sup><a href="#user-content-fn-puesto" id="user-content-fnref-puesto-2" data-footnote-ref aria-describedby="footnote-label" class="internal alias">4</a></sup> 🐕 and <strong>Sun of the Wolf</strong><sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-31" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup> 🐕.</li>
+<li><strong>El Jardín</strong>, Santana Row: a tequila bar with handcrafted cocktails on a garden patio.<sup><a href="#user-content-fn-eljardin" id="user-content-fnref-eljardin" data-footnote-ref aria-describedby="footnote-label" class="internal alias">13</a></sup> 🍸</li>
+<li><strong>Limón</strong> (Peruvian)<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-32" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup> 🐕.</li>
+</ul>
+<p>Full cross-tier list: <a href="../02-Topics/Restaurants-by-Cuisine" class="internal alias" data-slug="02-Topics/Restaurants-by-Cuisine">🍽️ Restaurants by cuisine</a>.</p>
+<hr/>
+<h2 id="-laurens-corner">💚 Lauren’s corner<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-laurens-corner" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="-yoga">🧘 Yoga<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-yoga" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Studio</th><th>Where</th><th>Styles</th></tr></thead><tbody><tr><td><strong>YogaSource</strong></td><td>Palo Alto (Hamilton Ave)</td><td>50-plus classes a week: Vinyasa, Power, Hot 26, Yin, Restorative, Yoga Sculpt, Hot Pilates, Barre. The schedule names teachers such as Shivani Patel (Power Vinyasa) and Conor Flannery (Power HIIT).<sup><a href="#user-content-fn-yogasource" id="user-content-fnref-yogasource" data-footnote-ref aria-describedby="footnote-label" class="internal alias">14</a></sup></td></tr><tr><td><strong>YogaSix</strong></td><td>Mountain View (San Antonio Center), Palo Alto (Stanford Shopping Center), Sunnyvale, Campbell, Cupertino</td><td>Six signature class types, including heated classes; rated 4.9 at Mountain View and Palo Alto.<sup><a href="#user-content-fn-yogasix" id="user-content-fnref-yogasix" data-footnote-ref aria-describedby="footnote-label" class="internal alias">15</a></sup><sup><a href="#user-content-fn-maps" id="user-content-fnref-maps-13" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup></td></tr><tr><td><strong>Crave Yoga</strong></td><td>Mountain View (Moffett Blvd), one block from Caltrain and Castro St</td><td>A modern boutique studio; walk to Castro’s cafés afterwards.<sup><a href="#user-content-fn-crave" id="user-content-fnref-crave" data-footnote-ref aria-describedby="footnote-label" class="internal alias">16</a></sup></td></tr><tr><td><strong>Yoga of Los Altos</strong></td><td>Los Altos (1st St)</td><td>Rated 4.8, in downtown Los Altos.<sup><a href="#user-content-fn-maps" id="user-content-fnref-maps-14" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup></td></tr><tr><td><strong>Breathe Together Yoga</strong></td><td>Los Gatos</td><td>70-plus weekly classes, workshops and teacher training.<sup><a href="#user-content-fn-breathe" id="user-content-fnref-breathe" data-footnote-ref aria-describedby="footnote-label" class="internal alias">17</a></sup></td></tr></tbody></table></div>
+<p>More: <a href="../02-Topics/Yoga-Studios" class="internal alias" data-slug="02-Topics/Yoga-Studios">🧘 Yoga studios in every tier</a>.</p>
+<h3 id="-light-and-low-oil-eating-chicken-seafood-beef">🥗 Light and low-oil eating (chicken, seafood, beef)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-light-and-low-oil-eating-chicken-seafood-beef" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Urban Plates</strong> (Sunnyvale) builds plates around grass-fed proteins and has a covered, dog-friendly patio.<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-33" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup> 🐕 ☂️</li>
+<li><strong>Poke and grilled fish</strong> at Pacific Catch. 🦞</li>
+<li><strong>Lebanese grills</strong>: shish tawook (chicken) and kafta (beef) at Dishdash or Zaytinya. Ask for the dressing on the side.</li>
+<li><strong>Japanese</strong>: sashimi, nigiri, shioyaki (salt-grilled fish) in Japantown.</li>
+<li><strong>Peruvian ceviche</strong> at Limón: seafood “cooked” in lime juice, with zero oil and plenty of zing.</li>
+</ul>
+<p>How to order lighter anywhere: “grilled, not fried, sauce on the side.” Every server in California has heard it a thousand times.</p>
+<h3 id="-cocktails-worth-the-trip">🍸 Cocktails worth the trip<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-cocktails-worth-the-trip" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Lazy Dog</strong> lists 24 cocktails, including a <strong>Smoked Maple Bacon Old Fashioned</strong>, a <strong>Cold Brew Carajillo</strong> and a <strong>Strawberry Jalapeño Mockarita</strong>.<sup><a href="#user-content-fn-lazydog-cocktails" id="user-content-fnref-lazydog-cocktails" data-footnote-ref aria-describedby="footnote-label" class="internal alias">18</a></sup> Dog-friendly and heated. 🐕 🔥</li>
+<li><strong>Cielo Rooftop Bar</strong>, on top of Hotel Valencia at Santana Row: seasonal cocktails by the <strong>fire pits</strong>, with <strong>portable heaters</strong>. Usually open Tuesday to Saturday evenings, weather permitting.<sup><a href="#user-content-fn-cielo" id="user-content-fnref-cielo" data-footnote-ref aria-describedby="footnote-label" class="internal alias">19</a></sup><sup><a href="#user-content-fn-cielo-yelp" id="user-content-fnref-cielo-yelp" data-footnote-ref aria-describedby="footnote-label" class="internal alias">20</a></sup> 🔥 🍸</li>
+<li><strong>Valley Goat</strong> (Sunnyvale) pairs craft cocktails with a <strong>fire-pit lounge</strong> and welcomes dogs.<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-34" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup> 🐕 🔥 🍸</li>
+<li><strong>Limón</strong>’s pisco cocktails<sup><a href="#user-content-fn-pawsides" id="user-content-fnref-pawsides-35" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup> 🐕 and <strong>El Jardín</strong>’s tequila list<sup><a href="#user-content-fn-eljardin" id="user-content-fnref-eljardin-2" data-footnote-ref aria-describedby="footnote-label" class="internal alias">13</a></sup>.</li>
+</ul>
+<h3 id="️-shopping">🛍️ Shopping<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#️-shopping" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Santana Row</strong>, San Jose: open-air “European street” shopping with Athleta, Bluemercury, Away, Barry’s and plenty more,<sup><a href="#user-content-fn-santanarow-shop" id="user-content-fnref-santanarow-shop" data-footnote-ref aria-describedby="footnote-label" class="internal alias">21</a></sup> plus <strong>Boba Guys</strong> and <strong>Blue Bottle</strong> for refuelling.<sup><a href="#user-content-fn-santanarow-dine" id="user-content-fnref-santanarow-dine" data-footnote-ref aria-describedby="footnote-label" class="internal alias">22</a></sup> See <a href="../03-Places/Santana-Row" class="internal alias" data-slug="03-Places/Santana-Row">Santana Row</a>.</li>
+<li><strong>Westfield Valley Fair</strong>, across the street: the big one, with “every brand you can think of” (a Reddit consensus, not ours).<sup><a href="#user-content-fn-valleyfair" id="user-content-fnref-valleyfair" data-footnote-ref aria-describedby="footnote-label" class="internal alias">23</a></sup><sup><a href="#user-content-fn-reddit-malls" id="user-content-fnref-reddit-malls" data-footnote-ref aria-describedby="footnote-label" class="internal alias">24</a></sup></li>
+<li><strong>Stanford Shopping Center</strong>, Palo Alto: upscale and outdoors, with Bloomingdale’s, Macy’s and Neiman Marcus.<sup><a href="#user-content-fn-irvine" id="user-content-fnref-irvine" data-footnote-ref aria-describedby="footnote-label" class="internal alias">25</a></sup> YogaSix is right there too.</li>
+<li><strong>Castro Street</strong> (Mountain View) and <strong>Murphy Avenue</strong> (Sunnyvale) for cafés and small shops. See <a href="../03-Places/Castro-Street" class="internal alias" data-slug="03-Places/Castro-Street">Castro Street</a> and <a href="../03-Places/Downtown-Sunnyvale" class="internal alias" data-slug="03-Places/Downtown-Sunnyvale">Downtown Sunnyvale</a>.</li>
+</ul>
+<h3 id="-matcha-and-boba">🧋 Matcha and boba<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-matcha-and-boba" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Matsu Matcha</strong>, Santa Clara (El Camino): KQED put its matcha strawberry parfait on its list of the Bay Area’s best matcha cafés.<sup><a href="#user-content-fn-kqed" id="user-content-fnref-kqed" data-footnote-ref aria-describedby="footnote-label" class="internal alias">26</a></sup></li>
+<li><strong>Academic Coffee</strong>, downtown San Jose (SoFA): inventive matcha lattes.<sup><a href="#user-content-fn-ig-matcha" id="user-content-fnref-ig-matcha" data-footnote-ref aria-describedby="footnote-label" class="internal alias">27</a></sup></li>
+<li><strong>Cupertino’s boba row</strong>: Molly Tea, NaiSnow (Vallco), Wanpo, Fantasia.<sup><a href="#user-content-fn-maps" id="user-content-fnref-maps-15" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup></li>
+<li><strong>Sunnyvale</strong>: TANING, Sunright, Tong Sui, Heytea.<sup><a href="#user-content-fn-yelp-boba" id="user-content-fnref-yelp-boba" data-footnote-ref aria-describedby="footnote-label" class="internal alias">28</a></sup></li>
+<li><strong>UMe Tea</strong> in West San Jose has a 4.9 rating.<sup><a href="#user-content-fn-maps" id="user-content-fnref-maps-16" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup></li>
+<li>Eater’s map of the South Bay’s best boba<sup><a href="#user-content-fn-eater-boba" id="user-content-fnref-eater-boba" data-footnote-ref aria-describedby="footnote-label" class="internal alias">29</a></sup> is the deep dive.</li>
+<li>More: <a href="../02-Topics/Matcha,-Boba-and-Cute-Things" class="internal alias" data-slug="02-Topics/Matcha,-Boba-and-Cute-Things">🧋 Matcha, boba and cute things</a>.</li>
+</ul>
+<hr/>
+<h2 id="-after-dark">🍸 After dark<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-after-dark" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Downtown San Jose is where the valley stays up past 10 p.m.:</p>
+<ul>
+<li><strong>Paper Plane</strong>: the South Bay’s famous craft-cocktail bar, open until 2 a.m. on several nights.<sup><a href="#user-content-fn-paperplane" id="user-content-fnref-paperplane" data-footnote-ref aria-describedby="footnote-label" class="internal alias">30</a></sup><sup><a href="#user-content-fn-maps" id="user-content-fnref-maps-17" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup></li>
+<li><strong>Haberdasher</strong>: a speakeasy-style bar, open until 1 a.m. Friday and Saturday, closed Monday and Tuesday.<sup><a href="#user-content-fn-maps" id="user-content-fnref-maps-18" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup></li>
+<li><strong>Five Points</strong><sup><a href="#user-content-fn-maps" id="user-content-fnref-maps-19" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup> and <strong>55 South</strong><sup><a href="#user-content-fn-maps" id="user-content-fnref-maps-20" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup>, both open until 1 or 2 a.m.</li>
+<li><strong>Suspiro</strong>, a speakeasy at Santana Row.<sup><a href="#user-content-fn-ig-suspiro" id="user-content-fnref-ig-suspiro" data-footnote-ref aria-describedby="footnote-label" class="internal alias">31</a></sup></li>
+</ul>
+<p>🐕 <strong>Late and dog-friendly</strong></p>
+<ul>
+<li><strong>Lazy Dog</strong> stays open until midnight every night.<sup><a href="#user-content-fn-maps" id="user-content-fnref-maps-21" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup></li>
+<li><strong>Out of the Barrel</strong> (Campbell) is open until 11 p.m. on weekends.<sup><a href="#user-content-fn-maps" id="user-content-fnref-maps-22" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup></li>
+<li>San Jose’s breweries are dog-friendly but close earlier (roughly 9 to 10 p.m.): <strong>Hapa’s</strong>, <strong>Clandestine</strong>, <strong>DTSJ</strong> and <strong>Floodcraft</strong>.<sup><a href="#user-content-fn-sanjose-breweries" id="user-content-fnref-sanjose-breweries" data-footnote-ref aria-describedby="footnote-label" class="internal alias">32</a></sup></li>
+</ul>
+<p>More: <a href="../02-Topics/Late-Night-Bars" class="internal alias" data-slug="02-Topics/Late-Night-Bars">🍸 Late-night bars</a>.</p>
+<hr/>
+<h2 id="-hiking">🥾 Hiking<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-hiking" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Trail</th><th>Dogs?</th><th>Notes</th></tr></thead><tbody><tr><td><strong>Stevens Creek Trail</strong>, Mountain View</td><td>🐕 leashed</td><td>A flat, paved creek path from downtown out to the Bay. Good for a rainy-week leg-stretch.</td></tr><tr><td><strong>Pearson-Arastradero Preserve</strong>, Palo Alto</td><td>🐕 leashed (check posted rules)</td><td>Rolling grassy hills that turn green in January.</td></tr><tr><td><strong>Fremont Older Open Space</strong>, Saratoga/Cupertino</td><td>🐕 leashed on designated trails</td><td>Hunter’s Point summit view over the whole valley.</td></tr><tr><td><strong>Los Gatos Creek Trail</strong></td><td>🐕 leashed</td><td>Runs from Campbell to Lexington Reservoir; pair it with Los Gatos’s downtown patios.</td></tr><tr><td><strong>Rancho San Antonio</strong>, Los Altos</td><td>🚫 no dogs</td><td>The locals’ favourite. Deer, wild turkeys, and a farm at the halfway mark.</td></tr><tr><td><strong>The Stanford Dish</strong></td><td>🚫 no dogs</td><td>A 3.5-mile paved loop past a giant radio telescope; packed with Stanford people walking very fast while talking about startups.</td></tr></tbody></table></div>
+<blockquote class="callout info" data-callout="info">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>Mud season </p></div>
+                  
+                </div>
+<div class="callout-content">
+<p>January is the wettest stretch of the year. Trails are green and gorgeous, and after a storm they are muddy. Agencies sometimes close dirt trails for a day or two after heavy rain, so check the agency page before you go.</p>
+</div>
+</blockquote>
+<p>More: <a href="../02-Topics/Hiking" class="internal alias" data-slug="02-Topics/Hiking">🥾 Hiking in every tier</a>.</p>
+<hr/>
+<h2 id="-tech-hqs-and-museums">💾 Tech HQs and museums<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-tech-hqs-and-museums" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>The pilgrimage, in rough driving order:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Stop</th><th>Where</th><th>Notes</th></tr></thead><tbody><tr><td><strong>Computer History Museum</strong></td><td>Mountain View (N. Shoreline Blvd)</td><td>Wednesday to Sunday 10 a.m. to 5 p.m.; <strong>open on MLK Day, Monday Jan 18, 2027</strong>. Adults $21.50.<sup><a href="#user-content-fn-chm" id="user-content-fnref-chm" data-footnote-ref aria-describedby="footnote-label" class="internal alias">33</a></sup><sup><a href="#user-content-fn-chm-faq" id="user-content-fnref-chm-faq" data-footnote-ref aria-describedby="footnote-label" class="internal alias">34</a></sup> The best tech museum on Earth. Allow three hours.</td></tr><tr><td><strong>Google Visitor Experience</strong></td><td>Mountain View (Shoreline Blvd)</td><td>No booking needed: shop, café, and the famous pinwheels. Generally open Monday to Saturday from 9 a.m., Sundays shorter.<sup><a href="#user-content-fn-google" id="user-content-fnref-google" data-footnote-ref aria-describedby="footnote-label" class="internal alias">35</a></sup></td></tr><tr><td><strong>Apple Park Visitor Center</strong></td><td>Cupertino</td><td>The only part of Apple’s spaceship campus open to the public.<sup><a href="#user-content-fn-apple-ta" id="user-content-fnref-apple-ta" data-footnote-ref aria-describedby="footnote-label" class="internal alias">36</a></sup> Store, café, and a rooftop view of the ring.</td></tr><tr><td><strong>Intel Museum</strong></td><td>Santa Clara (Intel HQ)</td><td>Free. Hours are limited and it closes for some company dates, so call ahead.<sup><a href="#user-content-fn-intel" id="user-content-fnref-intel" data-footnote-ref aria-describedby="footnote-label" class="internal alias">37</a></sup><sup><a href="#user-content-fn-intel-city" id="user-content-fnref-intel-city" data-footnote-ref aria-describedby="footnote-label" class="internal alias">38</a></sup></td></tr><tr><td><strong>Nvidia</strong> HQ</td><td>Santa Clara</td><td>No public visitor center: drive past the triangle-shaped Endeavor and Voyager buildings and nod respectfully.</td></tr><tr><td><strong>Meta</strong> HQ (the giant 👍 sign)</td><td>Menlo Park (1 Hacker Way)</td><td>The thumbs-up sign at the entrance is a classic photo stop.</td></tr><tr><td><strong>HP Garage</strong>, “Birthplace of Silicon Valley”</td><td>Palo Alto (Addison Ave)</td><td>California Historical Landmark No. 976.<sup><a href="#user-content-fn-hp" id="user-content-fnref-hp" data-footnote-ref aria-describedby="footnote-label" class="internal alias">39</a></sup> It’s a private home, <strong>not open for tours</strong>, so look from the sidewalk.<sup><a href="#user-content-fn-ig-hp" id="user-content-fnref-ig-hp" data-footnote-ref aria-describedby="footnote-label" class="internal alias">40</a></sup></td></tr><tr><td><strong>The Tech Interactive</strong></td><td>Downtown San Jose</td><td>Hands-on science center with an IMAX dome. Seasonal hours, so check the calendar. Look for the <strong>21+ “Tech at Nite”</strong> evenings.<sup><a href="#user-content-fn-thetech" id="user-content-fnref-thetech" data-footnote-ref aria-describedby="footnote-label" class="internal alias">41</a></sup><sup><a href="#user-content-fn-thetech-cal" id="user-content-fnref-thetech-cal" data-footnote-ref aria-describedby="footnote-label" class="internal alias">42</a></sup></td></tr><tr><td><strong>Stanford University</strong></td><td>Palo Alto</td><td>The quad, Memorial Church, the Rodin sculpture garden, and Hoover Tower’s observation deck.</td></tr></tbody></table></div>
+<p>Other HQs you’ll pass: LinkedIn (Sunnyvale), AMD (Santa Clara), Adobe and Cisco (San Jose), Netflix (Los Gatos), HP (Palo Alto).</p>
+<p>More: <a href="../02-Topics/Tech-Pilgrimage" class="internal alias" data-slug="02-Topics/Tech-Pilgrimage">💾 The full tech pilgrimage</a>.</p>
+<hr/>
+<h2 id="-history-and-oddities">🔔 History and oddities<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-history-and-oddities" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>Mission Santa Clara de Asís</strong>, on the Santa Clara University campus: the eighth of California’s 21 missions, founded in 1777. The <strong>de Saisset Museum</strong> next door is free, but <strong>closed Dec 12, 2026 to Jan 18, 2027</strong> for the academic break, so it reopens just in time for your visit.<sup><a href="#user-content-fn-desaisset" id="user-content-fnref-desaisset" data-footnote-ref aria-describedby="footnote-label" class="internal alias">43</a></sup><sup><a href="#user-content-fn-desaisset-city" id="user-content-fnref-desaisset-city" data-footnote-ref aria-describedby="footnote-label" class="internal alias">44</a></sup></li>
+<li><strong>Winchester Mystery House</strong>, San Jose: Sarah Winchester’s 160-room maze of stairs to nowhere and doors that open onto walls. September to April hours are 10 a.m. to 4 p.m. on weekdays and 10 a.m. to 5 p.m. on weekends.<sup><a href="#user-content-fn-winchester-hours" id="user-content-fnref-winchester-hours" data-footnote-ref aria-describedby="footnote-label" class="internal alias">45</a></sup> There are several tour types.<sup><a href="#user-content-fn-winchester-tours" id="user-content-fnref-winchester-tours" data-footnote-ref aria-describedby="footnote-label" class="internal alias">46</a></sup> 🚫 no dogs inside.</li>
+<li><strong>Filoli</strong>, Woodside: a Gilded Age estate and gardens, about 25 minutes away.</li>
+</ul>
+<p>More: <a href="../02-Topics/History" class="internal alias" data-slug="02-Topics/History">🔔 History</a> · <a href="../02-Topics/Famous-Houses" class="internal alias" data-slug="02-Topics/Famous-Houses">🏠 Famous houses</a>.</p>
+<hr/>
+<h2 id="️-events-while-youre-here">🎟️ Events while you’re here<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#️-events-while-youre-here" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>Mon Jan 18, 2027 (MLK Day)</strong>: the Computer History Museum is open even though it’s a Monday.<sup><a href="#user-content-fn-chm" id="user-content-fnref-chm-2" data-footnote-ref aria-describedby="footnote-label" class="internal alias">33</a></sup></li>
+<li><strong>From Jan 19</strong>: the de Saisset Museum reopens.<sup><a href="#user-content-fn-desaisset" id="user-content-fnref-desaisset-2" data-footnote-ref aria-describedby="footnote-label" class="internal alias">43</a></sup></li>
+<li><strong>Tech at Nite (21+)</strong> at The Tech Interactive: adults-only evenings. Check the January dates.<sup><a href="#user-content-fn-thetech" id="user-content-fnref-thetech-2" data-footnote-ref aria-describedby="footnote-label" class="internal alias">41</a></sup></li>
+</ul>
+<p>More: <a href="../02-Topics/Events-Jan-15-26-2027" class="internal alias" data-slug="02-Topics/Events-Jan-15-26-2027">🎟️ All events, Jan 15 to 26, 2027</a>.</p>
+<hr/>
+<blockquote class="callout quote" data-callout="quote">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>Tour-guide joke of the page </p></div>
+                  
+                </div>
+<div class="callout-content">
+<p>Why did the Canadian bring a ladder to Silicon Valley?
+Someone told her the <strong>cloud</strong> was here. 🌥️</p>
+</div>
+</blockquote>
+<section data-footnotes class="footnotes"><h2 class="sr-only" id="footnote-label">Footnotes<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#footnote-label" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ol>
+<li id="user-content-fn-pawsides">
+<p>Pawsides, <em>Pet-Friendly Restaurants in the South Bay</em> (2026-06-20): <a href="https://pawsides.com/blog/south-bay-pet-friendly-restaurants/" class="external">https://pawsides.com/blog/south-bay-pet-friendly-restaurants/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-pawsides" data-footnote-backref aria-label="Back to reference 1" class="data-footnote-backref internal alias">↩</a> <a href="#user-content-fnref-pawsides-2" data-footnote-backref aria-label="Back to reference 1-2" class="data-footnote-backref internal">↩<sup>2</sup></a> <a href="#user-content-fnref-pawsides-3" data-footnote-backref aria-label="Back to reference 1-3" class="data-footnote-backref internal">↩<sup>3</sup></a> <a href="#user-content-fnref-pawsides-4" data-footnote-backref aria-label="Back to reference 1-4" class="data-footnote-backref internal">↩<sup>4</sup></a> <a href="#user-content-fnref-pawsides-5" data-footnote-backref aria-label="Back to reference 1-5" class="data-footnote-backref internal">↩<sup>5</sup></a> <a href="#user-content-fnref-pawsides-6" data-footnote-backref aria-label="Back to reference 1-6" class="data-footnote-backref internal">↩<sup>6</sup></a> <a href="#user-content-fnref-pawsides-7" data-footnote-backref aria-label="Back to reference 1-7" class="data-footnote-backref internal">↩<sup>7</sup></a> <a href="#user-content-fnref-pawsides-8" data-footnote-backref aria-label="Back to reference 1-8" class="data-footnote-backref internal">↩<sup>8</sup></a> <a href="#user-content-fnref-pawsides-9" data-footnote-backref aria-label="Back to reference 1-9" class="data-footnote-backref internal">↩<sup>9</sup></a> <a href="#user-content-fnref-pawsides-10" data-footnote-backref aria-label="Back to reference 1-10" class="data-footnote-backref internal">↩<sup>10</sup></a> <a href="#user-content-fnref-pawsides-11" data-footnote-backref aria-label="Back to reference 1-11" class="data-footnote-backref internal">↩<sup>11</sup></a> <a href="#user-content-fnref-pawsides-12" data-footnote-backref aria-label="Back to reference 1-12" class="data-footnote-backref internal">↩<sup>12</sup></a> <a href="#user-content-fnref-pawsides-13" data-footnote-backref aria-label="Back to reference 1-13" class="data-footnote-backref internal">↩<sup>13</sup></a> <a href="#user-content-fnref-pawsides-14" data-footnote-backref aria-label="Back to reference 1-14" class="data-footnote-backref internal">↩<sup>14</sup></a> <a href="#user-content-fnref-pawsides-15" data-footnote-backref aria-label="Back to reference 1-15" class="data-footnote-backref internal">↩<sup>15</sup></a> <a href="#user-content-fnref-pawsides-16" data-footnote-backref aria-label="Back to reference 1-16" class="data-footnote-backref internal">↩<sup>16</sup></a> <a href="#user-content-fnref-pawsides-17" data-footnote-backref aria-label="Back to reference 1-17" class="data-footnote-backref internal">↩<sup>17</sup></a> <a href="#user-content-fnref-pawsides-18" data-footnote-backref aria-label="Back to reference 1-18" class="data-footnote-backref internal">↩<sup>18</sup></a> <a href="#user-content-fnref-pawsides-19" data-footnote-backref aria-label="Back to reference 1-19" class="data-footnote-backref internal">↩<sup>19</sup></a> <a href="#user-content-fnref-pawsides-20" data-footnote-backref aria-label="Back to reference 1-20" class="data-footnote-backref internal">↩<sup>20</sup></a> <a href="#user-content-fnref-pawsides-21" data-footnote-backref aria-label="Back to reference 1-21" class="data-footnote-backref internal">↩<sup>21</sup></a> <a href="#user-content-fnref-pawsides-22" data-footnote-backref aria-label="Back to reference 1-22" class="data-footnote-backref internal">↩<sup>22</sup></a> <a href="#user-content-fnref-pawsides-23" data-footnote-backref aria-label="Back to reference 1-23" class="data-footnote-backref internal">↩<sup>23</sup></a> <a href="#user-content-fnref-pawsides-24" data-footnote-backref aria-label="Back to reference 1-24" class="data-footnote-backref internal">↩<sup>24</sup></a> <a href="#user-content-fnref-pawsides-25" data-footnote-backref aria-label="Back to reference 1-25" class="data-footnote-backref internal">↩<sup>25</sup></a> <a href="#user-content-fnref-pawsides-26" data-footnote-backref aria-label="Back to reference 1-26" class="data-footnote-backref internal">↩<sup>26</sup></a> <a href="#user-content-fnref-pawsides-27" data-footnote-backref aria-label="Back to reference 1-27" class="data-footnote-backref internal">↩<sup>27</sup></a> <a href="#user-content-fnref-pawsides-28" data-footnote-backref aria-label="Back to reference 1-28" class="data-footnote-backref internal">↩<sup>28</sup></a> <a href="#user-content-fnref-pawsides-29" data-footnote-backref aria-label="Back to reference 1-29" class="data-footnote-backref internal">↩<sup>29</sup></a> <a href="#user-content-fnref-pawsides-30" data-footnote-backref aria-label="Back to reference 1-30" class="data-footnote-backref internal">↩<sup>30</sup></a> <a href="#user-content-fnref-pawsides-31" data-footnote-backref aria-label="Back to reference 1-31" class="data-footnote-backref internal">↩<sup>31</sup></a> <a href="#user-content-fnref-pawsides-32" data-footnote-backref aria-label="Back to reference 1-32" class="data-footnote-backref internal">↩<sup>32</sup></a> <a href="#user-content-fnref-pawsides-33" data-footnote-backref aria-label="Back to reference 1-33" class="data-footnote-backref internal">↩<sup>33</sup></a> <a href="#user-content-fnref-pawsides-34" data-footnote-backref aria-label="Back to reference 1-34" class="data-footnote-backref internal">↩<sup>34</sup></a> <a href="#user-content-fnref-pawsides-35" data-footnote-backref aria-label="Back to reference 1-35" class="data-footnote-backref internal">↩<sup>35</sup></a></p>
+</li>
+<li id="user-content-fn-reddit-sj">
+<p>r/SanJose thread, “Places to eat with patio (dog-friendly)”: <a href="https://www.reddit.com/r/SanJose/comments/1pnv106/visiting_places_to_eat_with_patio_dogfriendly/" class="external">https://www.reddit.com/r/SanJose/comments/1pnv106/visiting_places_to_eat_with_patio_dogfriendly/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> (locals’ reports, not official). <a href="#user-content-fnref-reddit-sj" data-footnote-backref aria-label="Back to reference 2" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-maps">
+<p>Listing details (rating, hours) from map search results, December 2026. Hours change, so confirm before going. <a href="#user-content-fnref-maps" data-footnote-backref aria-label="Back to reference 3" class="data-footnote-backref internal alias">↩</a> <a href="#user-content-fnref-maps-2" data-footnote-backref aria-label="Back to reference 3-2" class="data-footnote-backref internal">↩<sup>2</sup></a> <a href="#user-content-fnref-maps-3" data-footnote-backref aria-label="Back to reference 3-3" class="data-footnote-backref internal">↩<sup>3</sup></a> <a href="#user-content-fnref-maps-4" data-footnote-backref aria-label="Back to reference 3-4" class="data-footnote-backref internal">↩<sup>4</sup></a> <a href="#user-content-fnref-maps-5" data-footnote-backref aria-label="Back to reference 3-5" class="data-footnote-backref internal">↩<sup>5</sup></a> <a href="#user-content-fnref-maps-6" data-footnote-backref aria-label="Back to reference 3-6" class="data-footnote-backref internal">↩<sup>6</sup></a> <a href="#user-content-fnref-maps-7" data-footnote-backref aria-label="Back to reference 3-7" class="data-footnote-backref internal">↩<sup>7</sup></a> <a href="#user-content-fnref-maps-8" data-footnote-backref aria-label="Back to reference 3-8" class="data-footnote-backref internal">↩<sup>8</sup></a> <a href="#user-content-fnref-maps-9" data-footnote-backref aria-label="Back to reference 3-9" class="data-footnote-backref internal">↩<sup>9</sup></a> <a href="#user-content-fnref-maps-10" data-footnote-backref aria-label="Back to reference 3-10" class="data-footnote-backref internal">↩<sup>10</sup></a> <a href="#user-content-fnref-maps-11" data-footnote-backref aria-label="Back to reference 3-11" class="data-footnote-backref internal">↩<sup>11</sup></a> <a href="#user-content-fnref-maps-12" data-footnote-backref aria-label="Back to reference 3-12" class="data-footnote-backref internal">↩<sup>12</sup></a> <a href="#user-content-fnref-maps-13" data-footnote-backref aria-label="Back to reference 3-13" class="data-footnote-backref internal">↩<sup>13</sup></a> <a href="#user-content-fnref-maps-14" data-footnote-backref aria-label="Back to reference 3-14" class="data-footnote-backref internal">↩<sup>14</sup></a> <a href="#user-content-fnref-maps-15" data-footnote-backref aria-label="Back to reference 3-15" class="data-footnote-backref internal">↩<sup>15</sup></a> <a href="#user-content-fnref-maps-16" data-footnote-backref aria-label="Back to reference 3-16" class="data-footnote-backref internal">↩<sup>16</sup></a> <a href="#user-content-fnref-maps-17" data-footnote-backref aria-label="Back to reference 3-17" class="data-footnote-backref internal">↩<sup>17</sup></a> <a href="#user-content-fnref-maps-18" data-footnote-backref aria-label="Back to reference 3-18" class="data-footnote-backref internal">↩<sup>18</sup></a> <a href="#user-content-fnref-maps-19" data-footnote-backref aria-label="Back to reference 3-19" class="data-footnote-backref internal">↩<sup>19</sup></a> <a href="#user-content-fnref-maps-20" data-footnote-backref aria-label="Back to reference 3-20" class="data-footnote-backref internal">↩<sup>20</sup></a> <a href="#user-content-fnref-maps-21" data-footnote-backref aria-label="Back to reference 3-21" class="data-footnote-backref internal">↩<sup>21</sup></a> <a href="#user-content-fnref-maps-22" data-footnote-backref aria-label="Back to reference 3-22" class="data-footnote-backref internal">↩<sup>22</sup></a></p>
+</li>
+<li id="user-content-fn-puesto">
+<p>Puesto Santa Clara: <a href="https://www.eatpuesto.com/location/santa-clara/" class="external">https://www.eatpuesto.com/location/santa-clara/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-puesto" data-footnote-backref aria-label="Back to reference 4" class="data-footnote-backref internal alias">↩</a> <a href="#user-content-fnref-puesto-2" data-footnote-backref aria-label="Back to reference 4-2" class="data-footnote-backref internal">↩<sup>2</sup></a></p>
+</li>
+<li id="user-content-fn-bringfido-sj">
+<p>BringFido, dog-friendly restaurants in San Jose: <a href="https://www.bringfido.com/restaurant/city/san_jose_ca_us/" class="external">https://www.bringfido.com/restaurant/city/san_jose_ca_us/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-bringfido-sj" data-footnote-backref aria-label="Back to reference 5" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-opentable-dog">
+<p>OpenTable, best dog-friendly restaurants near Sunnyvale: <a href="https://www.opentable.com/features/best-dog-friendly-restaurants-san-francisco-bay-area-ca-sunnyvale" class="external">https://www.opentable.com/features/best-dog-friendly-restaurants-san-francisco-bay-area-ca-sunnyvale<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-opentable-dog" data-footnote-backref aria-label="Back to reference 6" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-rustic">
+<p>Rustic House Oyster Bar &amp; Grill: <a href="https://www.rustichouselosaltos.com/" class="external">https://www.rustichouselosaltos.com/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-rustic" data-footnote-backref aria-label="Back to reference 7" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-bringfido-mv">
+<p>BringFido, dog-friendly restaurants in Mountain View: <a href="https://www.bringfido.com/restaurant/city/mountain_view_ca_us/" class="external">https://www.bringfido.com/restaurant/city/mountain_view_ca_us/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-bringfido-mv" data-footnote-backref aria-label="Back to reference 8" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-rangoon">
+<p>Rangoon Ruby Palo Alto: <a href="https://rangoonrubypa.com/" class="external">https://rangoonrubypa.com/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-rangoon" data-footnote-backref aria-label="Back to reference 9" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-straits">
+<p>Straits: <a href="https://www.straitsrestaurant.com/" class="external">https://www.straitsrestaurant.com/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-straits" data-footnote-backref aria-label="Back to reference 10" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-bananaleaf">
+<p>Banana Leaf: <a href="https://www.bananaleaf-usa.com/" class="external">https://www.bananaleaf-usa.com/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-bananaleaf" data-footnote-backref aria-label="Back to reference 11" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-okayama">
+<p>Okayama Sushi: <a href="https://okayamasushi.com/" class="external">https://okayamasushi.com/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-okayama" data-footnote-backref aria-label="Back to reference 12" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-eljardin">
+<p>El Jardín: <a href="https://eljardintequilabar.com/" class="external">https://eljardintequilabar.com/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-eljardin" data-footnote-backref aria-label="Back to reference 13" class="data-footnote-backref internal alias">↩</a> <a href="#user-content-fnref-eljardin-2" data-footnote-backref aria-label="Back to reference 13-2" class="data-footnote-backref internal">↩<sup>2</sup></a></p>
+</li>
+<li id="user-content-fn-yogasource">
+<p>YogaSource Palo Alto: <a href="https://yogasource.com/" class="external">https://yogasource.com/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-yogasource" data-footnote-backref aria-label="Back to reference 14" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-yogasix">
+<p>YogaSix Mountain View: <a href="https://www.yogasix.com/location/mountain-view" class="external">https://www.yogasix.com/location/mountain-view<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-yogasix" data-footnote-backref aria-label="Back to reference 15" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-crave">
+<p>Crave Yoga: <a href="https://www.craveyoga-mv.com/" class="external">https://www.craveyoga-mv.com/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-crave" data-footnote-backref aria-label="Back to reference 16" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-breathe">
+<p>Breathe Together Yoga: <a href="https://breathetogetheryoga.com/" class="external">https://breathetogetheryoga.com/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-breathe" data-footnote-backref aria-label="Back to reference 17" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-lazydog-cocktails">
+<p>Lazy Dog cocktail menu: <a href="https://orders.lazydogrestaurants.com/menu/category/105321/cocktails" class="external">https://orders.lazydogrestaurants.com/menu/category/105321/cocktails<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-lazydog-cocktails" data-footnote-backref aria-label="Back to reference 18" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-cielo">
+<p>Hotel Valencia, Cielo: <a href="https://www.hotelvalencia-santanarow.com/explore/cielo/" class="external">https://www.hotelvalencia-santanarow.com/explore/cielo/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-cielo" data-footnote-backref aria-label="Back to reference 19" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-cielo-yelp">
+<p>Yelp, Cielo Rooftop Bar: <a href="https://m.yelp.com/biz/cielo-san-jose" class="external">https://m.yelp.com/biz/cielo-san-jose<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-cielo-yelp" data-footnote-backref aria-label="Back to reference 20" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-santanarow-shop">
+<p>Santana Row, Shop: <a href="https://santanarow.com/shop/" class="external">https://santanarow.com/shop/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-santanarow-shop" data-footnote-backref aria-label="Back to reference 21" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-santanarow-dine">
+<p>Santana Row, Dine: <a href="https://santanarow.com/dine/" class="external">https://santanarow.com/dine/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-santanarow-dine" data-footnote-backref aria-label="Back to reference 22" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-valleyfair">
+<p>Valley Fair store directory: <a href="https://shopvalleyfair.com/stores/" class="external">https://shopvalleyfair.com/stores/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-valleyfair" data-footnote-backref aria-label="Back to reference 23" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-reddit-malls">
+<p>r/bayarea, mall rankings: <a href="https://www.reddit.com/r/bayarea/comments/1fmlt87/bay_area_shopping_malls_ranking/" class="external">https://www.reddit.com/r/bayarea/comments/1fmlt87/bay_area_shopping_malls_ranking/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-reddit-malls" data-footnote-backref aria-label="Back to reference 24" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-irvine">
+<p><em>Worth the Visit: Silicon Valley’s Top 7 Shopping Experiences</em>: <a href="https://www.irvinecompanyapartments.com/rental-living/worth-visit-silicon-valleys-top-7-shopping-experiences/" class="external">https://www.irvinecompanyapartments.com/rental-living/worth-visit-silicon-valleys-top-7-shopping-experiences/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-irvine" data-footnote-backref aria-label="Back to reference 25" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-kqed">
+<p>KQED, <em>11 Vibrant Bay Area Matcha Cafes</em>: <a href="https://www.kqed.org/arts/13993389/best-matcha-bay-area-oakland-berkeley-sf-san-jose" class="external">https://www.kqed.org/arts/13993389/best-matcha-bay-area-oakland-berkeley-sf-san-jose<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-kqed" data-footnote-backref aria-label="Back to reference 26" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-ig-matcha">
+<p>Instagram roundup, best matcha cafés in San Jose: <a href="https://www.instagram.com/popular/best-matcha-cafes-in-san-jose/" class="external">https://www.instagram.com/popular/best-matcha-cafes-in-san-jose/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-ig-matcha" data-footnote-backref aria-label="Back to reference 27" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-yelp-boba">
+<p>Yelp, best boba in Sunnyvale: <a href="https://m.yelp.com/search?find_desc=Boba+Tea&amp;find_loc=Sunnyvale%2C+CA" class="external">https://m.yelp.com/search?find_desc=Boba+Tea&amp;find_loc=Sunnyvale%2C+CA<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-yelp-boba" data-footnote-backref aria-label="Back to reference 28" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-eater-boba">
+<p>Eater SF, the best boba shops in the South Bay: <a href="https://sf.eater.com/maps/best-boba-shops-sunnyvale-cupertino-santa-clara-san-jose-south-bay" class="external">https://sf.eater.com/maps/best-boba-shops-sunnyvale-cupertino-santa-clara-san-jose-south-bay<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-eater-boba" data-footnote-backref aria-label="Back to reference 29" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-paperplane">
+<p>Paper Plane: <a href="https://www.paperplanesj.com/" class="external">https://www.paperplanesj.com/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-paperplane" data-footnote-backref aria-label="Back to reference 30" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-ig-suspiro">
+<p>Instagram, Suspiro at Santana Row: <a href="https://www.instagram.com/reel/DAEgelZSz-U/?hl=en" class="external">https://www.instagram.com/reel/DAEgelZSz-U/?hl=en<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-ig-suspiro" data-footnote-backref aria-label="Back to reference 31" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-sanjose-breweries">
+<p>Visit San Jose, breweries: <a href="https://www.sanjose.org/things-to-do/breweries" class="external">https://www.sanjose.org/things-to-do/breweries<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-sanjose-breweries" data-footnote-backref aria-label="Back to reference 32" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-chm">
+<p>Computer History Museum, Hours &amp; Admission: <a href="https://computerhistory.org/hours-admission/" class="external">https://computerhistory.org/hours-admission/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-chm" data-footnote-backref aria-label="Back to reference 33" class="data-footnote-backref internal alias">↩</a> <a href="#user-content-fnref-chm-2" data-footnote-backref aria-label="Back to reference 33-2" class="data-footnote-backref internal">↩<sup>2</sup></a></p>
+</li>
+<li id="user-content-fn-chm-faq">
+<p>Computer History Museum, Visitor FAQ: <a href="https://computerhistory.org/plan-your-visit/visitor-faq/" class="external">https://computerhistory.org/plan-your-visit/visitor-faq/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-chm-faq" data-footnote-backref aria-label="Back to reference 34" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-google">
+<p>Google Visitor Experience, Plan your visit: <a href="https://visit.withgoogle.com/plan-your-visit" class="external">https://visit.withgoogle.com/plan-your-visit<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-google" data-footnote-backref aria-label="Back to reference 35" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-apple-ta">
+<p>Tripadvisor, Apple Park Visitor Center: <a href="https://en.tripadvisor.com.hk/Attraction_Review-g32273-d13331376-Reviews-or10-Apple_Park_Visitor_Center-Cupertino_California.html" class="external">https://en.tripadvisor.com.hk/Attraction_Review-g32273-d13331376-Reviews-or10-Apple_Park_Visitor_Center-Cupertino_California.html<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-apple-ta" data-footnote-backref aria-label="Back to reference 36" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-intel">
+<p>Intel Museum: <a href="https://www.intel.com/content/www/us/en/company-overview/intel-museum.html" class="external">https://www.intel.com/content/www/us/en/company-overview/intel-museum.html<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-intel" data-footnote-backref aria-label="Back to reference 37" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-intel-city">
+<p>City of Santa Clara, Intel Museum: <a href="https://www.santaclaraca.gov/Home/Components/ServiceDirectory/ServiceDirectory/1314/2674" class="external">https://www.santaclaraca.gov/Home/Components/ServiceDirectory/ServiceDirectory/1314/2674<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-intel-city" data-footnote-backref aria-label="Back to reference 38" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-hp">
+<p>HP, <em>The HP Garage: the Birthplace of Silicon Valley</em>: <a href="https://www.hp.com/hpinfo/abouthp/histnfacts/publications/garage/innovation.pdf" class="external">https://www.hp.com/hpinfo/abouthp/histnfacts/publications/garage/innovation.pdf<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-hp" data-footnote-backref aria-label="Back to reference 39" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-ig-hp">
+<p>Instagram post noting the garage is not open for tours: <a href="https://www.instagram.com/p/Df6Kx0FGDmR/" class="external">https://www.instagram.com/p/Df6Kx0FGDmR/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-ig-hp" data-footnote-backref aria-label="Back to reference 40" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-thetech">
+<p>The Tech Interactive: <a href="https://www.thetech.org/" class="external">https://www.thetech.org/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-thetech" data-footnote-backref aria-label="Back to reference 41" class="data-footnote-backref internal alias">↩</a> <a href="#user-content-fnref-thetech-2" data-footnote-backref aria-label="Back to reference 41-2" class="data-footnote-backref internal">↩<sup>2</sup></a></p>
+</li>
+<li id="user-content-fn-thetech-cal">
+<p>The Tech Interactive, hours calendar: <a href="https://www.thetech.org/tti-hours-of-operation/hours-of-operation-calendar/" class="external">https://www.thetech.org/tti-hours-of-operation/hours-of-operation-calendar/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-thetech-cal" data-footnote-backref aria-label="Back to reference 42" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-desaisset">
+<p>de Saisset Museum: <a href="https://www.scu.edu/desaisset/" class="external">https://www.scu.edu/desaisset/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-desaisset" data-footnote-backref aria-label="Back to reference 43" class="data-footnote-backref internal alias">↩</a> <a href="#user-content-fnref-desaisset-2" data-footnote-backref aria-label="Back to reference 43-2" class="data-footnote-backref internal">↩<sup>2</sup></a></p>
+</li>
+<li id="user-content-fn-desaisset-city">
+<p>City of Santa Clara, de Saisset Museum: <a href="https://www.santaclaraca.gov/Home/Components/ServiceDirectory/ServiceDirectory/1315/2674" class="external">https://www.santaclaraca.gov/Home/Components/ServiceDirectory/ServiceDirectory/1315/2674<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-desaisset-city" data-footnote-backref aria-label="Back to reference 44" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-winchester-hours">
+<p>Winchester Mystery House, Hours: <a href="https://winchestermysteryhouse.com/parking-directions/" class="external">https://winchestermysteryhouse.com/parking-directions/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-winchester-hours" data-footnote-backref aria-label="Back to reference 45" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-winchester-tours">
+<p>Winchester Mystery House, Tours: <a href="https://winchestermysteryhouse.com/tours/" class="external">https://winchestermysteryhouse.com/tours/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-winchester-tours" data-footnote-backref aria-label="Back to reference 46" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+</ol>
+</section></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-3" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#-tier-1-home-turf-under-30-minutes" data-for="-tier-1-home-turf-under-30-minutes">🏠 Tier 1: Home Turf (under 30 minutes)</a></li><li class="depth-1"><a href="#-dog-friendly-patios" data-for="-dog-friendly-patios">🐕 Dog-friendly patios</a></li><li class="depth-1"><a href="#-eat-seafood-first" data-for="-eat-seafood-first">🦞 Eat (seafood first)</a></li><li class="depth-1"><a href="#-laurens-corner" data-for="-laurens-corner">💚 Lauren’s corner</a></li><li class="depth-2"><a href="#-yoga" data-for="-yoga">🧘 Yoga</a></li><li class="depth-2"><a href="#-light-and-low-oil-eating-chicken-seafood-beef" data-for="-light-and-low-oil-eating-chicken-seafood-beef">🥗 Light and low-oil eating (chicken, seafood, beef)</a></li><li class="depth-2"><a href="#-cocktails-worth-the-trip" data-for="-cocktails-worth-the-trip">🍸 Cocktails worth the trip</a></li><li class="depth-2"><a href="#️-shopping" data-for="️-shopping">🛍️ Shopping</a></li><li class="depth-2"><a href="#-matcha-and-boba" data-for="-matcha-and-boba">🧋 Matcha and boba</a></li><li class="depth-1"><a href="#-after-dark" data-for="-after-dark">🍸 After dark</a></li><li class="depth-1"><a href="#-hiking" data-for="-hiking">🥾 Hiking</a></li><li class="depth-1"><a href="#-tech-hqs-and-museums" data-for="-tech-hqs-and-museums">💾 Tech HQs and museums</a></li><li class="depth-1"><a href="#-history-and-oddities" data-for="-history-and-oddities">🔔 History and oddities</a></li><li class="depth-1"><a href="#️-events-while-youre-here" data-for="️-events-while-youre-here">🎟️ Events while you’re here</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="../00-Start-Here/Welcome,-Eh" class="internal">Welcome, Eh</a></li><li><a href="../01-Tiers/Tier-2---Half-Hour-Hops" class="internal">Tier 2 - Half-Hour Hops</a></li><li><a href="../01-Tiers/Tier-3---Day-Trips" class="internal">Tier 3 - Day Trips</a></li><li><a href="../01-Tiers/Tier-4---Big-Days-Out" class="internal">Tier 4 - Big Days Out</a></li><li><a href="../01-Tiers/Tier-5---Overnighters" class="internal">Tier 5 - Overnighters</a></li><li><a href="../02-Topics/Dog-Friendly-Everything" class="internal">Dog-Friendly Everything</a></li><li><a href="../02-Topics/Healthy-Eats-and-Cocktails" class="internal">Healthy Eats and Cocktails</a></li><li><a href="../03-Places/Castro-Street" class="internal">Castro Street</a></li><li><a href="../03-Places/Downtown-Sunnyvale" class="internal">Downtown Sunnyvale</a></li><li><a href="../03-Places/Santana-Row" class="internal">Santana Row</a></li><li><a href="../Sources-and-Links" class="internal">Sources and Links</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://roydsouza.github.io/">Roy Peter D'Souza</a></li></ul></footer></div></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module">function f(i,e){if(!i)return;function r(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function t(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}i?.addEventListener("click",r),window.addCleanup(()=>i?.removeEventListener("click",r)),document.addEventListener("keydown",t),window.addCleanup(()=>document.removeEventListener("keydown",t))}function y(i){for(;i.firstChild;)i.removeChild(i.firstChild)}var h=class{constructor(e,r){this.container=e;this.content=r;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),r=this.onMouseMove.bind(this),t=this.onMouseUp.bind(this),o=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",r),document.addEventListener("mouseup",t),window.addEventListener("resize",o),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",r),()=>document.removeEventListener("mouseup",t),()=>window.removeEventListener("resize",o))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let r=this.createButton("+",()=>this.zoom(.1)),t=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(t),e.appendChild(o),e.appendChild(r),this.container.appendChild(e)}createButton(e,r){let t=document.createElement("button");return t.textContent=e,t.className="mermaid-control-button",t.addEventListener("click",r),window.addCleanup(()=>t.removeEventListener("click",r)),t}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}zoom(e){let r=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),t=this.content.getBoundingClientRect(),o=t.width/2,n=t.height/2,c=r-this.scale;this.currentPan.x-=o*c,this.currentPan.y-=n*c,this.scale=r,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){this.scale=1;let e=this.content.querySelector("svg");this.currentPan={x:e.getBoundingClientRect().width/2,y:e.getBoundingClientRect().height/2},this.updateTransform()}},C=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],E;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;E||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let r=E.default,t=new WeakMap;for(let n of e)t.set(n,n.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let a=t.get(s);a&&(s.innerHTML=a)}let n=C.reduce((s,a)=>(s[a]=window.getComputedStyle(document.documentElement).getPropertyValue(a),s),{}),c=document.documentElement.getAttribute("saved-theme")==="dark";r.initialize({startOnLoad:!1,securityLevel:"loose",theme:c?"dark":"base",themeVariables:{fontFamily:n["--codeFont"],primaryColor:n["--light"],primaryTextColor:n["--darkgray"],primaryBorderColor:n["--tertiary"],lineColor:n["--darkgray"],secondaryColor:n["--secondary"],tertiaryColor:n["--tertiary"],clusterBkg:n["--light"],edgeLabelBackground:n["--highlight"]}}),await r.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let n=0;n<e.length;n++){let v=function(){let g=l.querySelector("#mermaid-space"),m=l.querySelector(".mermaid-content");if(!m)return;y(m);let w=c.querySelector("svg").cloneNode(!0);m.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new h(g,m)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},c=e[n],s=c.parentElement,a=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(a),L=a.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),f(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="../postscript.js" type="module"></script></html>
