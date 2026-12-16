@@ -1,20 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="SHOPPING: Santana Row to Hayes Valley (prices in US dollars, sorry)" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="SHOPPING: Santana Row to Hayes Valley" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
 <defs>
-<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0057ff"/><stop offset="0.6" stop-color="#1e90ff"/><stop offset="1" stop-color="#4fc3ff"/></linearGradient>
-<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00b4ff"/><stop offset="1" stop-color="#0077d9"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#0052e0"/>
+  <stop offset="0.55" stop-color="#1488ff"/>
+  <stop offset="1" stop-color="#5cd1ff"/>
+</linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#00b4ff"/>
+  <stop offset="1" stop-color="#0066cc"/>
+</linearGradient>
+<linearGradient id="hill" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#ffd15c"/>
+  <stop offset="1" stop-color="#e59e24"/>
+</linearGradient>
+<radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+  <stop offset="0" stop-color="#ffe57f" stop-opacity="0.7"/>
+  <stop offset="1" stop-color="#ffd23f" stop-opacity="0"/>
+</radialGradient>
 </defs>
 <rect width="1200" height="240" rx="18" fill="url(#sky)"/>
-<circle cx="1030" cy="70" r="46" fill="#ffd23f"/>
-<circle cx="1030" cy="70" r="62" fill="#ffd23f" opacity="0.25"/>
-<path d="M0 170 C 150 120, 300 180, 450 145 S 750 170, 900 130 S 1100 160, 1200 140 L 1200 240 L 0 240 Z" fill="#f2b134" opacity="0.9"/>
-<path d="M0 202 C 200 182, 400 218, 600 196 S 1000 214, 1200 194 L 1200 240 L 0 240 Z" fill="url(#sea)"/>
-<path d="M0 220 q 30 -10 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="3"/>
-<g fill="#0b2545" transform="translate(870,90)">
-<rect x="18" y="0" width="7" height="110" rx="3" transform="rotate(4 21 110)"/>
-<path d="M22 4 C -10 -8,-30 10,-40 22 C -15 6, 5 4, 22 8 Z M22 4 C 50 -10,70 6,82 18 C 58 4, 40 4, 22 8 Z M22 6 C 10 -30,-10 -36,-22 -38 C 0 -26, 12 -12, 22 8 Z M22 6 C 36 -28,56 -34,70 -34 C 48 -22, 34 -10, 22 8 Z"/>
+<circle cx="1095" cy="58" r="60" fill="url(#sunGlow)"/>
+<circle cx="1095" cy="58" r="34" fill="#ffd23f"/>
+<!-- Distant Painted Ladies / Hayes Valley gables -->
+<g fill="#0c3b75" opacity="0.55" transform="translate(760,92)">
+  <polygon points="0,80 0,24 22,4 44,24 44,80"/>
+  <polygon points="48,80 48,18 72,0 96,18 96,80"/>
+  <polygon points="100,80 100,26 122,8 144,26 144,80"/>
+</g>
+<path d="M0 176 C 240 142, 480 182, 720 156 S 1020 174, 1200 152 L 1200 240 L 0 240 Z" fill="url(#hill)" opacity="0.92"/>
+<rect x="0" y="198" width="1200" height="42" fill="#0d3b66" opacity="0.85"/>
+<g fill="#082442" transform="translate(1115,82) scale(0.92)">
+  <path d="M18 112 Q 21 55 17 6 L 23 6 Q 28 55 26 112 Z"/>
+  <path d="M20 7 C -10 -5, -28 10, -38 24 C -16 10, 4 7, 20 11 Z"/>
+  <path d="M20 7 C 48 -8, 68 8, 78 22 C 56 8, 38 7, 20 11 Z"/>
+  <path d="M20 8 C 6 -24, -14 -30, -28 -30 C -6 -20, 8 -8, 20 11 Z"/>
+  <path d="M20 8 C 34 -24, 54 -30, 68 -28 C 46 -18, 32 -6, 20 11 Z"/>
+</g>
+<!-- Boutique storefront awning & shopping bags -->
+<g transform="translate(885,112)">
+  <rect x="0" y="18" width="96" height="68" rx="4" fill="#fffbe6"/>
+  <path d="M-6 18 L 102 18 L 96 34 L 0 34 Z" fill="#ff5e5b"/>
+  <path d="M12 18 L 28 18 L 26 34 L 10 34 Z M44 18 L 60 18 L 58 34 L 42 34 Z M76 18 L 92 18 L 90 34 L 74 34 Z" fill="#ffffff"/>
+  <rect x="14" y="44" width="32" height="28" rx="3" fill="#4fc3ff"/>
+  <rect x="56" y="42" width="24" height="44" rx="3" fill="#ffd23f"/>
+  <!-- Shopping bags -->
+  <rect x="110" y="48" width="26" height="32" rx="3" fill="#ff8c42" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M117 48 C 117 38, 129 38, 129 48" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <rect x="142" y="54" width="22" height="26" rx="3" fill="#2ec4b6" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M148 54 C 148 45, 158 45, 158 54" fill="none" stroke="#ffffff" stroke-width="2"/>
+</g>
+<g transform="translate(822,150) scale(1.0)" fill="#0a2540">
+  <!-- body -->
+  <ellipse cx="18" cy="28" rx="14" ry="11"/>
+  <!-- chest -->
+  <ellipse cx="26" cy="22" rx="8" ry="10" transform="rotate(-12 26 22)"/>
+  <!-- head -->
+  <circle cx="31" cy="10" r="8"/>
+  <!-- snout -->
+  <ellipse cx="38" cy="11" rx="5" ry="3.5"/>
+  <!-- floppy ear -->
+  <ellipse cx="26" cy="11" rx="3.2" ry="6" transform="rotate(14 26 11)" fill="#06182b"/>
+  <!-- front legs -->
+  <rect x="24" y="29" width="4.5" height="13" rx="2"/>
+  <rect x="30" y="29" width="4.5" height="13" rx="2"/>
+  <!-- wagging tail -->
+  <path d="M5 25 Q -5 14 -2 6" fill="none" stroke="#0a2540" stroke-width="4" stroke-linecap="round"/>
+  <!-- collar -->
+  <path d="M23 17 Q 29 19 35 16" fill="none" stroke="#ff5e5b" stroke-width="2.6" stroke-linecap="round"/>
 </g>
 <rect x="36" y="34" width="8" height="130" rx="4" fill="#ffd23f"/>
 <text x="64" y="70" fill="#fffbe6" font-size="20" font-weight="800" letter-spacing="2">SHOPPING</text>
-<text x="64" y="122" fill="#ffffff" font-size="38" font-weight="800">Santana Row to Hayes Valley (prices in US dollars, sorry)</text>
-<text x="940" y="135" font-size="56">🛍️</text>
+<text x="64" y="122" fill="#ffffff" font-size="38" font-weight="800">Santana Row to Hayes Valley</text>
 </svg>
