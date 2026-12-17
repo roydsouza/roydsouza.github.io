@@ -6,65 +6,65 @@
       <description>Last 10 notes on Hash-Based Cryptography</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
-    <title>Sources</title>
-    <link>https://roydsouza.github.io/hash-cryptography/Sources</link>
-    <guid>https://roydsouza.github.io/hash-cryptography/Sources</guid>
-    <description><![CDATA[ 🌳 Hash-Based Cryptography › Sources 📚 Sources Every outside source this vault cites, with the number it carries on every page. ]]></description>
-    <pubDate>Thu, 17 Dec 2026 16:36:58 GMT</pubDate>
-  </item><item>
-    <title>SHRINCS and Blockchain Schemes</title>
-    <link>https://roydsouza.github.io/hash-cryptography/Schemes/SHRINCS-and-Blockchain-Schemes</link>
-    <guid>https://roydsouza.github.io/hash-cryptography/Schemes/SHRINCS-and-Blockchain-Schemes</guid>
-    <description><![CDATA[ 🌳 Hash-Based Cryptography › SHRINCS and Blockchain Schemes ⛓️ SHRINCS and the blockchain schemes Blockchains have unusual needs: every byte is stored forever by every node, signatures must be verified by thousands of machines, keys usually sign only a few times, and users restore wallets from a see... ]]></description>
-    <pubDate>Thu, 17 Dec 2026 16:36:58 GMT</pubDate>
-  </item><item>
-    <title>SLH-DSA (SPHINCS+)</title>
-    <link>https://roydsouza.github.io/hash-cryptography/Schemes/SLH-DSA-(SPHINCS+)</link>
-    <guid>https://roydsouza.github.io/hash-cryptography/Schemes/SLH-DSA-(SPHINCS+)</guid>
-    <description><![CDATA[ 🌳 Hash-Based Cryptography › SLH-DSA (SPHINCS+) 🌲 SLH-DSA (SPHINCS+) In one sentence A stateless hash-based signature: a giant hypertree of Merkle trees, with a few-time FORS key at every bottom leaf, chosen pseudo-randomly per message — standardised by NIST as FIPS 205 in August 2024.[1][2] Lineag... ]]></description>
-    <pubDate>Thu, 17 Dec 2026 16:36:58 GMT</pubDate>
-  </item><item>
     <title>Schemes</title>
     <link>https://roydsouza.github.io/hash-cryptography/Schemes/Schemes</link>
     <guid>https://roydsouza.github.io/hash-cryptography/Schemes/Schemes</guid>
-    <description><![CDATA[ 🌳 Hash-Based Cryptography › Schemes 🔐 Schemes SchemeKindStandardPublic keySignaturePageSLH-DSA-SHA2-128sstatelessFIPS 205[2]32 B7,856 BSLH-DSASLH-DSA-SHA2-128fstateless, fast signingFIPS 205[2]32 B17,088 BSLH-DSASLH-DSA-SHA2-256sstateless, category 5FIPS 205[2]64 B29,792 BSLH-DSAXMSS-SHA2_10_256st... ]]></description>
-    <pubDate>Thu, 17 Dec 2026 16:36:58 GMT</pubDate>
+    <description><![CDATA[ 🌲 Hash-Based Cryptography › Schemes 🔐 Schemes SchemeKindStandardPublic keySignaturePageSLH-DSA-SHA2-128sstatelessFIPS 205[2]32 B7,856 BSLH-DSASLH-DSA-SHA2-128fstateless, fast signingFIPS 205[2]32 B17,088 BSLH-DSASLH-DSA-SHA2-256sstateless, category 5FIPS 205[2]64 B29,792 BSLH-DSAXMSS-SHA2_10_256st... ]]></description>
+    <pubDate>Thu, 17 Dec 2026 16:41:03 GMT</pubDate>
   </item><item>
     <title>XMSS and LMS</title>
     <link>https://roydsouza.github.io/hash-cryptography/Schemes/XMSS-and-LMS</link>
     <guid>https://roydsouza.github.io/hash-cryptography/Schemes/XMSS-and-LMS</guid>
-    <description><![CDATA[ 🌳 Hash-Based Cryptography › XMSS and LMS 🔢 XMSS and LMS: the stateful standards Two independent lines of work became two RFCs, and NIST approved both (with their multi-tree versions) in SP 800-208 in October 2020.[3][4][5] XMSSLMSOriginBuchmann, Dahmen, Hülsing (2011)Leighton and Micali (1995)RFC8... ]]></description>
-    <pubDate>Thu, 17 Dec 2026 16:36:58 GMT</pubDate>
+    <description><![CDATA[ 🌲 Hash-Based Cryptography › XMSS and LMS 🔢 XMSS and LMS: the stateful standards Two independent lines of work became two RFCs, and NIST approved both (with their multi-tree versions) in SP 800-208 in October 2020.[3][4][5] XMSSLMSOriginBuchmann, Dahmen, Hülsing (2011)Leighton and Micali (1995)RFC8... ]]></description>
+    <pubDate>Thu, 17 Dec 2026 16:41:03 GMT</pubDate>
+  </item><item>
+    <title>Sources</title>
+    <link>https://roydsouza.github.io/hash-cryptography/Sources</link>
+    <guid>https://roydsouza.github.io/hash-cryptography/Sources</guid>
+    <description><![CDATA[ 🌲 Hash-Based Cryptography › Sources 📚 Sources Every outside source this vault cites, with the number it carries on every page. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 16:41:03 GMT</pubDate>
   </item><item>
     <title>People</title>
     <link>https://roydsouza.github.io/hash-cryptography/People/People</link>
     <guid>https://roydsouza.github.io/hash-cryptography/People/People</guid>
-    <description><![CDATA[ 🌳 Hash-Based Cryptography › People 🧑‍🔬 People Descriptions cover published work only. ]]></description>
-    <pubDate>Thu, 17 Dec 2026 16:36:58 GMT</pubDate>
+    <description><![CDATA[ 🌲 Hash-Based Cryptography › People 🧑‍🔬 People Descriptions cover published work only. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 16:41:03 GMT</pubDate>
   </item><item>
     <title>Watch List</title>
     <link>https://roydsouza.github.io/hash-cryptography/Progress/Watch-List</link>
     <guid>https://roydsouza.github.io/hash-cryptography/Progress/Watch-List</guid>
-    <description><![CDATA[ 🌳 Hash-Based Cryptography › Watch List 👀 Watch list ItemStatus (2026-12-17)What to watch forMerkle Tree Certificates🟡 Chrome support planned early 2027; IETF draft[23][24]first deployments; the draft becoming an RFCBitcoin: SHRINCS🟡 proposal and design discussion[13][14][20]a BIP number; review ... ]]></description>
-    <pubDate>Thu, 17 Dec 2026 16:36:58 GMT</pubDate>
+    <description><![CDATA[ 🌲 Hash-Based Cryptography › Watch List 👀 Watch list ItemStatus (2026-12-17)What to watch forMerkle Tree Certificates🟡 Chrome support planned early 2027; IETF draft[23][24]first deployments; the draft becoming an RFCBitcoin: SHRINCS🟡 proposal and design discussion[13][14][20]a BIP number; review ... ]]></description>
+    <pubDate>Thu, 17 Dec 2026 16:41:03 GMT</pubDate>
   </item><item>
     <title>Hash-Based Proofs and Certificates</title>
     <link>https://roydsouza.github.io/hash-cryptography/Schemes/Hash-Based-Proofs-and-Certificates</link>
     <guid>https://roydsouza.github.io/hash-cryptography/Schemes/Hash-Based-Proofs-and-Certificates</guid>
-    <description><![CDATA[ 🌳 Hash-Based Cryptography › Hash-Based Proofs and Certificates 🧾 Hash-based proofs and certificates Merkle trees do far more than signatures. ]]></description>
-    <pubDate>Thu, 17 Dec 2026 16:36:58 GMT</pubDate>
+    <description><![CDATA[ 🌲 Hash-Based Cryptography › Hash-Based Proofs and Certificates 🧾 Hash-based proofs and certificates Merkle trees do far more than signatures. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 16:41:03 GMT</pubDate>
   </item><item>
-    <title>Explorer Track</title>
-    <link>https://roydsouza.github.io/hash-cryptography/Learning/Explorer-Track</link>
-    <guid>https://roydsouza.github.io/hash-cryptography/Learning/Explorer-Track</guid>
-    <description><![CDATA[ 🌳 Hash-Based Cryptography › Explorer Track 🌱 Explorer track (1 week) DayDo this1Read Welcome and the dashboard’s family tree2Work through Signatures from a hash in five minutes with a pencil3Try an online SHA-256 calculator: change one letter of a sentence and watch the whole hash change4Read Merk... ]]></description>
-    <pubDate>Thu, 17 Dec 2026 16:36:58 GMT</pubDate>
+    <title>SHRINCS and Blockchain Schemes</title>
+    <link>https://roydsouza.github.io/hash-cryptography/Schemes/SHRINCS-and-Blockchain-Schemes</link>
+    <guid>https://roydsouza.github.io/hash-cryptography/Schemes/SHRINCS-and-Blockchain-Schemes</guid>
+    <description><![CDATA[ 🌲 Hash-Based Cryptography › SHRINCS and Blockchain Schemes ⛓️ SHRINCS and the blockchain schemes Blockchains have unusual needs: every byte is stored forever by every node, signatures must be verified by thousands of machines, keys usually sign only a few times, and users restore wallets from a see... ]]></description>
+    <pubDate>Thu, 17 Dec 2026 16:41:03 GMT</pubDate>
   </item><item>
-    <title>Learning Programs</title>
-    <link>https://roydsouza.github.io/hash-cryptography/Learning/Learning-Programs</link>
-    <guid>https://roydsouza.github.io/hash-cryptography/Learning/Learning-Programs</guid>
-    <description><![CDATA[ 🌳 Hash-Based Cryptography › Learning Programs 🎓 Learning programmes TrackForTimeYou’ll be able to…🌱 Explorerthe curious; school maths1 week, ~30 min a daysign with a pencil, and explain why hashes are quantum-safe🛠️ Practitionerprogrammers4 weeks, ~5 h a weekimplement Lamport, WOTS, a Merkle tre... ]]></description>
-    <pubDate>Thu, 17 Dec 2026 16:36:58 GMT</pubDate>
+    <title>SLH-DSA (SPHINCS+)</title>
+    <link>https://roydsouza.github.io/hash-cryptography/Schemes/SLH-DSA-(SPHINCS+)</link>
+    <guid>https://roydsouza.github.io/hash-cryptography/Schemes/SLH-DSA-(SPHINCS+)</guid>
+    <description><![CDATA[ 🌲 Hash-Based Cryptography › SLH-DSA (SPHINCS+) 🌲 SLH-DSA (SPHINCS+) In one sentence A stateless hash-based signature: a giant hypertree of Merkle trees, with a few-time FORS key at every bottom leaf, chosen pseudo-randomly per message — standardised by NIST as FIPS 205 in August 2024.[1][2] Lineag... ]]></description>
+    <pubDate>Thu, 17 Dec 2026 16:41:03 GMT</pubDate>
+  </item><item>
+    <title>Practitioner Track</title>
+    <link>https://roydsouza.github.io/hash-cryptography/Learning/Practitioner-Track</link>
+    <guid>https://roydsouza.github.io/hash-cryptography/Learning/Practitioner-Track</guid>
+    <description><![CDATA[ 🌲 Hash-Based Cryptography › Practitioner Track 🛠️ Practitioner track (4 weeks) Assumes you can program. Python’s hashlib is all you need. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 16:41:03 GMT</pubDate>
+  </item><item>
+    <title>Reading List</title>
+    <link>https://roydsouza.github.io/hash-cryptography/Learning/Reading-List</link>
+    <guid>https://roydsouza.github.io/hash-cryptography/Learning/Reading-List</guid>
+    <description><![CDATA[ 🌲 Hash-Based Cryptography › Reading List 📚 Reading list Start here Lamport’s four-page report[6] and Merkle’s paper[7] — both readable today. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 16:41:03 GMT</pubDate>
   </item>
     </channel>
   </rss>
