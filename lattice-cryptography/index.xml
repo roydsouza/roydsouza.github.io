@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Lattice-Based Cryptography</title>
+      <link>https://roydsouza.github.io/lattice-cryptography</link>
+      <description>Last 10 notes on Lattice-Based Cryptography</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Schemes</title>
+    <link>https://roydsouza.github.io/lattice-cryptography/Schemes/Schemes</link>
+    <guid>https://roydsouza.github.io/lattice-cryptography/Schemes/Schemes</guid>
+    <description><![CDATA[ 🔷 Lattice-Based Cryptography › Schemes 🔐 The schemes Two jobs matter most on the internet: agreeing a secret key with someone you’ve never met (a KEM, key-encapsulation mechanism) and signing things so others know they came from you. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 16:36:55 GMT</pubDate>
+  </item><item>
+    <title>Sources</title>
+    <link>https://roydsouza.github.io/lattice-cryptography/Sources</link>
+    <guid>https://roydsouza.github.io/lattice-cryptography/Sources</guid>
+    <description><![CDATA[ 🔷 Lattice-Based Cryptography › Sources 📚 Sources Every outside source this vault cites, with the number it carries on every page. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 16:36:55 GMT</pubDate>
+  </item><item>
+    <title>FrodoKEM and NTRU Prime</title>
+    <link>https://roydsouza.github.io/lattice-cryptography/Schemes/FrodoKEM-and-NTRU-Prime</link>
+    <guid>https://roydsouza.github.io/lattice-cryptography/Schemes/FrodoKEM-and-NTRU-Prime</guid>
+    <description><![CDATA[ 🔷 Lattice-Based Cryptography › FrodoKEM and NTRU Prime 🧊 FrodoKEM and NTRU Prime: the conservative alternatives Not everyone wants the extra algebra of rings and modules. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 16:36:55 GMT</pubDate>
+  </item><item>
+    <title>Fully Homomorphic Encryption</title>
+    <link>https://roydsouza.github.io/lattice-cryptography/Schemes/Fully-Homomorphic-Encryption</link>
+    <guid>https://roydsouza.github.io/lattice-cryptography/Schemes/Fully-Homomorphic-Encryption</guid>
+    <description><![CDATA[ 🔷 Lattice-Based Cryptography › Fully Homomorphic Encryption 🔮 Fully homomorphic encryption: computing on secrets The dream Send your data to a server encrypted. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 16:36:55 GMT</pubDate>
+  </item><item>
+    <title>ML-DSA (Dilithium)</title>
+    <link>https://roydsouza.github.io/lattice-cryptography/Schemes/ML-DSA-(Dilithium)</link>
+    <guid>https://roydsouza.github.io/lattice-cryptography/Schemes/ML-DSA-(Dilithium)</guid>
+    <description><![CDATA[ 🔷 Lattice-Based Cryptography › ML-DSA (Dilithium) ✍️ ML-DSA (CRYSTALS-Dilithium) Standard: FIPS 204, Module-Lattice-Based Digital Signature Standard, approved 13 August 2024.[1][3] Ancestor: CRYSTALS-Dilithium (Ducas, Kiltz, Lepoint, Lyubashevsky, Schwabe, Seiler, Stehlé). ]]></description>
+    <pubDate>Thu, 17 Dec 2026 16:36:55 GMT</pubDate>
+  </item><item>
+    <title>ML-KEM (Kyber)</title>
+    <link>https://roydsouza.github.io/lattice-cryptography/Schemes/ML-KEM-(Kyber)</link>
+    <guid>https://roydsouza.github.io/lattice-cryptography/Schemes/ML-KEM-(Kyber)</guid>
+    <description><![CDATA[ 🔷 Lattice-Based Cryptography › ML-KEM (Kyber) 🔑 ML-KEM (CRYSTALS-Kyber) Standard: FIPS 203, Module-Lattice-Based Key-Encapsulation Mechanism Standard, approved 13 August 2024.[1][2] Ancestor: CRYSTALS-Kyber, by Joppe Bos, Léo Ducas, Eike Kiltz, Tancrède Lepoint, Vadim Lyubashevsky, John Schanck, P... ]]></description>
+    <pubDate>Thu, 17 Dec 2026 16:36:55 GMT</pubDate>
+  </item><item>
+    <title>People</title>
+    <link>https://roydsouza.github.io/lattice-cryptography/People/People</link>
+    <guid>https://roydsouza.github.io/lattice-cryptography/People/People</guid>
+    <description><![CDATA[ 🔷 Lattice-Based Cryptography › People 🧑‍🔬 The people Public roles only, as recorded in the papers and standards. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 16:36:55 GMT</pubDate>
+  </item><item>
+    <title>Watch List</title>
+    <link>https://roydsouza.github.io/lattice-cryptography/Progress/Watch-List</link>
+    <guid>https://roydsouza.github.io/lattice-cryptography/Progress/Watch-List</guid>
+    <description><![CDATA[ 🔷 Lattice-Based Cryptography › Watch List 👀 Watch list What we’re waiting for. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 16:36:55 GMT</pubDate>
+  </item><item>
+    <title>Beyond the Standards</title>
+    <link>https://roydsouza.github.io/lattice-cryptography/Schemes/Beyond-the-Standards</link>
+    <guid>https://roydsouza.github.io/lattice-cryptography/Schemes/Beyond-the-Standards</guid>
+    <description><![CDATA[ 🔷 Lattice-Based Cryptography › Beyond the Standards 🚀 Beyond the standards Lattices do far more than keys and signatures. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 16:36:55 GMT</pubDate>
+  </item><item>
+    <title>FN-DSA (Falcon)</title>
+    <link>https://roydsouza.github.io/lattice-cryptography/Schemes/FN-DSA-(Falcon)</link>
+    <guid>https://roydsouza.github.io/lattice-cryptography/Schemes/FN-DSA-(Falcon)</guid>
+    <description><![CDATA[ 🔷 Lattice-Based Cryptography › FN-DSA (Falcon) 🦅 FN-DSA (Falcon) Status: selected by NIST on 5 July 2022; FIPS 206 (“FFT over NTRU-Lattice-Based Digital Signature Algorithm”) was described in 2025 as “basically written, awaiting approval”, but as of 10 December 2026 no draft had been published.[7]... ]]></description>
+    <pubDate>Thu, 17 Dec 2026 16:36:55 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>

@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><title>The 112 at a Glance</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Vijñāna Bhairava Tantra"/><meta property="og:title" content="The 112 at a Glance"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="The 112 at a Glance"/><meta name="twitter:description" content="🪔 Vijnana Bhairava Tantra › The 112 at a Glance 🗂️ The 112 at a glance Every practice verse on one page, with its theme and the first line of our rendering."/><meta property="og:description" content="🪔 Vijnana Bhairava Tantra › The 112 at a Glance 🗂️ The 112 at a glance Every practice verse on one page, with its theme and the first line of our rendering."/><meta property="og:image:alt" content="🪔 Vijnana Bhairava Tantra › The 112 at a Glance 🗂️ The 112 at a glance Every practice verse on one page, with its theme and the first line of our rendering."/><meta property="og:image" content="https://roydsouza.github.io/vijnana-bhairava/static/og-image.png"/><meta property="og:image:url" content="https://roydsouza.github.io/vijnana-bhairava/static/og-image.png"/><meta name="twitter:image" content="https://roydsouza.github.io/vijnana-bhairava/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="roydsouza.github.io/vijnana-bhairava"/><meta property="og:url" content="https://roydsouza.github.io/vijnana-bhairava/01-Start-Here/The-112-at-a-Glance"/><meta property="twitter:url" content="https://roydsouza.github.io/vijnana-bhairava/01-Start-Here/The-112-at-a-Glance"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="🪔 Vijnana Bhairava Tantra › The 112 at a Glance 🗂️ The 112 at a glance Every practice verse on one page, with its theme and the first line of our rendering."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" spa-preserve/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  padding: 2rem;
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}</style><script src="../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://roydsouza.github.io/vijnana-bhairava/index.xml"/></head><body data-slug="01-Start-Here/The-112-at-a-Glance"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">Vijñāna Bhairava Tantra</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-3" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../01-Start-Here/">01 Start Here</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>The 112 at a Glance</a></div></nav><h1 class="article-title">The 112 at a Glance</h1><p show-comma="true" class="content-meta"><time datetime="2026-12-17T16:36:59.894Z">Dec 17, 2026</time><span>11 min read</span></p><ul class="tags"><li><a href="../tags/vbt" class="internal tag-link">vbt</a></li><li><a href="../tags/tantra" class="internal tag-link">tantra</a></li></ul></div></div><article class="popover-hint"><p>🪔 <a href="../" class="internal alias" data-slug="index">Vijnana Bhairava Tantra</a> › <strong>The 112 at a Glance</strong></p>
+<h1 id="️-the-112-at-a-glance">🗂️ The 112 at a glance<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#️-the-112-at-a-glance" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<p>Every practice verse on one page, with its theme and the first line of our rendering. Click a verse number to go to it.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th style="text-align:left;">Verse</th><th style="text-align:left;">Theme</th><th style="text-align:left;">Begins</th></tr></thead><tbody><tr><td style="text-align:left;"><a href="../Dharanas/Breath#verse-24" class="internal alias" data-slug="Dharanas/Breath">24</a></td><td style="text-align:left;">Breath</td><td style="text-align:left;">The breath rises up and goes out; the life-breath comes down and in.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Breath#verse-25" class="internal alias" data-slug="Dharanas/Breath">25</a></td><td style="text-align:left;">Breath</td><td style="text-align:left;">When the breath, moving inside or outside, does not turn back at the two spaces — the inner one and the outer one — then, Bhairavī, the form of Bhairava shows itself through you.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Breath#verse-26" class="internal alias" data-slug="Dharanas/Breath">26</a></td><td style="text-align:left;">Breath</td><td style="text-align:left;">When the energy that is breath neither goes out nor comes in, but opens out in the middle, free of thought, one takes on the nature of Bhairava.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Breath#verse-27" class="internal alias" data-slug="Dharanas/Breath">27</a></td><td style="text-align:left;">Breath</td><td style="text-align:left;">Whether the breath is held, emptied or filled, at the end of it the energy called Peace shines as peace.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Energy#verse-28" class="internal alias" data-slug="Dharanas/Energy">28</a></td><td style="text-align:left;">Energy</td><td style="text-align:left;">Contemplate the energy rising from the root like a ray of light, growing subtler and subtler, until it fades away at the point twelve fingers above the head.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Energy#verse-29" class="internal alias" data-slug="Dharanas/Energy">29</a></td><td style="text-align:left;">Energy</td><td style="text-align:left;">Contemplate it rising like lightning, from centre to centre, step by step, up to three fists above the head.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Energy#verse-30" class="internal alias" data-slug="Dharanas/Energy">30</a></td><td style="text-align:left;">Energy</td><td style="text-align:left;">The twelve stations, each rightly pierced by one of twelve letters:</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Energy#verse-31" class="internal alias" data-slug="Dharanas/Energy">31</a></td><td style="text-align:left;">Energy</td><td style="text-align:left;">Filling the body with that energy quickly up to the crown, crossing the bridge of the brows, make the mind free of thought.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Light-and-Gaze#verse-32" class="internal alias" data-slug="Dharanas/Light-and-Gaze">32</a></td><td style="text-align:left;">Light and Gaze</td><td style="text-align:left;">Meditate on the five voids as the many-coloured circles of a peacock’s feather; one enters the heart, the void beyond which there is nothing.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Light-and-Gaze#verse-33" class="internal alias" data-slug="Dharanas/Light-and-Gaze">33</a></td><td style="text-align:left;">Light and Gaze</td><td style="text-align:left;">In the same way, wherever contemplation settles — on empty space, on a wall, on a worthy person — it melts into itself and grants its gift.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Energy#verse-34" class="internal alias" data-slug="Dharanas/Energy">34</a></td><td style="text-align:left;">Energy</td><td style="text-align:left;">Placing the mind inside the skull, sitting with eyes closed, through the mind’s growing steadiness one gradually perceives the highest goal.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Energy#verse-35" class="internal alias" data-slug="Dharanas/Energy">35</a></td><td style="text-align:left;">Energy</td><td style="text-align:left;">The central channel stands in the middle, fine as a fibre of lotus stalk.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Light-and-Gaze#verse-36" class="internal alias" data-slug="Dharanas/Light-and-Gaze">36</a></td><td style="text-align:left;">Light and Gaze</td><td style="text-align:left;">Closing the doors of the senses with the hands, pressing at the brow, a point of light appears; as it slowly fades, in its midst is the supreme state.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Light-and-Gaze#verse-37" class="internal alias" data-slug="Dharanas/Light-and-Gaze">37</a></td><td style="text-align:left;">Light and Gaze</td><td style="text-align:left;">Meditate on the bindu, a tiny flame-like mark born of the stirring of inner light, at the crown or in the heart.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Sound#verse-38" class="internal alias" data-slug="Dharanas/Sound">38</a></td><td style="text-align:left;">Sound</td><td style="text-align:left;">Immersed in the sound that is Brahman — the unstruck sound in the hollow of the ear, unbroken, rushing like a river — one reaches the supreme Brahman.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Sound#verse-39" class="internal alias" data-slug="Dharanas/Sound">39</a></td><td style="text-align:left;">Sound</td><td style="text-align:left;">Sounding Om and other sacred syllables, contemplate the void at the end of the long-drawn tone.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Sound#verse-40" class="internal alias" data-slug="Dharanas/Sound">40</a></td><td style="text-align:left;">Sound</td><td style="text-align:left;">Whatever letter one sounds, contemplate its beginning and its end.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Sound#verse-41" class="internal alias" data-slug="Dharanas/Sound">41</a></td><td style="text-align:left;">Sound</td><td style="text-align:left;">Listening with undivided mind to long sounds — of stringed and other instruments — as they fade in turn, at the very end one takes the body of supreme space.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Sound#verse-42" class="internal alias" data-slug="Dharanas/Sound">42</a></td><td style="text-align:left;">Sound</td><td style="text-align:left;">Sounding a seed-mantra syllable by syllable, through its gross letters into the half-moon, the dot and the resonance at its end:</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Space#verse-43" class="internal alias" data-slug="Dharanas/Space">43</a></td><td style="text-align:left;">Space</td><td style="text-align:left;">Contemplate space in every direction at once, within your own body.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Space#verse-44" class="internal alias" data-slug="Dharanas/Space">44</a></td><td style="text-align:left;">Space</td><td style="text-align:left;">Whoever contemplates, at the same moment, the void behind and the void at the root becomes void-minded, through an energy that does not depend on the body.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Space#verse-45" class="internal alias" data-slug="Dharanas/Space">45</a></td><td style="text-align:left;">Space</td><td style="text-align:left;">Contemplate steadily, all at once, the void behind, the void at the root and the void in the heart.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Space#verse-46" class="internal alias" data-slug="Dharanas/Space">46</a></td><td style="text-align:left;">Space</td><td style="text-align:left;">For a single moment, contemplate your body as empty.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Body#verse-47" class="internal alias" data-slug="Dharanas/Body">47</a></td><td style="text-align:left;">Body</td><td style="text-align:left;">O doe-eyed one, contemplate all the substance of the body as pervaded by space.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Body#verse-48" class="internal alias" data-slug="Dharanas/Body">48</a></td><td style="text-align:left;">Body</td><td style="text-align:left;">Contemplate the skin of the body as a wall, with nothing at all inside.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Body#verse-49" class="internal alias" data-slug="Dharanas/Body">49</a></td><td style="text-align:left;">Body</td><td style="text-align:left;">Senses dissolved into the space of the heart, settled within the closed lotus of the heart, mind on nothing else — O blessed one, one finds the supreme blessing.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Energy#verse-50" class="internal alias" data-slug="Dharanas/Energy">50</a></td><td style="text-align:left;">Energy</td><td style="text-align:left;">When the mind dissolves from the whole body into the point twelve fingers beyond, for one of firm understanding the goal of reality appears, firmly.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Energy#verse-51" class="internal alias" data-slug="Dharanas/Energy">51</a></td><td style="text-align:left;">Energy</td><td style="text-align:left;">However and wherever, cast the mind into the point twelve fingers beyond.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Body#verse-52" class="internal alias" data-slug="Dharanas/Body">52</a></td><td style="text-align:left;">Body</td><td style="text-align:left;">Imagine your own body burned by the fire of time rising from the foot.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Body#verse-53" class="internal alias" data-slug="Dharanas/Body">53</a></td><td style="text-align:left;">Body</td><td style="text-align:left;">In just the same way, imagine the whole world burned up.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Body#verse-54" class="internal alias" data-slug="Dharanas/Body">54</a></td><td style="text-align:left;">Body</td><td style="text-align:left;">Meditate on the constituents of your body, or of the world, from subtle to subtler, dissolving into their source.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Energy#verse-55" class="internal alias" data-slug="Dharanas/Energy">55</a></td><td style="text-align:left;">Energy</td><td style="text-align:left;">Meditate on the breath-energy, first coarse and then faint, at the point twelve fingers beyond; then, entering the heart and meditating there, one is freed and finds freedom.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Body#verse-56" class="internal alias" data-slug="Dharanas/Body">56</a></td><td style="text-align:left;">Body</td><td style="text-align:left;">Contemplate the whole universe in stages — the paths of the worlds and the rest — gross, subtle and supreme, until at the end the mind dissolves.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Body#verse-57" class="internal alias" data-slug="Dharanas/Body">57</a></td><td style="text-align:left;">Body</td><td style="text-align:left;">Meditating on Śiva’s reality on every side, at the farthest edges of this entire universe, by way of its paths:</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Space#verse-58" class="internal alias" data-slug="Dharanas/Space">58</a></td><td style="text-align:left;">Space</td><td style="text-align:left;">O great Goddess, contemplate this whole universe as empty.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Space#verse-59" class="internal alias" data-slug="Dharanas/Space">59</a></td><td style="text-align:left;">Space</td><td style="text-align:left;">Cast your gaze into a pot or other vessel, leaving aside its walls.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Space#verse-60" class="internal alias" data-slug="Dharanas/Space">60</a></td><td style="text-align:left;">Space</td><td style="text-align:left;">Cast your gaze over a place without trees, hills or walls.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Mind#verse-61" class="internal alias" data-slug="Dharanas/Mind">61</a></td><td style="text-align:left;">Mind</td><td style="text-align:left;">Knowing two things, rest in the middle between them.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Mind#verse-62" class="internal alias" data-slug="Dharanas/Mind">62</a></td><td style="text-align:left;">Mind</td><td style="text-align:left;">When the mind has let go of one thing and is held back from moving to another, then, through the middle between them, contemplation blossoms.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Body#verse-63" class="internal alias" data-slug="Dharanas/Body">63</a></td><td style="text-align:left;">Body</td><td style="text-align:left;">Contemplate your whole body, or the whole world, as made of consciousness, all at once, with a thought-free mind:</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Breath#verse-64" class="internal alias" data-slug="Dharanas/Breath">64</a></td><td style="text-align:left;">Breath</td><td style="text-align:left;">From the meeting of the two breaths, inside or outside, the yogi at the end becomes a vessel for the rising of the knowledge of sameness.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Energy#verse-65" class="internal alias" data-slug="Dharanas/Energy">65</a></td><td style="text-align:left;">Energy</td><td style="text-align:left;">Remember the whole world, or your own body, as filled with your own bliss.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Senses-and-Delight#verse-66" class="internal alias" data-slug="Dharanas/Senses-and-Delight">66</a></td><td style="text-align:left;">Senses and Delight</td><td style="text-align:left;">O doe-eyed one, through the practice of tickling, great joy rises at once, and through it reality shines.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Breath#verse-67" class="internal alias" data-slug="Dharanas/Breath">67</a></td><td style="text-align:left;">Breath</td><td style="text-align:left;">Closing all the streams of the senses, as the breath-energy rises slowly upward, at the moment one feels as if ants were crawling, supreme happiness spreads.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Senses-and-Delight#verse-68" class="internal alias" data-slug="Dharanas/Senses-and-Delight">68</a></td><td style="text-align:left;">Senses and Delight</td><td style="text-align:left;">Cast the joyful mind into the middle between fire and poison — the tradition reads these as the rising and the end of arousal — or, alone, filled with breath:</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Senses-and-Delight#verse-69" class="internal alias" data-slug="Dharanas/Senses-and-Delight">69</a></td><td style="text-align:left;">Senses and Delight</td><td style="text-align:left;">The joy at the culmination of union, when energy fully enters energy — that joy is the joy of Brahman, and it is called one’s own.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Senses-and-Delight#verse-70" class="internal alias" data-slug="Dharanas/Senses-and-Delight">70</a></td><td style="text-align:left;">Senses and Delight</td><td style="text-align:left;">Even without a partner, O Queen of the gods, from the vivid memory of love’s pleasure — kissing, embracing, caressing — a flood of bliss arises.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Senses-and-Delight#verse-71" class="internal alias" data-slug="Dharanas/Senses-and-Delight">71</a></td><td style="text-align:left;">Senses and Delight</td><td style="text-align:left;">When great joy arrives, or on seeing a dear friend after a long time, meditate on the joy that has arisen.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Senses-and-Delight#verse-72" class="internal alias" data-slug="Dharanas/Senses-and-Delight">72</a></td><td style="text-align:left;">Senses and Delight</td><td style="text-align:left;">From the delight of the taste of food and drink, and the pleasure it spreads, contemplate the state of fullness.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Senses-and-Delight#verse-73" class="internal alias" data-slug="Dharanas/Senses-and-Delight">73</a></td><td style="text-align:left;">Senses and Delight</td><td style="text-align:left;">For the yogi who becomes one with the incomparable joy of music and other pleasures of the senses, the mind, absorbed, rises into that very thing.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Senses-and-Delight#verse-74" class="internal alias" data-slug="Dharanas/Senses-and-Delight">74</a></td><td style="text-align:left;">Senses and Delight</td><td style="text-align:left;">Wherever the mind finds satisfaction, hold it right there.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Senses-and-Delight#verse-75" class="internal alias" data-slug="Dharanas/Senses-and-Delight">75</a></td><td style="text-align:left;">Senses and Delight</td><td style="text-align:left;">When sleep has not yet come and the outer world has faded, that state, reached by the mind, is where the supreme Goddess shines.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Light-and-Gaze#verse-76" class="internal alias" data-slug="Dharanas/Light-and-Gaze">76</a></td><td style="text-align:left;">Light and Gaze</td><td style="text-align:left;">Where space is dappled by the light of the sun, a lamp and so on, fix the gaze right there:</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Light-and-Gaze#verse-77" class="internal alias" data-slug="Dharanas/Light-and-Gaze">77</a></td><td style="text-align:left;">Light and Gaze</td><td style="text-align:left;">Through the gestures called Karaṅkiṇī, Krodhanā, Bhairavī, Lelihānā and Khecarī, at the moment of seeing, attainment of the supreme shines.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Posture-and-Movement#verse-78" class="internal alias" data-slug="Dharanas/Posture-and-Movement">78</a></td><td style="text-align:left;">Posture and Movement</td><td style="text-align:left;">On a soft seat, resting on one buttock, with hands and feet unsupported — in that very state the mind becomes supreme and full.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Posture-and-Movement#verse-79" class="internal alias" data-slug="Dharanas/Posture-and-Movement">79</a></td><td style="text-align:left;">Posture and Movement</td><td style="text-align:left;">Sitting well on a seat, with the arms curved in a half circle, placing the mind in the space of the armpits, one reaches calm through absorption in it.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Light-and-Gaze#verse-80" class="internal alias" data-slug="Dharanas/Light-and-Gaze">80</a></td><td style="text-align:left;">Light and Gaze</td><td style="text-align:left;">Letting a still gaze fall on some solid object, and quickly making the mind supportless, one reaches Śiva.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Posture-and-Movement#verse-81" class="internal alias" data-slug="Dharanas/Posture-and-Movement">81</a></td><td style="text-align:left;">Posture and Movement</td><td style="text-align:left;">With the mouth wide open and the tongue in the middle, placing awareness in the middle and silently sounding ‘ha’, one dissolves into peace.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Posture-and-Movement#verse-82" class="internal alias" data-slug="Dharanas/Posture-and-Movement">82</a></td><td style="text-align:left;">Posture and Movement</td><td style="text-align:left;">Sitting or lying on a bed, contemplate your body as without support.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Posture-and-Movement#verse-83" class="internal alias" data-slug="Dharanas/Posture-and-Movement">83</a></td><td style="text-align:left;">Posture and Movement</td><td style="text-align:left;">Seated on a moving seat, or slowly rocking the body, when the mind grows peaceful, O Goddess, one reaches the divine flow.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Light-and-Gaze#verse-84" class="internal alias" data-slug="Dharanas/Light-and-Gaze">84</a></td><td style="text-align:left;">Light and Gaze</td><td style="text-align:left;">Gazing at a clear sky with unbroken attention, the self held still, at that very moment, O Goddess, one takes on Bhairava’s form.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Space#verse-85" class="internal alias" data-slug="Dharanas/Space">85</a></td><td style="text-align:left;">Space</td><td style="text-align:left;">Contemplate the whole of space as dissolved in the head, as Bhairava.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Light-and-Gaze#verse-86" class="internal alias" data-slug="Dharanas/Light-and-Gaze">86</a></td><td style="text-align:left;">Light and Gaze</td><td style="text-align:left;">What is known in part brings division; outer light gives way again to darkness.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Light-and-Gaze#verse-87" class="internal alias" data-slug="Dharanas/Light-and-Gaze">87</a></td><td style="text-align:left;">Light and Gaze</td><td style="text-align:left;">In just the same way, on a dark night of the waning moon, contemplating darkness for a long time as Bhairava’s form, one takes on that form.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Light-and-Gaze#verse-88" class="internal alias" data-slug="Dharanas/Light-and-Gaze">88</a></td><td style="text-align:left;">Light and Gaze</td><td style="text-align:left;">In the same way, first closing the eyes and seeing the darkness before you, then opening them and contemplating Bhairava’s form, one becomes one with it.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Senses-and-Delight#verse-89" class="internal alias" data-slug="Dharanas/Senses-and-Delight">89</a></td><td style="text-align:left;">Senses and Delight</td><td style="text-align:left;">When any sense is blocked — by an obstacle or by holding it back — one enters the void that has no second, and the self shines right there.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Sound#verse-90" class="internal alias" data-slug="Dharanas/Sound">90</a></td><td style="text-align:left;">Sound</td><td style="text-align:left;">Sounding ‘a’ with neither dot nor breath at its end, O Goddess, a great flood of knowledge rises suddenly:</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Sound#verse-91" class="internal alias" data-slug="Dharanas/Sound">91</a></td><td style="text-align:left;">Sound</td><td style="text-align:left;">Place awareness at the end of a syllable ending in breath (‘aḥ’).</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Space#verse-92" class="internal alias" data-slug="Dharanas/Space">92</a></td><td style="text-align:left;">Space</td><td style="text-align:left;">Meditate on your self as space, unbounded by any direction.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Body#verse-93" class="internal alias" data-slug="Dharanas/Body">93</a></td><td style="text-align:left;">Body</td><td style="text-align:left;">Pricking some part of the body with a sharp needle or the like, and joining awareness right there:</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Mind#verse-94" class="internal alias" data-slug="Dharanas/Mind">94</a></td><td style="text-align:left;">Mind</td><td style="text-align:left;">Contemplate:</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Mind#verse-95" class="internal alias" data-slug="Dharanas/Mind">95</a></td><td style="text-align:left;">Mind</td><td style="text-align:left;">’Illusion is what bewilders; limitation is what divides’ — contemplating the nature of reality’s constituents in this way, one is no longer separate.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Mind#verse-96" class="internal alias" data-slug="Dharanas/Mind">96</a></td><td style="text-align:left;">Mind</td><td style="text-align:left;">Seeing a desire suddenly arise, bring it to rest.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Mind#verse-97" class="internal alias" data-slug="Dharanas/Mind">97</a></td><td style="text-align:left;">Mind</td><td style="text-align:left;">’When my desire or my knowing had not yet arisen, who was I then?’ In truth I am that.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Mind#verse-98" class="internal alias" data-slug="Dharanas/Mind">98</a></td><td style="text-align:left;">Mind</td><td style="text-align:left;">When a desire or a knowing arises, place the mind right there, taking it as the Self, with no other thought:</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Mind#verse-99" class="internal alias" data-slug="Dharanas/Mind">99</a></td><td style="text-align:left;">Mind</td><td style="text-align:left;">Knowledge that has no cause and no basis is illusory; in truth it belongs to no one.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Wisdom#verse-100" class="internal alias" data-slug="Dharanas/Wisdom">100</a></td><td style="text-align:left;">Wisdom</td><td style="text-align:left;">Consciousness is the same in every body; there is no difference anywhere.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Mind#verse-101" class="internal alias" data-slug="Dharanas/Mind">101</a></td><td style="text-align:left;">Mind</td><td style="text-align:left;">When desire, anger, greed, delusion, pride or envy comes into view, make the mind utterly still:</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Wisdom#verse-102" class="internal alias" data-slug="Dharanas/Wisdom">102</a></td><td style="text-align:left;">Wisdom</td><td style="text-align:left;">Contemplating the whole world as a magic show, or as a painting, or as whirling — happiness arises for one who sees everything so.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Mind#verse-103" class="internal alias" data-slug="Dharanas/Mind">103</a></td><td style="text-align:left;">Mind</td><td style="text-align:left;">Don’t fix the mind on pain, or cast it toward pleasure.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Body#verse-104" class="internal alias" data-slug="Dharanas/Body">104</a></td><td style="text-align:left;">Body</td><td style="text-align:left;">Letting go of being located in your own body, contemplate ‘I am everywhere’.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Wisdom#verse-105" class="internal alias" data-slug="Dharanas/Wisdom">105</a></td><td style="text-align:left;">Wisdom</td><td style="text-align:left;">Knowing a pot, desire and the rest — these don’t arise in me alone; they are everywhere.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Wisdom#verse-106" class="internal alias" data-slug="Dharanas/Wisdom">106</a></td><td style="text-align:left;">Wisdom</td><td style="text-align:left;">Awareness of subject and object is common to every embodied being.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Body#verse-107" class="internal alias" data-slug="Dharanas/Body">107</a></td><td style="text-align:left;">Body</td><td style="text-align:left;">Feel awareness in another’s body as in your own.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Mind#verse-108" class="internal alias" data-slug="Dharanas/Mind">108</a></td><td style="text-align:left;">Mind</td><td style="text-align:left;">Making the mind supportless, don’t entertain thoughts.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Wisdom#verse-109" class="internal alias" data-slug="Dharanas/Wisdom">109</a></td><td style="text-align:left;">Wisdom</td><td style="text-align:left;">’The supreme Lord is all-knowing, all-doing, all-pervading.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Wisdom#verse-110" class="internal alias" data-slug="Dharanas/Wisdom">110</a></td><td style="text-align:left;">Wisdom</td><td style="text-align:left;">Like waves on water, flickers of a flame, rays of the sun:</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Posture-and-Movement#verse-111" class="internal alias" data-slug="Dharanas/Posture-and-Movement">111</a></td><td style="text-align:left;">Posture and Movement</td><td style="text-align:left;">Whirling the body round and round, then suddenly falling to the ground:</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Energy#verse-112" class="internal alias" data-slug="Dharanas/Energy">112</a></td><td style="text-align:left;">Energy</td><td style="text-align:left;">At the body’s supports — or when strength gives out, or understanding fails, or the mind dissolves — at the end of the surge when energy takes hold, Bhairava’s form.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Light-and-Gaze#verse-113" class="internal alias" data-slug="Dharanas/Light-and-Gaze">113</a></td><td style="text-align:left;">Light and Gaze</td><td style="text-align:left;">Listen, Goddess:</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Sound#verse-114" class="internal alias" data-slug="Dharanas/Sound">114</a></td><td style="text-align:left;">Sound</td><td style="text-align:left;">Closing the ears, and likewise the lower opening, meditating on what has neither vowel nor consonant, one enters the eternal Brahman.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Light-and-Gaze#verse-115" class="internal alias" data-slug="Dharanas/Light-and-Gaze">115</a></td><td style="text-align:left;">Light and Gaze</td><td style="text-align:left;">Standing at the edge of a well or a great chasm and gazing down, the thought-free mind dissolves at once, clearly.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Mind#verse-116" class="internal alias" data-slug="Dharanas/Mind">116</a></td><td style="text-align:left;">Mind</td><td style="text-align:left;">Wherever the mind goes, outside or inside, Śiva’s state is there.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Wisdom#verse-117" class="internal alias" data-slug="Dharanas/Wisdom">117</a></td><td style="text-align:left;">Wisdom</td><td style="text-align:left;">Wherever, through any channel of the senses, the consciousness of the all-pervading appears — since it is only that, dissolving into awareness brings fullness.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Senses-and-Delight#verse-118" class="internal alias" data-slug="Dharanas/Senses-and-Delight">118</a></td><td style="text-align:left;">Senses and Delight</td><td style="text-align:left;">At the start and end of a sneeze, in fear, in grief, in a sigh of dismay, in flight from battle, in keen curiosity, at the start and end of hunger:</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Mind#verse-119" class="internal alias" data-slug="Dharanas/Mind">119</a></td><td style="text-align:left;">Mind</td><td style="text-align:left;">As things are remembered, or a place is seen, let the mind go.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Light-and-Gaze#verse-120" class="internal alias" data-slug="Dharanas/Light-and-Gaze">120</a></td><td style="text-align:left;">Light and Gaze</td><td style="text-align:left;">Placing the gaze on some object, slowly withdraw it; that knowing, with the mind, O Goddess, becomes a dwelling place of the void.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Wisdom#verse-121" class="internal alias" data-slug="Dharanas/Wisdom">121</a></td><td style="text-align:left;">Wisdom</td><td style="text-align:left;">The understanding that arises in one free of attachment, from an overflowing of devotion — that is Śaṅkara’s energy forever.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Space#verse-122" class="internal alias" data-slug="Dharanas/Space">122</a></td><td style="text-align:left;">Space</td><td style="text-align:left;">When one thing is being perceived, there is emptiness in all the others.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Wisdom#verse-123" class="internal alias" data-slug="Dharanas/Wisdom">123</a></td><td style="text-align:left;">Wisdom</td><td style="text-align:left;">The purity the half-informed prize is no purity in the sight of Śambhu.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Wisdom#verse-124" class="internal alias" data-slug="Dharanas/Wisdom">124</a></td><td style="text-align:left;">Wisdom</td><td style="text-align:left;">Bhairava’s being is everywhere, even in ordinary things, and there is nothing beyond it.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Wisdom#verse-125" class="internal alias" data-slug="Dharanas/Wisdom">125</a></td><td style="text-align:left;">Wisdom</td><td style="text-align:left;">Equal to enemy and friend, equal in honour and dishonour, knowing that Brahman is complete, one is happy.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Mind#verse-126" class="internal alias" data-slug="Dharanas/Mind">126</a></td><td style="text-align:left;">Mind</td><td style="text-align:left;">Cultivate neither hatred nor attachment anywhere.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Space#verse-127" class="internal alias" data-slug="Dharanas/Space">127</a></td><td style="text-align:left;">Space</td><td style="text-align:left;">Whatever cannot be known, cannot be grasped, is empty, goes beyond being — contemplate all of it as Bhairava.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Space#verse-128" class="internal alias" data-slug="Dharanas/Space">128</a></td><td style="text-align:left;">Space</td><td style="text-align:left;">Placing the mind in outer space — eternal, supportless, empty, pervading, beyond all reckoning — one enters what is beyond space.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Mind#verse-129" class="internal alias" data-slug="Dharanas/Mind">129</a></td><td style="text-align:left;">Mind</td><td style="text-align:left;">Wherever the mind goes, let go of that very thing at that very moment.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Sound#verse-130" class="internal alias" data-slug="Dharanas/Sound">130</a></td><td style="text-align:left;">Sound</td><td style="text-align:left;">’Bhairava’ — the one who by awe makes all things resound, the giver of all, pervading everything:</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Mind#verse-131" class="internal alias" data-slug="Dharanas/Mind">131</a></td><td style="text-align:left;">Mind</td><td style="text-align:left;">Through the habit of thinking ‘I’, ‘mine’, ‘this’, the mind is pushed by that very meditation into the supportless, and one becomes calm.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Sound#verse-132" class="internal alias" data-slug="Dharanas/Sound">132</a></td><td style="text-align:left;">Sound</td><td style="text-align:left;">Meditating moment by moment on the words ‘eternal, all-pervading, supportless, everywhere, lord of all’, one is fulfilled according to their meaning.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Wisdom#verse-133" class="internal alias" data-slug="Dharanas/Wisdom">133</a></td><td style="text-align:left;">Wisdom</td><td style="text-align:left;">This whole world stands unreal, like a magic show.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Wisdom#verse-134" class="internal alias" data-slug="Dharanas/Wisdom">134</a></td><td style="text-align:left;">Wisdom</td><td style="text-align:left;">For the changeless Self, where is knowing, and where is doing?</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Wisdom#verse-135" class="internal alias" data-slug="Dharanas/Wisdom">135</a></td><td style="text-align:left;">Wisdom</td><td style="text-align:left;">I have no bondage and no liberation:</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Senses-and-Delight#verse-136" class="internal alias" data-slug="Dharanas/Senses-and-Delight">136</a></td><td style="text-align:left;">Senses and Delight</td><td style="text-align:left;">All contact with pleasure, pain and the rest comes through the doors of the senses.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Wisdom#verse-137" class="internal alias" data-slug="Dharanas/Wisdom">137</a></td><td style="text-align:left;">Wisdom</td><td style="text-align:left;">Knowing reveals everything, and the Self is what reveals all.</td></tr><tr><td style="text-align:left;"><a href="../Dharanas/Wisdom#verse-138" class="internal alias" data-slug="Dharanas/Wisdom">138</a></td><td style="text-align:left;">Wisdom</td><td style="text-align:left;">Mind, awareness, energy and self:</td></tr></tbody></table></div></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="../" class="internal">Vijñāna Bhairava Tantra</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://roydsouza.github.io/">Roy Peter D'Souza</a></li></ul></footer></div></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module">function f(i,e){if(!i)return;function r(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function t(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}i?.addEventListener("click",r),window.addCleanup(()=>i?.removeEventListener("click",r)),document.addEventListener("keydown",t),window.addCleanup(()=>document.removeEventListener("keydown",t))}function y(i){for(;i.firstChild;)i.removeChild(i.firstChild)}var h=class{constructor(e,r){this.container=e;this.content=r;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),r=this.onMouseMove.bind(this),t=this.onMouseUp.bind(this),o=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",r),document.addEventListener("mouseup",t),window.addEventListener("resize",o),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",r),()=>document.removeEventListener("mouseup",t),()=>window.removeEventListener("resize",o))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let r=this.createButton("+",()=>this.zoom(.1)),t=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(t),e.appendChild(o),e.appendChild(r),this.container.appendChild(e)}createButton(e,r){let t=document.createElement("button");return t.textContent=e,t.className="mermaid-control-button",t.addEventListener("click",r),window.addCleanup(()=>t.removeEventListener("click",r)),t}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}zoom(e){let r=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),t=this.content.getBoundingClientRect(),o=t.width/2,n=t.height/2,c=r-this.scale;this.currentPan.x-=o*c,this.currentPan.y-=n*c,this.scale=r,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){this.scale=1;let e=this.content.querySelector("svg");this.currentPan={x:e.getBoundingClientRect().width/2,y:e.getBoundingClientRect().height/2},this.updateTransform()}},C=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],E;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;E||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let r=E.default,t=new WeakMap;for(let n of e)t.set(n,n.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let a=t.get(s);a&&(s.innerHTML=a)}let n=C.reduce((s,a)=>(s[a]=window.getComputedStyle(document.documentElement).getPropertyValue(a),s),{}),c=document.documentElement.getAttribute("saved-theme")==="dark";r.initialize({startOnLoad:!1,securityLevel:"loose",theme:c?"dark":"base",themeVariables:{fontFamily:n["--codeFont"],primaryColor:n["--light"],primaryTextColor:n["--darkgray"],primaryBorderColor:n["--tertiary"],lineColor:n["--darkgray"],secondaryColor:n["--secondary"],tertiaryColor:n["--tertiary"],clusterBkg:n["--light"],edgeLabelBackground:n["--highlight"]}}),await r.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let n=0;n<e.length;n++){let v=function(){let g=l.querySelector("#mermaid-space"),m=l.querySelector(".mermaid-content");if(!m)return;y(m);let w=c.querySelector("svg").cloneNode(!0);m.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new h(g,m)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},c=e[n],s=c.parentElement,a=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(a),L=a.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),f(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="../postscript.js" type="module"></script></html>
