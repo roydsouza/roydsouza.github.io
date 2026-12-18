@@ -6,65 +6,65 @@
       <description>Last 10 notes on Bitcoin</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
-    <title>People</title>
-    <link>https://roydsouza.github.io/bitcoin/People/People</link>
-    <guid>https://roydsouza.github.io/bitcoin/People/People</guid>
-    <description><![CDATA[ ₿ Bitcoin › People 🧑‍🚀 Who is doing the work Public roles only, as named in the sources. ]]></description>
-    <pubDate>Mon, 14 Dec 2026 20:15:19 GMT</pubDate>
-  </item><item>
-    <title>Progress Tracker</title>
-    <link>https://roydsouza.github.io/bitcoin/Progress/Progress-Tracker</link>
-    <guid>https://roydsouza.github.io/bitcoin/Progress/Progress-Tracker</guid>
-    <description><![CDATA[ ₿ Bitcoin › Progress Tracker 📈 Progress tracker What has actually happened, newest first. ]]></description>
-    <pubDate>Mon, 14 Dec 2026 20:15:19 GMT</pubDate>
-  </item><item>
     <title>Proposals</title>
     <link>https://roydsouza.github.io/bitcoin/Proposals/Proposals</link>
     <guid>https://roydsouza.github.io/bitcoin/Proposals/Proposals</guid>
     <description><![CDATA[ ₿ Bitcoin › Proposals 📐 The proposals In short Bitcoin’s path has three parts, and they move at different speeds: A safe place to put coins: a new output type that never exposes a key at rest (BIP 360). ]]></description>
-    <pubDate>Mon, 14 Dec 2026 20:15:19 GMT</pubDate>
+    <pubDate>Fri, 18 Dec 2026 16:47:39 GMT</pubDate>
   </item><item>
     <title>Sources</title>
     <link>https://roydsouza.github.io/bitcoin/Sources</link>
     <guid>https://roydsouza.github.io/bitcoin/Sources</guid>
     <description><![CDATA[ ₿ Bitcoin › Sources 📚 Sources Every page lists its own sources at the end, numbered. This page gathers them. ]]></description>
-    <pubDate>Mon, 14 Dec 2026 20:15:19 GMT</pubDate>
+    <pubDate>Fri, 18 Dec 2026 16:47:39 GMT</pubDate>
   </item><item>
     <title>The Quantum Threat</title>
     <link>https://roydsouza.github.io/bitcoin/Threat/The-Quantum-Threat</link>
     <guid>https://roydsouza.github.io/bitcoin/Threat/The-Quantum-Threat</guid>
     <description><![CDATA[ ₿ Bitcoin › The Quantum Threat ⚡ The quantum threat to Bitcoin In short Bitcoin’s signatures (ECDSA and Schnorr) rest on the elliptic-curve discrete-logarithm problem. ]]></description>
-    <pubDate>Mon, 14 Dec 2026 20:15:19 GMT</pubDate>
-  </item><item>
-    <title>Follow Along</title>
-    <link>https://roydsouza.github.io/bitcoin/01-Start-Here/Follow-Along</link>
-    <guid>https://roydsouza.github.io/bitcoin/01-Start-Here/Follow-Along</guid>
-    <description><![CDATA[ ₿ Bitcoin › Follow Along 📡 Follow along: where Bitcoin’s quantum work happens WhereWhat you’ll findBitcoin Optech: quantum resistanceA weekly, careful summary of proposals and discussionDelving BitcoinWhere developers post and debate designs (the joint statement, recovery frameworks, census)Bitcoin... ]]></description>
-    <pubDate>Mon, 14 Dec 2026 20:15:19 GMT</pubDate>
-  </item><item>
-    <title>Welcome</title>
-    <link>https://roydsouza.github.io/bitcoin/01-Start-Here/Welcome</link>
-    <guid>https://roydsouza.github.io/bitcoin/01-Start-Here/Welcome</guid>
-    <description><![CDATA[ ₿ Bitcoin › Welcome 🌱 Welcome: Bitcoin and the quantum question in five minutes 1. The lock. Every bitcoin is locked to a public key. ]]></description>
-    <pubDate>Mon, 14 Dec 2026 20:15:19 GMT</pubDate>
+    <pubDate>Fri, 18 Dec 2026 16:47:39 GMT</pubDate>
   </item><item>
     <title>Glossary</title>
     <link>https://roydsouza.github.io/bitcoin/Glossary</link>
     <guid>https://roydsouza.github.io/bitcoin/Glossary</guid>
     <description><![CDATA[ ₿ Bitcoin › Glossary 📖 Glossary TermMeaningECDSA / SchnorrThe two elliptic-curve signature schemes Bitcoin uses. ]]></description>
-    <pubDate>Mon, 14 Dec 2026 20:15:19 GMT</pubDate>
+    <pubDate>Fri, 18 Dec 2026 16:47:39 GMT</pubDate>
   </item><item>
     <title>Infrastructure</title>
     <link>https://roydsouza.github.io/bitcoin/Infrastructure/Infrastructure</link>
     <guid>https://roydsouza.github.io/bitcoin/Infrastructure/Infrastructure</guid>
     <description><![CDATA[ ₿ Bitcoin › Infrastructure 🏗️ Wallets, exchanges, custody and Lightning In short The protocol has to move first: until there is a quantum-safe output type and signature scheme on mainnet, wallets and exchanges have nothing to migrate to. ]]></description>
-    <pubDate>Mon, 14 Dec 2026 20:15:19 GMT</pubDate>
+    <pubDate>Fri, 18 Dec 2026 16:47:39 GMT</pubDate>
+  </item><item>
+    <title>People</title>
+    <link>https://roydsouza.github.io/bitcoin/People/People</link>
+    <guid>https://roydsouza.github.io/bitcoin/People/People</guid>
+    <description><![CDATA[ ₿ Bitcoin › People 🧑‍🚀 Who is doing the work Public roles only, as named in the sources. ]]></description>
+    <pubDate>Fri, 18 Dec 2026 16:47:39 GMT</pubDate>
+  </item><item>
+    <title>Progress Tracker</title>
+    <link>https://roydsouza.github.io/bitcoin/Progress/Progress-Tracker</link>
+    <guid>https://roydsouza.github.io/bitcoin/Progress/Progress-Tracker</guid>
+    <description><![CDATA[ ₿ Bitcoin › Progress Tracker 📈 Progress tracker What has actually happened, newest first. ]]></description>
+    <pubDate>Fri, 18 Dec 2026 16:47:39 GMT</pubDate>
+  </item><item>
+    <title>Follow Along</title>
+    <link>https://roydsouza.github.io/bitcoin/01-Start-Here/Follow-Along</link>
+    <guid>https://roydsouza.github.io/bitcoin/01-Start-Here/Follow-Along</guid>
+    <description><![CDATA[ ₿ Bitcoin › Follow Along 📡 Follow along: where Bitcoin’s quantum work happens WhereWhat you’ll findBitcoin Optech: quantum resistanceA weekly, careful summary of proposals and discussionDelving BitcoinWhere developers post and debate designs (the joint statement, recovery frameworks, census)Bitcoin... ]]></description>
+    <pubDate>Fri, 18 Dec 2026 16:47:39 GMT</pubDate>
+  </item><item>
+    <title>Welcome</title>
+    <link>https://roydsouza.github.io/bitcoin/01-Start-Here/Welcome</link>
+    <guid>https://roydsouza.github.io/bitcoin/01-Start-Here/Welcome</guid>
+    <description><![CDATA[ ₿ Bitcoin › Welcome 🌱 Welcome: Bitcoin and the quantum question in five minutes 1. The lock. Every bitcoin is locked to a public key. ]]></description>
+    <pubDate>Fri, 18 Dec 2026 16:47:39 GMT</pubDate>
   </item><item>
     <title>Bitcoin</title>
     <link>https://roydsouza.github.io/bitcoin/</link>
     <guid>https://roydsouza.github.io/bitcoin/</guid>
     <description><![CDATA[  ₿ Bitcoin: hardening the hull before the quantum storm The question this vault follows Bitcoin’s coins are guarded by elliptic-curve signatures. ]]></description>
-    <pubDate>Mon, 14 Dec 2026 20:15:19 GMT</pubDate>
+    <pubDate>Fri, 18 Dec 2026 16:47:39 GMT</pubDate>
   </item>
     </channel>
   </rss>
