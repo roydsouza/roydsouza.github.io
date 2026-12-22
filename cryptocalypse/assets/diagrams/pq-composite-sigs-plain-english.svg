@@ -112,5 +112,5 @@
 
   <!-- Footer -->
   <rect x="36" y="458" width="1048" height="36" rx="8" fill="#0b1220" stroke="#1e293b" stroke-width="1.2"/>
-  <text x="560" y="481" text-anchor="middle" fill="#94a3b8" font-size="13">Pure PQ X.509/CMS uses ML-DSA, SLH-DSA, or HSS/LMS (RFC 8708) directly; composite LAMPS OIDs bridge the transition window.</text>
+  <text x="560" y="481" text-anchor="middle" fill="#94a3b8" font-size="13">Pure PQ X.509/CMS uses ML-DSA, SLH-DSA, or HSS/LMS (RFC 9708) directly; composite OIDs (RFC 10073) bridge the transition window.</text>
 </svg>
