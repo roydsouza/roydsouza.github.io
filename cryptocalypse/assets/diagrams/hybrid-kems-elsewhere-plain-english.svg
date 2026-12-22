@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 520" width="1120" height="520" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="t">Hybrid KEMs Elsewhere: SSH, X-Wing, HPKE, and CMS</title>
+  <desc id="d">Plain-English overview showing how post-quantum hybrid key encapsulation extends beyond TLS 1.3 into four protocol families: SSH (OpenSSH default mlkem768x25519-sha256 and sntrup761x25519-sha512), X-Wing (a standalone general-purpose ML-KEM-768 plus X25519 combiner with domain separation, Internet-Draft), HPKE (RFC 9180 public-key encryption for DNS ECH, messaging, and MLS), and CMS/X.509 (IETF LAMPS RFC 9629 KEMRecipientInfo and RFC 9936 ML-KEM in CMS for encrypted email and files).</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1120" height="520" rx="16" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1117" height="517" rx="15" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="36" y="42" fill="#f8fafc" font-size="22" font-weight="800">Hybrid KEMs Beyond TLS: One hedge across four ecosystems</text>
+  <text x="36" y="66" fill="#94a3b8" font-size="14">Plain-English view · pairing ML-KEM with classical ECDH in SSH, standalone libraries (X-Wing), HPKE, and encrypted mail/files</text>
+
+  <!-- 2x2 Protocol Cards -->
+  <!-- Card 1: SSH -->
+  <rect x="36" y="90" width="514" height="172" rx="12" fill="#111827" stroke="#56B4E9" stroke-width="1.8"/>
+  <rect x="54" y="106" width="166" height="24" rx="12" fill="#082f49" stroke="#56B4E9" stroke-width="1.1"/>
+  <text x="137" y="122" text-anchor="middle" fill="#bae6fd" font-size="11.5" font-weight="800">◆ 1 · SSH KEY EXCHANGE</text>
+  <text x="532" y="122" text-anchor="end" fill="#a7f3d0" font-size="12" font-weight="700">✓ Default in OpenSSH 10+</text>
+  <text x="54" y="152" fill="#f8fafc" font-size="14.5" font-weight="800">mlkem768x25519-sha256  &amp;  sntrup761x25519-sha512</text>
+  <text x="54" y="176" fill="#cbd5e1" font-size="12.5">OpenSSH was an early PQ pioneer: it shipped NTRU Prime + X25519 first,</text>
+  <text x="54" y="195" fill="#cbd5e1" font-size="12.5">then made NIST-standardized ML-KEM-768 + X25519 the default in OpenSSH 10.</text>
+  <text x="54" y="220" fill="#bae6fd" font-size="12" font-weight="700">Combiner: hashes K_PQ ‖ K_X25519 with SHA-256 into SSH session keys.</text>
+  <text x="54" y="242" fill="#94a3b8" font-size="12">Stops harvest-now-decrypt-later on developer shells, git pushes, and bastion hops.</text>
+
+  <!-- Card 2: X-Wing -->
+  <rect x="570" y="90" width="514" height="172" rx="12" fill="#111827" stroke="#009E73" stroke-width="1.8"/>
+  <rect x="588" y="106" width="194" height="24" rx="12" fill="#022c22" stroke="#009E73" stroke-width="1.1"/>
+  <text x="685" y="122" text-anchor="middle" fill="#a7f3d0" font-size="11.5" font-weight="800">✓ 2 · X-WING COMBINER</text>
+  <text x="1066" y="122" text-anchor="end" fill="#fde68a" font-size="12" font-weight="700">Standalone Hybrid KEM</text>
+  <text x="588" y="152" fill="#f8fafc" font-size="14.5" font-weight="800">General-purpose ML-KEM-768 + X25519 (Internet-Draft)</text>
+  <text x="588" y="176" fill="#cbd5e1" font-size="12.5">TLS and SSH have built-in handshake transcripts — generic apps do not.</text>
+  <text x="588" y="195" fill="#cbd5e1" font-size="12.5">X-Wing packages ML-KEM-768 + X25519 into one drop-in KEM with a clean</text>
+  <text x="588" y="214" fill="#a7f3d0" font-size="12" font-weight="700">SHA3-256 combiner binding X25519's ciphertext &amp; public key automatically.</text>
+  <text x="588" y="242" fill="#94a3b8" font-size="12">Designed as a drop-in hybrid KEM for HPKE, libraries, and custom protocols.</text>
+
+  <!-- Card 3: HPKE -->
+  <rect x="36" y="280" width="514" height="172" rx="12" fill="#111827" stroke="#E69F00" stroke-width="1.8"/>
+  <rect x="54" y="296" width="174" height="24" rx="12" fill="#451a03" stroke="#E69F00" stroke-width="1.1"/>
+  <text x="141" y="312" text-anchor="middle" fill="#fde68a" font-size="11.5" font-weight="800">▲ 3 · HPKE (RFC 9180+)</text>
+  <text x="532" y="312" text-anchor="end" fill="#bae6fd" font-size="12" font-weight="700">ECH · OHTTP · MLS</text>
+  <text x="54" y="342" fill="#f8fafc" font-size="14.5" font-weight="800">Hybrid Public Key Encryption with ML-KEM / X-Wing</text>
+  <text x="54" y="366" fill="#cbd5e1" font-size="12.5">HPKE splits encryption into three swappable slots: <tspan fill="#fde68a" font-weight="700">KEM + KDF + AEAD</tspan>.</text>
+  <text x="54" y="385" fill="#cbd5e1" font-size="12.5">Swapping the KEM slot to X-Wing (or pure ML-KEM) upgrades TLS Encrypted</text>
+  <text x="54" y="404" fill="#cbd5e1" font-size="12.5">Client Hello (ECH), Oblivious HTTP, and group messaging (MLS) in one move.</text>
+  <text x="54" y="432" fill="#94a3b8" font-size="12">One-shot public-key encryption: no live back-and-forth handshake required.</text>
+
+  <!-- Card 4: CMS & X.509 -->
+  <rect x="570" y="280" width="514" height="172" rx="12" fill="#111827" stroke="#CC79A7" stroke-width="1.8"/>
+  <rect x="588" y="296" width="214" height="24" rx="12" fill="#3b0724" stroke="#CC79A7" stroke-width="1.1"/>
+  <text x="695" y="312" text-anchor="middle" fill="#fbcfe8" font-size="11.5" font-weight="800">● 4 · CMS &amp; X.509 (LAMPS)</text>
+  <text x="1066" y="312" text-anchor="end" fill="#a7f3d0" font-size="12" font-weight="700">✓ RFC 9629 &amp; RFC 9936</text>
+  <text x="588" y="342" fill="#f8fafc" font-size="14.5" font-weight="800">Enveloped S/MIME Email &amp; Stored-File Encryption</text>
+  <text x="588" y="366" fill="#cbd5e1" font-size="12.5">Legacy CMS assumed RSA key transport or DH. <tspan fill="#fbcfe8" font-weight="700">RFC 9629</tspan> adds native</text>
+  <text x="588" y="385" fill="#cbd5e1" font-size="12.5"><tspan fill="#f8fafc" font-weight="700">KEMRecipientInfo</tspan> and <tspan fill="#fbcfe8" font-weight="700">RFC 9936</tspan> specifies ML-KEM in CMS so pure or</text>
+  <text x="588" y="404" fill="#cbd5e1" font-size="12.5">hybrid KEMs wrap the content-encryption key for archives &amp; email.</text>
+  <text x="588" y="432" fill="#94a3b8" font-size="12">Critical for store-and-forward data that sits encrypted for years.</text>
+
+  <!-- Footer -->
+  <rect x="36" y="468" width="1048" height="36" rx="8" fill="#0b1220" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="560" y="491" text-anchor="middle" fill="#94a3b8" font-size="13">Key rule across all four: never invent a homegrown combiner — use the protocol's transcript KDF (TLS/SSH) or a proven combiner (X-Wing / LAMPS).</text>
+</svg>

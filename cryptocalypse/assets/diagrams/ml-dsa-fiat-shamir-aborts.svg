@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="t">ML-DSA (FIPS 204) Internals: Fiat-Shamir with Aborts</title>
+  <desc id="d">Technical architecture of ML-DSA (FIPS 204) over R_q = Z_8380417[X]/(X^256 + 1) with d = 13 dropped bits. Top band shows KeyGen: expanding seed xi via SHAKE256 into k-by-l NTT matrix A-hat and small secrets s1, s2, computing t = A·s1 + s2, and splitting t = t1·2^13 + t0 via Power2Round to keep public key pk = (rho, t1) compact. Middle band shows Sign: hashing mu and rho'', looping over counter kappa to sample mask y, computing w = A·y and high bits w1, deriving sparse challenge c with tau +-1 entries, computing z = y + c·s1 and low bits r0, then checking four rejection-sampling gates (||z||_inf, ||r0||_inf, ||c·t0||_inf, and hint weight omega) with an abort retry arc if any gate fails. Bottom band shows Verify recomputing w'1 = UseHint(h, A·z - c·t1·2^13) and lists FIPS 204 parameter sets ML-DSA-44, -65, and -87.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <marker id="aSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#56B4E9"/>
+    </marker>
+    <marker id="aAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#E69F00"/>
+    </marker>
+    <marker id="aTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#009E73"/>
+    </marker>
+    <marker id="aMag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#CC79A7"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="760" rx="16" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1197" height="757" rx="15" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="36" y="42" fill="#f8fafc" font-size="22" font-weight="800">ML-DSA (FIPS 204) Internals: Fiat–Shamir with Aborts</text>
+  <text x="36" y="66" fill="#94a3b8" font-size="13.5">Ring R_q = Z_8380417[X] / (X^256 + 1) · q = 2²³ − 2¹³ + 1 · d = 13 dropped bits · Module-LWE + Module-SIS</text>
+
+  <!-- Legend -->
+  <g transform="translate(762, 22)" font-size="11.5" font-weight="700">
+    <rect x="0" y="0" width="96" height="26" rx="13" fill="#082f49" stroke="#56B4E9" stroke-width="1.2"/>
+    <text x="48" y="17" text-anchor="middle" fill="#bae6fd">◆ Public</text>
+    <rect x="104" y="0" width="106" height="26" rx="13" fill="#451a03" stroke="#E69F00" stroke-width="1.2"/>
+    <text x="157" y="17" text-anchor="middle" fill="#fde68a">▲ Secret</text>
+    <rect x="218" y="0" width="92" height="26" rx="13" fill="#022c22" stroke="#009E73" stroke-width="1.2"/>
+    <text x="264" y="17" text-anchor="middle" fill="#a7f3d0">✓ Accept</text>
+    <rect x="318" y="0" width="88" height="26" rx="13" fill="#3b0724" stroke="#CC79A7" stroke-width="1.2"/>
+    <text x="362" y="17" text-anchor="middle" fill="#fbcfe8">⊘ Abort</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- BAND 1: KEYGEN & PUBLIC-KEY COMPRESSION                                -->
+  <!-- ===================================================================== -->
+  <rect x="36" y="86" width="1128" height="148" rx="12" fill="#0b1220" stroke="#56B4E9" stroke-width="1.6"/>
+  <rect x="52" y="98" width="376" height="24" rx="12" fill="#082f49" stroke="#56B4E9" stroke-width="1.1"/>
+  <text x="240" y="114" text-anchor="middle" fill="#bae6fd" font-size="11.5" font-weight="800">1 · ML-DSA.KeyGen() — MODULE-LWE + POWER2ROUND</text>
+  <text x="1146" y="115" text-anchor="end" fill="#94a3b8" font-size="12">Dropping d = 13 low bits of t cuts public-key size by >2× (recovered via hint h)</text>
+
+  <!-- KG1 -->
+  <rect x="52" y="132" width="340" height="88" rx="8" fill="#111827" stroke="#334155" stroke-width="1.3"/>
+  <text x="66" y="153" fill="#56B4E9" font-size="13" font-weight="800" font-family="'SF Mono', Menlo, Consolas, monospace">Expand Seed ξ (SHAKE256)</text>
+  <text x="66" y="175" fill="#cbd5e1" font-size="12">(ρ, ρ′, K) ← H(ξ ‖ k ‖ ℓ)</text>
+  <text x="66" y="195" fill="#cbd5e1" font-size="12"><tspan fill="#56B4E9" font-weight="700">Â</tspan> ← ExpandA(ρ) [k×ℓ] · <tspan fill="#E69F00" font-weight="700">s₁, s₂</tspan> ← ExpandS(ρ′)</text>
+  <text x="66" y="212" fill="#94a3b8" font-size="11">Coefficients of s₁, s₂ bounded by ‖·‖∞ ≤ η</text>
+
+  <line x1="394" y1="176" x2="418" y2="176" stroke="#56B4E9" stroke-width="2" marker-end="url(#aSky)"/>
+
+  <!-- KG2 -->
+  <rect x="426" y="132" width="340" height="88" rx="8" fill="#111827" stroke="#334155" stroke-width="1.3"/>
+  <text x="440" y="153" fill="#fde68a" font-size="13" font-weight="800" font-family="'SF Mono', Menlo, Consolas, monospace">Compute &amp; Split t</text>
+  <text x="440" y="175" fill="#fde68a" font-size="12.5" font-weight="700" font-family="'SF Mono', Menlo, Consolas, monospace">t = NTT⁻¹(Â ∘ ŝ₁) + s₂</text>
+  <text x="440" y="196" fill="#cbd5e1" font-size="12">(t₁, t₀) ← Power2Round(t, d=13)</text>
+  <text x="440" y="212" fill="#94a3b8" font-size="11">t = t₁ · 2¹³ + t₀   (only t₁ goes into pk)</text>
+
+  <line x1="768" y1="176" x2="792" y2="176" stroke="#56B4E9" stroke-width="2" marker-end="url(#aSky)"/>
+
+  <!-- KG3 -->
+  <rect x="800" y="132" width="348" height="88" rx="8" fill="#111827" stroke="#334155" stroke-width="1.3"/>
+  <text x="814" y="153" fill="#a7f3d0" font-size="13" font-weight="800" font-family="'SF Mono', Menlo, Consolas, monospace">Key Pair + Transcript Hash</text>
+  <text x="814" y="176" fill="#bae6fd" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">◆ pk = (ρ, t₁) · tr = H(pk)</text>
+  <text x="814" y="197" fill="#fde68a" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">▲ sk = (ρ, K, tr, s₁, s₂, t₀)</text>
+  <text x="814" y="212" fill="#94a3b8" font-size="11">tr binds pk into every signature (FIPS 204)</text>
+
+  <!-- ===================================================================== -->
+  <!-- BAND 2: SIGN — FIAT-SHAMIR WITH ABORTS LOOP                            -->
+  <!-- ===================================================================== -->
+  <rect x="36" y="248" width="1128" height="270" rx="12" fill="#0b1220" stroke="#E69F00" stroke-width="1.8"/>
+  <rect x="52" y="260" width="398" height="24" rx="12" fill="#451a03" stroke="#E69F00" stroke-width="1.1"/>
+  <text x="251" y="276" text-anchor="middle" fill="#fde68a" font-size="11.5" font-weight="800">2 · ML-DSA.Sign(sk, M) — REJECTION-SAMPLING LOOP</text>
+  <text x="1146" y="277" text-anchor="end" fill="#94a3b8" font-size="12">Hedged mode mixes 32 B fresh rnd into ρ″ = H(K ‖ rnd ‖ μ) to resist fault attacks</text>
+
+  <!-- S1: Mask & Commit -->
+  <rect x="52" y="296" width="240" height="148" rx="8" fill="#111827" stroke="#E69F00" stroke-width="1.4"/>
+  <text x="66" y="318" fill="#fde68a" font-size="13.5" font-weight="800">A · Mask &amp; Commit</text>
+  <text x="66" y="340" fill="#cbd5e1" font-size="12">μ = H(tr ‖ M′); κ = 0</text>
+  <text x="66" y="362" fill="#fde68a" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">y ← ExpandMask(ρ″, κ)</text>
+  <text x="66" y="382" fill="#e2e8f0" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">w = NTT⁻¹(Â ∘ ŷ)</text>
+  <text x="66" y="402" fill="#bae6fd" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">w₁ = HighBits(w, 2γ₂)</text>
+  <text x="66" y="428" fill="#94a3b8" font-size="11">‖y‖∞ &lt; γ₁ (mask hides s₁)</text>
+
+  <line x1="294" y1="370" x2="316" y2="370" stroke="#56B4E9" stroke-width="2" marker-end="url(#aSky)"/>
+
+  <!-- S2: Challenge & Response -->
+  <rect x="324" y="296" width="246" height="148" rx="8" fill="#111827" stroke="#56B4E9" stroke-width="1.4"/>
+  <text x="338" y="318" fill="#56B4E9" font-size="13.5" font-weight="800">B · Challenge &amp; Response</text>
+  <text x="338" y="340" fill="#bae6fd" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">c̃ = H(μ ‖ w₁)</text>
+  <text x="338" y="360" fill="#cbd5e1" font-size="12">c ← SampleInBall(c̃)  <tspan fill="#94a3b8">(τ × ±1)</tspan></text>
+  <text x="338" y="384" fill="#fde68a" font-size="12.5" font-weight="700" font-family="'SF Mono', Menlo, Consolas, monospace">z = y + c·s₁</text>
+  <text x="338" y="404" fill="#e2e8f0" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">r₀ = LowBits(w − c·s₂)</text>
+  <text x="338" y="428" fill="#94a3b8" font-size="11">β = τ·η (max shift of c·sᵢ)</text>
+
+  <line x1="572" y1="370" x2="594" y2="370" stroke="#CC79A7" stroke-width="2" marker-end="url(#aMag)"/>
+
+  <!-- S3: 4 Rejection Gates -->
+  <rect x="602" y="296" width="322" height="148" rx="8" fill="#1c0d18" stroke="#CC79A7" stroke-width="1.6"/>
+  <text x="616" y="318" fill="#fbcfe8" font-size="13.5" font-weight="800">C · Four Rejection Gates (Aborts)</text>
+  <text x="616" y="341" fill="#e2e8f0" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">1. ‖z‖∞  &lt; γ₁ − β   <tspan fill="#f9a8d4">(hides s₁)</tspan></text>
+  <text x="616" y="362" fill="#e2e8f0" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">2. ‖r₀‖∞ &lt; γ₂ − β   <tspan fill="#f9a8d4">(hides s₂ &amp; carry)</tspan></text>
+  <text x="616" y="383" fill="#e2e8f0" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">3. ‖c·t₀‖∞ &lt; γ₂     <tspan fill="#f9a8d4">(keeps hint exact)</tspan></text>
+  <text x="616" y="404" fill="#e2e8f0" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">4. #1(h) ≤ ω        <tspan fill="#f9a8d4">(h = MakeHint(−c·t₀,…))</tspan></text>
+  <text x="616" y="428" fill="#fbcfe8" font-size="11.5" font-weight="700">If ANY fails → ⊘ ABORT, κ ← κ + ℓ, retry A</text>
+
+  <line x1="926" y1="370" x2="948" y2="370" stroke="#009E73" stroke-width="2.2" marker-end="url(#aTeal)"/>
+
+  <!-- S4: Emit Signature -->
+  <rect x="956" y="296" width="192" height="148" rx="8" fill="#022c22" stroke="#009E73" stroke-width="1.6"/>
+  <text x="970" y="318" fill="#a7f3d0" font-size="13.5" font-weight="800">D · Emit Signature</text>
+  <text x="970" y="344" fill="#d1fae5" font-size="12.5" font-weight="700" font-family="'SF Mono', Menlo, Consolas, monospace">✓ σ = (c̃, z, h)</text>
+  <text x="970" y="370" fill="#a7f3d0" font-size="12">• c̃ : 32–64 B hash</text>
+  <text x="970" y="390" fill="#a7f3d0" font-size="12">• z : ℓ short polys</text>
+  <text x="970" y="410" fill="#a7f3d0" font-size="12">• h : ≤ ω hint bits</text>
+  <text x="970" y="432" fill="#6ee7b7" font-size="11">Zero leakage of s₁, s₂</text>
+
+  <!-- Explicit dashed abort loop at bottom of Band 2 -->
+  <path d="M 763 446 L 763 488 L 172 488 L 172 452" fill="none" stroke="#CC79A7" stroke-width="2.2" stroke-dasharray="6,4" marker-end="url(#aMag)"/>
+  <rect x="336" y="472" width="268" height="30" rx="15" fill="#3b0724" stroke="#CC79A7" stroke-width="1.2"/>
+  <text x="470" y="492" text-anchor="middle" fill="#fbcfe8" font-size="12" font-weight="800">⊘ Abort loop: κ ← κ + ℓ (fresh mask y)</text>
+
+  <!-- ===================================================================== -->
+  <!-- BAND 3: VERIFY & FIPS 204 PARAMETER SETS                               -->
+  <!-- ===================================================================== -->
+  <rect x="36" y="532" width="1128" height="114" rx="12" fill="#0b1220" stroke="#009E73" stroke-width="1.6"/>
+  <rect x="52" y="544" width="276" height="24" rx="12" fill="#022c22" stroke="#009E73" stroke-width="1.1"/>
+  <text x="190" y="560" text-anchor="middle" fill="#a7f3d0" font-size="11.5" font-weight="800">3 · ML-DSA.Verify(pk, M, σ)</text>
+  <text x="1146" y="560" text-anchor="end" fill="#94a3b8" font-size="12">Deterministic, no loops, single NTT matrix-vector product — very fast</text>
+
+  <rect x="52" y="578" width="340" height="54" rx="8" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+  <text x="66" y="599" fill="#f8fafc" font-size="12.5" font-weight="700">1. Bound checks: ‖z‖∞ &lt; γ₁ − β &amp; #1(h) ≤ ω</text>
+  <text x="66" y="619" fill="#94a3b8" font-size="11.5">Expand Â from ρ; sample sparse c from c̃</text>
+
+  <line x1="394" y1="605" x2="418" y2="605" stroke="#009E73" stroke-width="2" marker-end="url(#aTeal)"/>
+
+  <rect x="426" y="578" width="388" height="54" rx="8" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+  <text x="440" y="599" fill="#bae6fd" font-size="12" font-weight="700" font-family="'SF Mono', Menlo, Consolas, monospace">2. w′₁ = UseHint(h, NTT⁻¹(Â∘ẑ − ĉ∘t̂₁·2¹³))</text>
+  <text x="440" y="619" fill="#94a3b8" font-size="11.5">Hint h fixes carries lost when t₀ was dropped from pk</text>
+
+  <line x1="816" y1="605" x2="840" y2="605" stroke="#009E73" stroke-width="2" marker-end="url(#aTeal)"/>
+
+  <rect x="848" y="578" width="300" height="54" rx="8" fill="#022c22" stroke="#009E73" stroke-width="1.4"/>
+  <text x="998" y="600" text-anchor="middle" fill="#a7f3d0" font-size="13" font-weight="800">✓ Accept iff H(μ ‖ w′₁) == c̃</text>
+  <text x="998" y="619" text-anchor="middle" fill="#6ee7b7" font-size="11.5">Forging requires solving Module-SIS</text>
+
+  <!-- Parameter Sets Bar -->
+  <rect x="36" y="662" width="1128" height="78" rx="10" fill="#0b1220" stroke="#334155" stroke-width="1.4"/>
+  <text x="54" y="685" fill="#f8fafc" font-size="13" font-weight="800">FIPS 204 PARAMETER SETS</text>
+  <text x="1146" y="685" text-anchor="end" fill="#94a3b8" font-size="12">All sets share q = 8,380,417, n = 256, d = 13</text>
+
+  <rect x="54" y="696" width="346" height="34" rx="6" fill="#111827" stroke="#334155" stroke-width="1"/>
+  <text x="227" y="718" text-anchor="middle" fill="#cbd5e1" font-size="11.5"><tspan fill="#56B4E9" font-weight="800">ML-DSA-44</tspan> · Cat 2 · 4×4 · pk 1,312 · sig 2,420 B</text>
+
+  <rect x="427" y="696" width="346" height="34" rx="6" fill="#082f49" stroke="#56B4E9" stroke-width="1.2"/>
+  <text x="600" y="718" text-anchor="middle" fill="#e0f2fe" font-size="11.5"><tspan fill="#56B4E9" font-weight="800">ML-DSA-65</tspan> · Cat 3 · 6×5 · pk 1,952 · sig 3,309 B</text>
+
+  <rect x="800" y="696" width="348" height="34" rx="6" fill="#022c22" stroke="#009E73" stroke-width="1.2"/>
+  <text x="974" y="718" text-anchor="middle" fill="#d1fae5" font-size="11.5"><tspan fill="#34d399" font-weight="800">ML-DSA-87</tspan> (CNSA 2.0) · Cat 5 · 8×7 · pk 2,592 · sig 4,627 B</text>
+</svg>

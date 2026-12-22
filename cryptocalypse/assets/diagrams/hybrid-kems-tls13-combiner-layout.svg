@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="t">Hybrid KEMs for TLS 1.3 Internals: ClientHello KeyShare Wire Layout and Key Schedule Combiner</title>
+  <desc id="d">Technical protocol diagram for TLS 1.3 hybrid post-quantum key exchange (RFC 10024 and RFC 9954). Band 1 compares exact byte-order wire layouts inside KeyShareEntry for X25519MLKEM768 (0x11EC, ML-KEM-768 first then X25519: 1,184 + 32 = 1,216 bytes client, 1,088 + 32 = 1,120 bytes server), SecP256r1MLKEM768 (0x11EB, P-256 first then ML-KEM-768: 65 + 1,184 = 1,249 bytes client), and SecP384r1MLKEM1024 (0x11ED, P-384 first then ML-KEM-1024: 97 + 1,568 = 1,665 bytes). Band 2 diagrams the TLS 1.3 HKDF key schedule showing why raw concatenation K1 || K2 is IND-CCA2 safe inside TLS 1.3 because Derive-Secret mixes the full handshake transcript hash binding both shares and ciphertexts. Band 3 summarizes MTU fragmentation impact and named-group wire sizes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <marker id="aSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#56B4E9"/>
+    </marker>
+    <marker id="aAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#E69F00"/>
+    </marker>
+    <marker id="aTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#009E73"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="760" rx="16" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1197" height="757" rx="15" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="36" y="42" fill="#f8fafc" font-size="22" font-weight="800">TLS 1.3 Hybrid KEMs: ClientHello Wire Layout &amp; HKDF Combiner</text>
+  <text x="36" y="66" fill="#94a3b8" font-size="13.5">Protocol structure (RFC 10024 / RFC 9954) · Exact concatenation order, shared-secret combiner &amp; MTU budget</text>
+
+  <!-- Legend -->
+  <g transform="translate(754, 22)" font-size="11.5" font-weight="700">
+    <rect x="0" y="0" width="98" height="26" rx="13" fill="#082f49" stroke="#56B4E9" stroke-width="1.2"/>
+    <text x="49" y="17" text-anchor="middle" fill="#bae6fd">◆ ML-KEM</text>
+    <rect x="106" y="0" width="98" height="26" rx="13" fill="#451a03" stroke="#E69F00" stroke-width="1.2"/>
+    <text x="155" y="17" text-anchor="middle" fill="#fde68a">▲ ECDHE</text>
+    <rect x="212" y="0" width="96" height="26" rx="13" fill="#022c22" stroke="#009E73" stroke-width="1.2"/>
+    <text x="260" y="17" text-anchor="middle" fill="#a7f3d0">✓ HKDF</text>
+    <rect x="316" y="0" width="94" height="26" rx="13" fill="#3b0724" stroke="#CC79A7" stroke-width="1.2"/>
+    <text x="363" y="17" text-anchor="middle" fill="#fbcfe8">⊘ Order!</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- BAND 1: CLIENTHELLO & SERVERHELLO WIRE LAYOUT                          -->
+  <!-- ===================================================================== -->
+  <rect x="36" y="88" width="1128" height="252" rx="12" fill="#0b1220" stroke="#56B4E9" stroke-width="1.8"/>
+  <rect x="52" y="100" width="440" height="24" rx="12" fill="#082f49" stroke="#56B4E9" stroke-width="1.1"/>
+  <text x="272" y="116" text-anchor="middle" fill="#bae6fd" font-size="11.5" font-weight="800">1 · KEYSHAREENTRY WIRE FORMAT (NO INNER LENGTH PREFIXES)</text>
+  <text x="1146" y="117" text-anchor="end" fill="#fbcfe8" font-size="12" font-weight="700">⊘ Mind the concatenation order — X25519MLKEM768 puts PQ first; NIST-curve groups put ECDH first!</text>
+
+  <!-- Group 1: X25519MLKEM768 -->
+  <rect x="52" y="136" width="1096" height="58" rx="8" fill="#111827" stroke="#56B4E9" stroke-width="1.3"/>
+  <text x="68" y="160" fill="#56B4E9" font-size="13.5" font-weight="800">X25519MLKEM768</text>
+  <text x="68" y="179" fill="#94a3b8" font-size="11.5" font-family="'SF Mono', Menlo, Consolas, monospace">Group 0x11EC (default)</text>
+
+  <!-- Client share bar -->
+  <text x="242" y="153" fill="#cbd5e1" font-size="11" font-weight="700">ClientHello (1,216 B):</text>
+  <rect x="242" y="160" width="320" height="24" rx="4" fill="#082f49" stroke="#56B4E9" stroke-width="1.2"/>
+  <text x="402" y="176" text-anchor="middle" fill="#e0f2fe" font-size="11.5" font-weight="700">◆ ML-KEM-768 ek (1,184 B) — FIRST</text>
+  <rect x="564" y="160" width="84" height="24" rx="4" fill="#451a03" stroke="#E69F00" stroke-width="1.2"/>
+  <text x="606" y="176" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="700">▲ X25519 32</text>
+
+  <!-- Server share bar -->
+  <text x="668" y="153" fill="#cbd5e1" font-size="11" font-weight="700">ServerHello (1,120 B):</text>
+  <rect x="668" y="160" width="234" height="24" rx="4" fill="#082f49" stroke="#56B4E9" stroke-width="1.2"/>
+  <text x="785" y="176" text-anchor="middle" fill="#e0f2fe" font-size="11" font-weight="700">◆ ML-KEM-768 ct (1,088 B)</text>
+  <rect x="904" y="160" width="76" height="24" rx="4" fill="#451a03" stroke="#E69F00" stroke-width="1.2"/>
+  <text x="942" y="176" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="700">▲ X25519</text>
+
+  <!-- Shared secret pill -->
+  <rect x="994" y="152" width="140" height="32" rx="6" fill="#022c22" stroke="#009E73" stroke-width="1.2"/>
+  <text x="1064" y="172" text-anchor="middle" fill="#a7f3d0" font-size="11" font-weight="800">K_PQ ‖ K_CL (64 B)</text>
+
+  <!-- Group 2: SecP256r1MLKEM768 -->
+  <rect x="52" y="202" width="1096" height="58" rx="8" fill="#111827" stroke="#334155" stroke-width="1.3"/>
+  <text x="68" y="226" fill="#e2e8f0" font-size="13.5" font-weight="800">SecP256r1MLKEM768</text>
+  <text x="68" y="245" fill="#94a3b8" font-size="11.5" font-family="'SF Mono', Menlo, Consolas, monospace">Group 0x11EB (FIPS/NIST)</text>
+
+  <text x="242" y="219" fill="#cbd5e1" font-size="11" font-weight="700">ClientHello (1,249 B):</text>
+  <rect x="242" y="226" width="96" height="24" rx="4" fill="#451a03" stroke="#E69F00" stroke-width="1.2"/>
+  <text x="290" y="242" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="700">▲ P-256 (65 B)</text>
+  <rect x="340" y="226" width="308" height="24" rx="4" fill="#082f49" stroke="#56B4E9" stroke-width="1.2"/>
+  <text x="494" y="242" text-anchor="middle" fill="#e0f2fe" font-size="11.5" font-weight="700">◆ ML-KEM-768 ek (1,184 B) — SECOND</text>
+
+  <text x="668" y="219" fill="#cbd5e1" font-size="11" font-weight="700">ServerHello (1,153 B):</text>
+  <rect x="668" y="226" width="84" height="24" rx="4" fill="#451a03" stroke="#E69F00" stroke-width="1.2"/>
+  <text x="710" y="242" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="700">▲ P-256 65</text>
+  <rect x="754" y="226" width="226" height="24" rx="4" fill="#082f49" stroke="#56B4E9" stroke-width="1.2"/>
+  <text x="867" y="242" text-anchor="middle" fill="#e0f2fe" font-size="11" font-weight="700">◆ ML-KEM-768 ct (1,088 B)</text>
+
+  <rect x="994" y="218" width="140" height="32" rx="6" fill="#022c22" stroke="#009E73" stroke-width="1.2"/>
+  <text x="1064" y="238" text-anchor="middle" fill="#a7f3d0" font-size="11" font-weight="800">K_CL ‖ K_PQ (64 B)</text>
+
+  <!-- Group 3: SecP384r1MLKEM1024 -->
+  <rect x="52" y="268" width="1096" height="58" rx="8" fill="#111827" stroke="#009E73" stroke-width="1.3"/>
+  <text x="68" y="292" fill="#a7f3d0" font-size="13.5" font-weight="800">SecP384r1MLKEM1024</text>
+  <text x="68" y="311" fill="#6ee7b7" font-size="11.5" font-family="'SF Mono', Menlo, Consolas, monospace">Group 0x11ED (Cat 5)</text>
+
+  <text x="242" y="285" fill="#cbd5e1" font-size="11" font-weight="700">ClientHello (1,665 B):</text>
+  <rect x="242" y="292" width="102" height="24" rx="4" fill="#451a03" stroke="#E69F00" stroke-width="1.2"/>
+  <text x="293" y="308" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="700">▲ P-384 (97 B)</text>
+  <rect x="346" y="292" width="302" height="24" rx="4" fill="#082f49" stroke="#56B4E9" stroke-width="1.2"/>
+  <text x="497" y="308" text-anchor="middle" fill="#e0f2fe" font-size="11.5" font-weight="700">◆ ML-KEM-1024 ek (1,568 B)</text>
+
+  <text x="668" y="285" fill="#cbd5e1" font-size="11" font-weight="700">ServerHello (1,665 B):</text>
+  <rect x="668" y="292" width="88" height="24" rx="4" fill="#451a03" stroke="#E69F00" stroke-width="1.2"/>
+  <text x="712" y="308" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="700">▲ P-384 97</text>
+  <rect x="758" y="292" width="222" height="24" rx="4" fill="#082f49" stroke="#56B4E9" stroke-width="1.2"/>
+  <text x="869" y="308" text-anchor="middle" fill="#e0f2fe" font-size="11" font-weight="700">◆ ML-KEM-1024 ct (1,568 B)</text>
+
+  <rect x="994" y="284" width="140" height="32" rx="6" fill="#022c22" stroke="#009E73" stroke-width="1.2"/>
+  <text x="1064" y="304" text-anchor="middle" fill="#a7f3d0" font-size="11" font-weight="800">K_CL ‖ K_PQ (80 B)</text>
+
+  <!-- ===================================================================== -->
+  <!-- BAND 2: TLS 1.3 HKDF KEY SCHEDULE COMBINER                             -->
+  <!-- ===================================================================== -->
+  <rect x="36" y="356" width="1128" height="288" rx="12" fill="#0b1220" stroke="#009E73" stroke-width="1.8"/>
+  <rect x="52" y="368" width="466" height="24" rx="12" fill="#022c22" stroke="#009E73" stroke-width="1.1"/>
+  <text x="285" y="384" text-anchor="middle" fill="#a7f3d0" font-size="11.5" font-weight="800">2 · TLS 1.3 KEY SCHEDULE COMBINER (WHY K₁ ‖ K₂ IS SAFE HERE)</text>
+  <text x="1146" y="385" text-anchor="end" fill="#94a3b8" font-size="12">TLS 1.3 key schedule HKDF + full handshake transcript hash acts as a dual-PRF IND-CCA2 combiner</text>
+
+  <!-- Left: Dual Inputs -->
+  <rect x="52" y="406" width="240" height="84" rx="8" fill="#082f49" stroke="#56B4E9" stroke-width="1.4"/>
+  <text x="68" y="428" fill="#e0f2fe" font-size="13" font-weight="800">◆ ML-KEM Shared Secret</text>
+  <text x="68" y="450" fill="#bae6fd" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">K_PQ  [32 bytes]</text>
+  <text x="68" y="472" fill="#94a3b8" font-size="11.5">Quantum-safe (Module-LWE)</text>
+
+  <rect x="52" y="504" width="240" height="84" rx="8" fill="#1f1606" stroke="#E69F00" stroke-width="1.4"/>
+  <text x="68" y="526" fill="#fde68a" font-size="13" font-weight="800">▲ ECDHE Shared Secret</text>
+  <text x="68" y="548" fill="#fde68a" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">K_CL  [32 or 48 bytes]</text>
+  <text x="68" y="570" fill="#94a3b8" font-size="11.5">Classical hedge (X25519 / P-256/384)</text>
+
+  <!-- Arrows merging into Concatenation -->
+  <path d="M 294 448 L 326 448 L 326 496 L 348 496" fill="none" stroke="#56B4E9" stroke-width="2.2" marker-end="url(#aSky)"/>
+  <path d="M 294 546 L 326 546 L 326 496 L 348 496" fill="none" stroke="#E69F00" stroke-width="2.2" marker-end="url(#aAmb)"/>
+
+  <!-- Middle Stage 1: Concatenation -->
+  <rect x="356" y="446" width="196" height="100" rx="8" fill="#111827" stroke="#009E73" stroke-width="1.4"/>
+  <text x="454" y="472" text-anchor="middle" fill="#a7f3d0" font-size="13.5" font-weight="800">Fixed-Length Concat</text>
+  <text x="454" y="498" text-anchor="middle" fill="#e2e8f0" font-size="12.5" font-family="'SF Mono', Menlo, Consolas, monospace">ss = K₁ ‖ K₂</text>
+  <text x="454" y="522" text-anchor="middle" fill="#94a3b8" font-size="11.5">Fixed byte lengths per</text>
+  <text x="454" y="537" text-anchor="middle" fill="#94a3b8" font-size="11.5">group (64 B or 80 B)</text>
+
+  <line x1="554" y1="496" x2="584" y2="496" stroke="#009E73" stroke-width="2.4" marker-end="url(#aTeal)"/>
+
+  <!-- Middle Stage 2: HKDF-Extract -->
+  <rect x="592" y="420" width="248" height="152" rx="8" fill="#022c22" stroke="#009E73" stroke-width="1.6"/>
+  <text x="716" y="444" text-anchor="middle" fill="#a7f3d0" font-size="13.5" font-weight="800">HKDF-Extract (SHA-256/384)</text>
+  <text x="608" y="470" fill="#d1fae5" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">salt = Derive(Early, "derived")</text>
+  <text x="608" y="494" fill="#fde68a" font-size="12" font-weight="700" font-family="'SF Mono', Menlo, Consolas, monospace">HS = HKDF-Extract(salt, ss)</text>
+  <line x1="608" y1="510" x2="824" y2="510" stroke="#065f46" stroke-width="1.2"/>
+  <text x="608" y="532" fill="#a7f3d0" font-size="11.5">Dual-PRF property: output is</text>
+  <text x="608" y="548" fill="#a7f3d0" font-size="11.5">pseudorandom if EITHER K_PQ</text>
+  <text x="608" y="564" fill="#a7f3d0" font-size="11.5">or K_CL remains secret.</text>
+
+  <line x1="842" y1="496" x2="872" y2="496" stroke="#009E73" stroke-width="2.4" marker-end="url(#aTeal)"/>
+
+  <!-- Right Stage 3: Transcript Binding -->
+  <rect x="880" y="406" width="268" height="182" rx="8" fill="#111827" stroke="#56B4E9" stroke-width="1.5"/>
+  <text x="1014" y="430" text-anchor="middle" fill="#56B4E9" font-size="13.5" font-weight="800">✓ Transcript-Bound Traffic Keys</text>
+  <text x="896" y="456" fill="#e2e8f0" font-size="11.5" font-family="'SF Mono', Menlo, Consolas, monospace">Derive-Secret(HS, label,</text>
+  <text x="896" y="474" fill="#bae6fd" font-size="11.5" font-family="'SF Mono', Menlo, Consolas, monospace">  H(ClientHello ‖ ServerHello))</text>
+  <text x="896" y="502" fill="#cbd5e1" font-size="12">Because the transcript hashes BOTH</text>
+  <text x="896" y="520" fill="#cbd5e1" font-size="12">public keys and ciphertexts, TLS 1.3</text>
+  <text x="896" y="538" fill="#cbd5e1" font-size="12">prevents downgrade &amp; ciphertext</text>
+  <text x="896" y="556" fill="#cbd5e1" font-size="12">substitution without an outer X-Wing</text>
+  <text x="896" y="574" fill="#a7f3d0" font-size="12" font-weight="700">combiner hash.</text>
+
+  <!-- Bottom note inside Band 2 -->
+  <text x="52" y="622" fill="#cbd5e1" font-size="12">Compatibility fallback: if a server does not support 0x11EC, it sends a HelloRetryRequest (1 extra RTT) to fall back to classical X25519 or P-256.</text>
+
+  <!-- ===================================================================== -->
+  <!-- BAND 3: MTU & DEPLOYMENT SUMMARY                                       -->
+  <!-- ===================================================================== -->
+  <rect x="36" y="660" width="1128" height="80" rx="10" fill="#0b1220" stroke="#334155" stroke-width="1.4"/>
+  <text x="54" y="683" fill="#f8fafc" font-size="13" font-weight="800">TLS 1.3 KEY-SHARE PAYLOAD vs. ETHERNET MTU (~1,460 B TCP MSS)</text>
+  <text x="1146" y="683" text-anchor="end" fill="#94a3b8" font-size="12">Middlebox &amp; firewall tolerance tested across billions of daily Chrome/Cloudflare connections</text>
+
+  <rect x="54" y="694" width="346" height="36" rx="6" fill="#111827" stroke="#334155" stroke-width="1"/>
+  <text x="227" y="717" text-anchor="middle" fill="#cbd5e1" font-size="11.5"><tspan fill="#fde68a" font-weight="800">Pure X25519</tspan> · 32 B share · 1 TCP packet (~300 B CH)</text>
+
+  <rect x="427" y="694" width="346" height="36" rx="6" fill="#082f49" stroke="#56B4E9" stroke-width="1.2"/>
+  <text x="600" y="717" text-anchor="middle" fill="#e0f2fe" font-size="11.5"><tspan fill="#56B4E9" font-weight="800">X25519MLKEM768</tspan> · 1,216 B · 2 TCP packets (~1.6 KB CH)</text>
+
+  <rect x="800" y="694" width="348" height="36" rx="6" fill="#022c22" stroke="#009E73" stroke-width="1.2"/>
+  <text x="974" y="717" text-anchor="middle" fill="#d1fae5" font-size="11.5"><tspan fill="#34d399" font-weight="800">SecP384r1MLKEM1024</tspan> · 1,665 B · 2 TCP pkts (~2.1 KB CH)</text>
+</svg>

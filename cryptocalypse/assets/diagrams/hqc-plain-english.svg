@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 510" width="1120" height="510" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="t">HQC (Hamming Quasi-Cyclic): Code-based backup KEM to ML-KEM</title>
+  <desc id="d">Plain-English diagram of HQC-1 key encapsulation. Alice picks two sparse secret bit-vectors x and y with very few 1s and publishes a random cyclic vector h alongside s = x + h·y (2,241 bytes for HQC-1). Bob encodes a random seed m using a public concatenated Reed-Muller and Reed-Solomon error-correcting code, then masks the codeword using s and fresh sparse errors to create a 4,433-byte ciphertext (u, v). Alice multiplies u by secret y to strip away the bulk of the mask, leaving only a small sprinkle of errors that the public error-correcting decoder removes cleanly to recover m and shared secret K.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <marker id="aSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#56B4E9"/>
+    </marker>
+    <marker id="aMag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#CC79A7"/>
+    </marker>
+    <marker id="aTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#009E73"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="510" rx="16" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1117" height="507" rx="15" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="36" y="42" fill="#f8fafc" font-size="22" font-weight="800">HQC: Code-based backup KEM built on bits &amp; error correction</text>
+  <text x="36" y="66" fill="#94a3b8" font-size="14">Plain-English view (HQC-1 sizes) · no lattices — hides a public error-correcting codeword under sparse bit noise</text>
+
+  <!-- Legend -->
+  <g transform="translate(728, 22)" font-size="11.5" font-weight="700">
+    <rect x="0" y="0" width="96" height="26" rx="13" fill="#082f49" stroke="#56B4E9" stroke-width="1.2"/>
+    <text x="48" y="17" text-anchor="middle" fill="#bae6fd">◆ Public</text>
+    <rect x="104" y="0" width="134" height="26" rx="13" fill="#451a03" stroke="#E69F00" stroke-width="1.2"/>
+    <text x="171" y="17" text-anchor="middle" fill="#fde68a">▲ Sparse Errors</text>
+    <rect x="246" y="0" width="110" height="26" rx="13" fill="#022c22" stroke="#009E73" stroke-width="1.2"/>
+    <text x="301" y="17" text-anchor="middle" fill="#a7f3d0">✓ Decoded K</text>
+  </g>
+
+  <!-- ALICE COLUMN -->
+  <rect x="36" y="88" width="330" height="356" rx="12" fill="#111827" stroke="#56B4E9" stroke-width="2"/>
+  <text x="201" y="116" text-anchor="middle" fill="#56B4E9" font-size="18" font-weight="800">ALICE (Receiver)</text>
+
+  <!-- Step 1: KeyGen -->
+  <rect x="54" y="132" width="294" height="104" rx="10" fill="#0b1626" stroke="#56B4E9" stroke-width="1.5"/>
+  <text x="70" y="156" fill="#f8fafc" font-size="15" font-weight="800">1 · KeyGen()</text>
+  <text x="332" y="156" text-anchor="end" fill="#E69F00" font-size="13" font-weight="700" font-family="'SF Mono', Menlo, Consolas, monospace">s = x + h·y</text>
+  <text x="70" y="180" fill="#cbd5e1" font-size="13">Picks sparse bit-vectors <tspan fill="#E69F00" font-weight="700">x, y</tspan> (few 1s)</text>
+  <text x="70" y="199" fill="#cbd5e1" font-size="13">and random cyclic vector h (mod Xⁿ−1).</text>
+  <text x="70" y="220" fill="#fde68a" font-size="12.5" font-weight="700">▲ Keeps (x, y) · ◆ sends ek = (h, s)</text>
+
+  <!-- Step 3: Decaps -->
+  <rect x="54" y="252" width="294" height="118" rx="10" fill="#0b1626" stroke="#CC79A7" stroke-width="1.5"/>
+  <text x="70" y="276" fill="#f8fafc" font-size="15" font-weight="800">3 · Decaps(dk, u, v)</text>
+  <text x="70" y="299" fill="#cbd5e1" font-size="13">Subtracts u·y to cancel the huge mask,</text>
+  <text x="70" y="318" fill="#cbd5e1" font-size="13">leaving codeword + a few bit flips.</text>
+  <text x="70" y="339" fill="#a7f3d0" font-size="12.5" font-weight="700">✓ Public RM+RS decoder fixes the flips</text>
+  <text x="70" y="357" fill="#f9a8d4" font-size="12">⊘ Re-encrypts to catch tampered (u, v)</text>
+
+  <!-- Alice Output Pill -->
+  <rect x="74" y="386" width="254" height="42" rx="21" fill="#022c22" stroke="#009E73" stroke-width="2"/>
+  <text x="201" y="412" text-anchor="middle" fill="#a7f3d0" font-size="15" font-weight="800">✓ Shared secret K (32 B)</text>
+
+  <!-- BOB COLUMN -->
+  <rect x="754" y="88" width="330" height="356" rx="12" fill="#111827" stroke="#CC79A7" stroke-width="2"/>
+  <text x="919" y="116" text-anchor="middle" fill="#fbcfe8" font-size="18" font-weight="800">BOB (Sender)</text>
+
+  <!-- Step 2: Encaps -->
+  <rect x="772" y="162" width="294" height="156" rx="10" fill="#1c0d18" stroke="#CC79A7" stroke-width="1.5"/>
+  <text x="788" y="186" fill="#f8fafc" font-size="15" font-weight="800">2 · Encaps(h, s)</text>
+  <text x="788" y="210" fill="#cbd5e1" font-size="13">1. Picks random seed m and encodes it</text>
+  <text x="788" y="228" fill="#cbd5e1" font-size="13">   with a <tspan fill="#bae6fd" font-weight="700">public</tspan> error-correcting code.</text>
+  <text x="788" y="250" fill="#cbd5e1" font-size="13">2. Blankets the codeword with a mask</text>
+  <text x="788" y="268" fill="#cbd5e1" font-size="13">   from s plus fresh sparse noise (r₁, r₂, e).</text>
+  <text x="788" y="294" fill="#fde68a" font-size="12.5" font-weight="700">▲ Without y, mask looks random</text>
+
+  <!-- Bob Output Pill -->
+  <rect x="792" y="386" width="254" height="42" rx="21" fill="#022c22" stroke="#009E73" stroke-width="2"/>
+  <text x="919" y="412" text-anchor="middle" fill="#a7f3d0" font-size="15" font-weight="800">✓ Shared secret K (32 B)</text>
+
+  <!-- NETWORK WIRE -->
+  <line x1="368" y1="184" x2="746" y2="184" stroke="#56B4E9" stroke-width="3" marker-end="url(#aSky)"/>
+  <rect x="424" y="140" width="272" height="34" rx="8" fill="#082f49" stroke="#56B4E9" stroke-width="1.2"/>
+  <text x="560" y="162" text-anchor="middle" fill="#e0f2fe" font-size="13.5" font-weight="700">◆ ek = (h, s)  (2,241 B for HQC-1)</text>
+  <text x="560" y="204" text-anchor="middle" fill="#94a3b8" font-size="12.5">Public key · ~3× larger than ML-KEM</text>
+
+  <line x1="752" y1="296" x2="374" y2="296" stroke="#CC79A7" stroke-width="3" marker-end="url(#aMag)"/>
+  <rect x="424" y="252" width="272" height="34" rx="8" fill="#3b0724" stroke="#CC79A7" stroke-width="1.2"/>
+  <text x="560" y="274" text-anchor="middle" fill="#fce7f3" font-size="13.5" font-weight="700">◆ ct = (u, v)  (4,433 B for HQC-1)</text>
+  <text x="560" y="316" text-anchor="middle" fill="#94a3b8" font-size="12.5">Masked codeword + sparse error vector</text>
+
+  <!-- Why Public Code Callout -->
+  <rect x="396" y="366" width="328" height="66" rx="10" fill="#0f172a" stroke="#009E73" stroke-width="1.4"/>
+  <text x="560" y="389" text-anchor="middle" fill="#a7f3d0" font-size="13" font-weight="800">Why NIST chose HQC as ML-KEM's backup:</text>
+  <text x="560" y="408" text-anchor="middle" fill="#cbd5e1" font-size="12">The code itself is public — immune to hidden-code</text>
+  <text x="560" y="423" text-anchor="middle" fill="#cbd5e1" font-size="12">structural attacks (Goppa) and lattice breaks.</text>
+
+  <!-- Footer -->
+  <rect x="36" y="458" width="1048" height="36" rx="8" fill="#0b1220" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="560" y="481" text-anchor="middle" fill="#94a3b8" font-size="13">Selected by NIST in March 2025 (draft FIPS 207). Security relies on Quasi-Cyclic Syndrome Decoding (QCSD), completely independent of lattices.</text>
+</svg>

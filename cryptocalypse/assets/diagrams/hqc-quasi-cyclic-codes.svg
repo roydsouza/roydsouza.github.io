@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="t">HQC Internals: Quasi-Cyclic Codes, RM+RS Decoding, and FO KEM</title>
+  <desc id="d">Technical architecture of HQC (Hamming Quasi-Cyclic, NIST Round 4 selected March 2025, draft FIPS 207) over the binary cyclic polynomial ring R = F_2[X]/(X^n - 1). Layer 1 (HQC-PKE, IND-CPA): KeyGen samples sparse weight-w secret bit-vectors x, y and publishes (h, s = x + h·y); Encrypt encodes seed m via concatenated Reed-Muller and Reed-Solomon code G_RM∘RS and computes u = r1 + h·r2 and v = m·G + Trunc(s·r2 + e); Decrypt forms v - Trunc(u·y) = m·G + (x·r2 - y·r1 + e) and runs constant-time RM soft decoding followed by RS algebraic decoding with decryption failure rate below 2^-lambda. Layer 2 wraps HQC-PKE in a Fujisaki-Okamoto transform (deterministic salt-derived randomness, re-encryption check c == c', and implicit rejection) for IND-CCA2 security. Footer lists HQC-1, HQC-3, and HQC-5 parameter sizes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <marker id="aSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#56B4E9"/>
+    </marker>
+    <marker id="aAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#E69F00"/>
+    </marker>
+    <marker id="aTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#009E73"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="760" rx="16" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1197" height="757" rx="15" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="36" y="42" fill="#f8fafc" font-size="22" font-weight="800">HQC Internals: Quasi-Cyclic Ring, RM∘RS Codes &amp; FO Wrapper</text>
+  <text x="36" y="66" fill="#94a3b8" font-size="13.5">Binary cyclic ring R = F_2[X] / (X^n − 1) · Hamming-weight sparse vectors · Public concatenated Reed–Muller + Reed–Solomon code</text>
+
+  <!-- Legend -->
+  <g transform="translate(760, 22)" font-size="11.5" font-weight="700">
+    <rect x="0" y="0" width="96" height="26" rx="13" fill="#082f49" stroke="#56B4E9" stroke-width="1.2"/>
+    <text x="48" y="17" text-anchor="middle" fill="#bae6fd">◆ Public</text>
+    <rect x="104" y="0" width="106" height="26" rx="13" fill="#451a03" stroke="#E69F00" stroke-width="1.2"/>
+    <text x="157" y="17" text-anchor="middle" fill="#fde68a">▲ Sparse</text>
+    <rect x="218" y="0" width="92" height="26" rx="13" fill="#022c22" stroke="#009E73" stroke-width="1.2"/>
+    <text x="264" y="17" text-anchor="middle" fill="#a7f3d0">✓ Match</text>
+    <rect x="318" y="0" width="88" height="26" rx="13" fill="#3b0724" stroke="#CC79A7" stroke-width="1.2"/>
+    <text x="362" y="17" text-anchor="middle" fill="#fbcfe8">⊘ Reject</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- LAYER 1: HQC-PKE INNER ENGINE                                          -->
+  <!-- ===================================================================== -->
+  <rect x="36" y="88" width="1128" height="262" rx="12" fill="#0b1220" stroke="#CC79A7" stroke-width="1.8"/>
+  <rect x="52" y="100" width="430" height="24" rx="12" fill="#3b0724" stroke="#CC79A7" stroke-width="1.1"/>
+  <text x="267" y="116" text-anchor="middle" fill="#fbcfe8" font-size="11.5" font-weight="800">LAYER 1 · HQC-PKE (QUASI-CYCLIC SYNDROME DECODING)</text>
+  <text x="1146" y="117" text-anchor="end" fill="#94a3b8" font-size="12">All arithmetic is XOR (+) and cyclic bit-polynomial multiplication (·) mod Xⁿ − 1</text>
+
+  <!-- Card 1A: KeyGen -->
+  <rect x="52" y="136" width="346" height="198" rx="10" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <text x="68" y="160" fill="#56B4E9" font-size="15" font-weight="800" font-family="'SF Mono', Menlo, Consolas, monospace">HQC-PKE.KeyGen()</text>
+  <text x="68" y="184" fill="#cbd5e1" font-size="12.5">1. Expand random cyclic <tspan fill="#56B4E9" font-weight="700">h</tspan> ∈ R from seed</text>
+  <text x="68" y="206" fill="#cbd5e1" font-size="12.5">2. Sample sparse <tspan fill="#E69F00" font-weight="700">x, y</tspan> ∈ R of weight w</text>
+  <text x="68" y="226" fill="#94a3b8" font-size="11.5">   (only w bits are 1 out of n ≈ 17k–57k)</text>
+  <text x="68" y="250" fill="#fde68a" font-size="13" font-weight="700" font-family="'SF Mono', Menlo, Consolas, monospace">3. s = x + h·y   in R</text>
+  <line x1="68" y1="266" x2="382" y2="266" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="68" y="288" fill="#bae6fd" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">◆ ek_PKE = (seed_h, s)</text>
+  <text x="68" y="310" fill="#fde68a" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">▲ dk_PKE = (seed_xy → x, y)</text>
+
+  <line x1="400" y1="235" x2="420" y2="235" stroke="#56B4E9" stroke-width="2.2" marker-end="url(#aSky)"/>
+
+  <!-- Card 1B: Encrypt -->
+  <rect x="427" y="136" width="346" height="198" rx="10" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <text x="443" y="160" fill="#56B4E9" font-size="15" font-weight="800" font-family="'SF Mono', Menlo, Consolas, monospace">HQC-PKE.Encrypt(ek, m, θ)</text>
+  <text x="443" y="184" fill="#cbd5e1" font-size="12.5">1. Sparse <tspan fill="#E69F00" font-weight="700">r₁, r₂</tspan> (wt w_r), <tspan fill="#E69F00" font-weight="700">e</tspan> (wt w_e) ← θ</text>
+  <text x="443" y="206" fill="#bae6fd" font-size="12.5">2. Public <tspan font-weight="700">RM ∘ RS</tspan> encodes m → <tspan font-family="'SF Mono', Menlo, Consolas, monospace">m·G</tspan></text>
+  <text x="443" y="230" fill="#e2e8f0" font-size="12.5" font-family="'SF Mono', Menlo, Consolas, monospace">3. u = r₁ + h·r₂</text>
+  <text x="443" y="252" fill="#e2e8f0" font-size="12.5" font-family="'SF Mono', Menlo, Consolas, monospace">4. v = m·G + Trunc(s·r₂ + e)</text>
+  <line x1="443" y1="266" x2="757" y2="266" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="443" y="288" fill="#bae6fd" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">◆ c = (u, v)</text>
+  <text x="443" y="310" fill="#94a3b8" font-size="11.5">Public code G has no secret trapdoor to leak</text>
+
+  <line x1="775" y1="235" x2="795" y2="235" stroke="#56B4E9" stroke-width="2.2" marker-end="url(#aSky)"/>
+
+  <!-- Card 1C: Decrypt -->
+  <rect x="802" y="136" width="346" height="198" rx="10" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <text x="818" y="160" fill="#56B4E9" font-size="15" font-weight="800" font-family="'SF Mono', Menlo, Consolas, monospace">HQC-PKE.Decrypt(dk, u, v)</text>
+  <text x="818" y="184" fill="#e2e8f0" font-size="12.5" font-family="'SF Mono', Menlo, Consolas, monospace">1. w = v − Trunc(u·y)</text>
+  <text x="818" y="206" fill="#cbd5e1" font-size="12">   <tspan fill="#94a3b8">h·r₂·y cancels:</tspan></text>
+  <text x="818" y="226" fill="#fde68a" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">   w = m·G + (x·r₂ − y·r₁ + e)</text>
+  <text x="818" y="250" fill="#a7f3d0" font-size="12.5" font-weight="700">2. Decode_RS(Decode_RM(w)) → m′</text>
+  <line x1="818" y1="266" x2="1132" y2="266" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="818" y="288" fill="#a7f3d0" font-size="12">✓ DFR &lt; 2⁻¹²⁸ / 2⁻¹⁹² / 2⁻²⁵⁶ by design</text>
+  <text x="818" y="310" fill="#fbcfe8" font-size="11.5">⊘ RS/RM decoder MUST run in constant time</text>
+
+  <!-- ===================================================================== -->
+  <!-- LAYER 2: FO WRAPPER & ERROR-CORRECTION DETAIL                          -->
+  <!-- ===================================================================== -->
+  <rect x="36" y="366" width="1128" height="278" rx="12" fill="#0b1220" stroke="#009E73" stroke-width="1.8"/>
+  <rect x="52" y="378" width="460" height="24" rx="12" fill="#022c22" stroke="#009E73" stroke-width="1.1"/>
+  <text x="282" y="394" text-anchor="middle" fill="#a7f3d0" font-size="11.5" font-weight="800">LAYER 2 · FUJISAKI–OKAMOTO KEM (IND-CCA2) &amp; DECODER</text>
+  <text x="1146" y="395" text-anchor="end" fill="#94a3b8" font-size="12">Re-encryption stops active failure-boosting probes</text>
+
+  <!-- Left: Concatenated Code Pipeline -->
+  <rect x="52" y="414" width="380" height="214" rx="10" fill="#111827" stroke="#56B4E9" stroke-width="1.4"/>
+  <text x="68" y="438" fill="#56B4E9" font-size="14" font-weight="800">Inside the Public RM ∘ RS Code</text>
+  <text x="68" y="462" fill="#cbd5e1" font-size="12">• <tspan fill="#f8fafc" font-weight="700">Outer Reed–Solomon (RS):</tspan> byte-level symbols</text>
+  <text x="68" y="480" fill="#cbd5e1" font-size="12">  in GF(2⁸); fixes burst symbol errors cleanly.</text>
+  <text x="68" y="504" fill="#cbd5e1" font-size="12">• <tspan fill="#f8fafc" font-weight="700">Inner Duplicated Reed–Muller (RM):</tspan> maps each</text>
+  <text x="68" y="522" fill="#cbd5e1" font-size="12">  RS byte into a long bit block; Hadamard transform</text>
+  <text x="68" y="540" fill="#cbd5e1" font-size="12">  performs fast soft-decision decoding.</text>
+  <rect x="68" y="560" width="348" height="52" rx="8" fill="#082f49" stroke="#56B4E9" stroke-width="1.1"/>
+  <text x="242" y="581" text-anchor="middle" fill="#e0f2fe" font-size="12" font-weight="700">Why error weight stays small for Alice:</text>
+  <text x="242" y="599" text-anchor="middle" fill="#bae6fd" font-size="11.5">x, y, r₁, r₂, e are all sparse → x·r₂ − y·r₁ + e is sparse!</text>
+
+  <!-- Right: FO Encaps & Decaps -->
+  <rect x="448" y="414" width="700" height="214" rx="10" fill="#111827" stroke="#009E73" stroke-width="1.4"/>
+  <text x="464" y="438" fill="#a7f3d0" font-size="14" font-weight="800">HQC-KEM (FO Transform with Implicit Rejection)</text>
+
+  <rect x="464" y="454" width="204" height="122" rx="8" fill="#0b1626" stroke="#56B4E9" stroke-width="1.2"/>
+  <text x="478" y="476" fill="#56B4E9" font-size="12.5" font-weight="800">1 · Encaps(ek)</text>
+  <text x="478" y="498" fill="#cbd5e1" font-size="11.5">m ← RBG; salt ← RBG</text>
+  <text x="478" y="518" fill="#e2e8f0" font-size="11.5" font-family="'SF Mono', Menlo, Consolas, monospace">(K, θ) = G(m‖ek‖salt)</text>
+  <text x="478" y="538" fill="#e2e8f0" font-size="11.5" font-family="'SF Mono', Menlo, Consolas, monospace">c = PKE.Enc(ek, m, θ)</text>
+  <text x="478" y="560" fill="#a7f3d0" font-size="11.5" font-weight="700">Send (c, salt), keep K</text>
+
+  <line x1="670" y1="515" x2="690" y2="515" stroke="#E69F00" stroke-width="2" marker-end="url(#aAmb)"/>
+
+  <rect x="698" y="454" width="204" height="122" rx="8" fill="#1f1606" stroke="#E69F00" stroke-width="1.2"/>
+  <text x="712" y="476" fill="#fde68a" font-size="12.5" font-weight="800">2 · Decaps &amp; Re-Enc</text>
+  <text x="712" y="498" fill="#e2e8f0" font-size="11.5" font-family="'SF Mono', Menlo, Consolas, monospace">m′ = PKE.Dec(dk, c)</text>
+  <text x="712" y="518" fill="#e2e8f0" font-size="11.5" font-family="'SF Mono', Menlo, Consolas, monospace">(K′, θ′) = G(m′‖ek‖salt)</text>
+  <text x="712" y="538" fill="#e2e8f0" font-size="11.5" font-family="'SF Mono', Menlo, Consolas, monospace">c′ = PKE.Enc(ek, m′, θ′)</text>
+  <text x="712" y="560" fill="#fde68a" font-size="11.5">Also hash K̄ = J(σ‖c)</text>
+
+  <line x1="904" y1="515" x2="924" y2="515" stroke="#009E73" stroke-width="2" marker-end="url(#aTeal)"/>
+
+  <rect x="932" y="454" width="200" height="122" rx="8" fill="#0f172a" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="946" y="476" fill="#f8fafc" font-size="12.5" font-weight="800">3 · Constant-Time</text>
+  <rect x="944" y="488" width="176" height="34" rx="6" fill="#022c22" stroke="#009E73" stroke-width="1.3"/>
+  <text x="1032" y="510" text-anchor="middle" fill="#a7f3d0" font-size="12" font-weight="800">✓ c == c′ → K′</text>
+  <rect x="944" y="530" width="176" height="34" rx="6" fill="#3b0724" stroke="#CC79A7" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <text x="1032" y="552" text-anchor="middle" fill="#fbcfe8" font-size="12" font-weight="800">⊘ c ≠ c′ → K̄</text>
+
+  <text x="464" y="608" fill="#cbd5e1" font-size="12">Security reduces cleanly to Quasi-Cyclic Syndrome Decoding (QCSD) + low DFR — zero hidden-Goppa code structure.</text>
+
+  <!-- ===================================================================== -->
+  <!-- BAND 3: PARAMETER SETS                                                 -->
+  <!-- ===================================================================== -->
+  <rect x="36" y="660" width="1128" height="80" rx="10" fill="#0b1220" stroke="#334155" stroke-width="1.4"/>
+  <text x="54" y="683" fill="#f8fafc" font-size="13" font-weight="800">HQC PARAMETER SETS (NIST SELECTED MAR 2025 · DRAFT FIPS 207)</text>
+  <text x="1146" y="683" text-anchor="end" fill="#94a3b8" font-size="12">Sizes per IETF draft-na-cfrg-hqc-pqc-00; final encodings pending FIPS 207</text>
+
+  <rect x="54" y="694" width="346" height="36" rx="6" fill="#111827" stroke="#334155" stroke-width="1"/>
+  <text x="227" y="717" text-anchor="middle" fill="#cbd5e1" font-size="11.5"><tspan fill="#CC79A7" font-weight="800">HQC-1</tspan> · Cat 1 · ek 2,241 B · ct 4,433 B</text>
+
+  <rect x="427" y="694" width="346" height="36" rx="6" fill="#3b0724" stroke="#CC79A7" stroke-width="1.2"/>
+  <text x="600" y="717" text-anchor="middle" fill="#fce7f3" font-size="11.5"><tspan fill="#f9a8d4" font-weight="800">HQC-3</tspan> · Cat 3 · ek 4,514 B · ct 8,978 B</text>
+
+  <rect x="800" y="694" width="348" height="36" rx="6" fill="#022c22" stroke="#009E73" stroke-width="1.2"/>
+  <text x="974" y="717" text-anchor="middle" fill="#d1fae5" font-size="11.5"><tspan fill="#34d399" font-weight="800">HQC-5</tspan> · Cat 5 · ek 7,237 B · ct 14,421 B</text>
+</svg>

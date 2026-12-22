@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 510" width="1120" height="510" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="t">FN-DSA (Falcon / draft FIPS 206): Compact hash-and-sign lattice signatures</title>
+  <desc id="d">Plain-English diagram of FN-DSA (Falcon). The signer holds a secret short "good" basis for an NTRU lattice while publishing one scrambled polynomial h ("bad" basis). To sign a message M, the signer hashes M with a 40-byte salt into a target point c, then uses discrete Gaussian sampling over a Fast Fourier tree to pick a nearby lattice point without revealing the shape of the secret basis. The short difference vector s2 is compressed to about 666 bytes for FN-DSA-512 (plus 897-byte public key, fitting pk plus sig in one 1,500-byte Ethernet packet). The verifier recovers s1 from h and checks that (s1, s2) is short.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <marker id="aSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#56B4E9"/>
+    </marker>
+    <marker id="aAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#E69F00"/>
+    </marker>
+    <marker id="aTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#009E73"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="510" rx="16" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1117" height="507" rx="15" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="36" y="42" fill="#f8fafc" font-size="22" font-weight="800">FN-DSA (Falcon): Ultra-compact hash-and-sign lattice signatures</text>
+  <text x="36" y="66" fill="#94a3b8" font-size="14">Plain-English view (FN-DSA-512) · find a lattice point close to a hashed target using a secret "good" basis</text>
+
+  <!-- Legend -->
+  <g transform="translate(744, 22)" font-size="11.5" font-weight="700">
+    <rect x="0" y="0" width="96" height="26" rx="13" fill="#082f49" stroke="#56B4E9" stroke-width="1.2"/>
+    <text x="48" y="17" text-anchor="middle" fill="#bae6fd">◆ Public h</text>
+    <rect x="104" y="0" width="118" height="26" rx="13" fill="#451a03" stroke="#E69F00" stroke-width="1.2"/>
+    <text x="163" y="17" text-anchor="middle" fill="#fde68a">▲ Good Basis</text>
+    <rect x="230" y="0" width="110" height="26" rx="13" fill="#022c22" stroke="#009E73" stroke-width="1.2"/>
+    <text x="285" y="17" text-anchor="middle" fill="#a7f3d0">✓ Short Sig</text>
+  </g>
+
+  <!-- PANEL 1: Good vs Bad Basis -->
+  <rect x="36" y="88" width="330" height="356" rx="12" fill="#111827" stroke="#E69F00" stroke-width="1.8"/>
+  <text x="56" y="116" fill="#fde68a" font-size="17" font-weight="800">1 · Secret Trapdoor Basis</text>
+
+  <!-- Mini visual lattice grid -->
+  <rect x="54" y="132" width="294" height="162" rx="10" fill="#0b1220" stroke="#334155" stroke-width="1.3"/>
+  <!-- Lattice dots -->
+  <g fill="#475569">
+    <circle cx="90" cy="162" r="3"/><circle cx="140" cy="162" r="3"/><circle cx="190" cy="162" r="3"/><circle cx="240" cy="162" r="3"/><circle cx="290" cy="162" r="3"/>
+    <circle cx="90" cy="202" r="3"/><circle cx="140" cy="202" r="3"/><circle cx="190" cy="202" r="3"/><circle cx="240" cy="202" r="3"/><circle cx="290" cy="202" r="3"/>
+    <circle cx="90" cy="242" r="3"/><circle cx="140" cy="242" r="3"/><circle cx="190" cy="242" r="3"/><circle cx="240" cy="242" r="3"/><circle cx="290" cy="242" r="3"/>
+  </g>
+  <!-- Spherical Gaussian cloud around target -->
+  <circle cx="212" cy="184" r="36" fill="#009E73" fill-opacity="0.16" stroke="#009E73" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <!-- Target point c -->
+  <circle cx="212" cy="184" r="5.5" fill="#CC79A7"/>
+  <text x="224" y="176" fill="#fbcfe8" font-size="11.5" font-weight="800">target c</text>
+  <!-- Good short basis arrows from origin (140,242) -->
+  <line x1="140" y1="242" x2="186" y2="242" stroke="#E69F00" stroke-width="2.4" marker-end="url(#aAmb)"/>
+  <line x1="140" y1="242" x2="140" y2="206" stroke="#E69F00" stroke-width="2.4" marker-end="url(#aAmb)"/>
+  <text x="72" y="276" fill="#fde68a" font-size="11.5" font-weight="700">▲ Short basis B</text>
+  <!-- Short signature difference vector from (190,202) to target (212,184) -->
+  <line x1="190" y1="202" x2="208" y2="187" stroke="#009E73" stroke-width="2.6"/>
+  <circle cx="190" cy="202" r="4.5" fill="#009E73"/>
+  <text x="198" y="276" fill="#a7f3d0" font-size="11.5" font-weight="700">✓ Spherical pick</text>
+
+  <rect x="54" y="308" width="294" height="118" rx="10" fill="#1f1606" stroke="#E69F00" stroke-width="1.3"/>
+  <text x="70" y="330" fill="#fde68a" font-size="13.5" font-weight="800">Why Gaussian Sampling Matters</text>
+  <text x="70" y="352" fill="#cbd5e1" font-size="12.5">Naive "nearest-point" rounding leaks</text>
+  <text x="70" y="370" fill="#cbd5e1" font-size="12.5">the shape of secret basis B (breaking</text>
+  <text x="70" y="388" fill="#cbd5e1" font-size="12.5">older GGH &amp; NTRUSign). A spherical</text>
+  <text x="70" y="406" fill="#fde68a" font-size="12.5" font-weight="700">discrete Gaussian hides B completely.</text>
+
+  <line x1="368" y1="266" x2="404" y2="266" stroke="#E69F00" stroke-width="2.5" marker-end="url(#aAmb)"/>
+
+  <!-- PANEL 2: Sign -->
+  <rect x="412" y="88" width="332" height="356" rx="12" fill="#111827" stroke="#009E73" stroke-width="1.8"/>
+  <text x="432" y="116" fill="#a7f3d0" font-size="17" font-weight="800">2 · Hash-and-Sign (FFT Tree)</text>
+
+  <rect x="430" y="132" width="296" height="82" rx="10" fill="#0b1626" stroke="#56B4E9" stroke-width="1.3"/>
+  <text x="444" y="155" fill="#56B4E9" font-size="13.5" font-weight="800">Step A · Hash Message to Target</text>
+  <text x="444" y="177" fill="#cbd5e1" font-size="12.5">Mix 40 B random salt r with M →</text>
+  <text x="444" y="198" fill="#bae6fd" font-size="12.5" font-family="'SF Mono', Menlo, Consolas, monospace">c = HashToPoint(r ‖ M)</text>
+
+  <rect x="430" y="228" width="296" height="106" rx="10" fill="#022c22" stroke="#009E73" stroke-width="1.4"/>
+  <text x="444" y="251" fill="#a7f3d0" font-size="13.5" font-weight="800">Step B · Fast Fourier Sampling</text>
+  <text x="444" y="273" fill="#cbd5e1" font-size="12.5">Walk the precomputed FFT tree to</text>
+  <text x="444" y="291" fill="#cbd5e1" font-size="12.5">sample a short pair (s₁, s₂) with:</text>
+  <text x="444" y="314" fill="#d1fae5" font-size="12.5" font-weight="700" font-family="'SF Mono', Menlo, Consolas, monospace">s₁ + s₂·h ≡ c (mod 12289)</text>
+
+  <rect x="430" y="348" width="296" height="78" rx="10" fill="#1c0d18" stroke="#CC79A7" stroke-width="1.3"/>
+  <text x="444" y="370" fill="#fbcfe8" font-size="13" font-weight="800">⊘ The Implementation Catch</text>
+  <text x="444" y="391" fill="#cbd5e1" font-size="12">Signing uses 64-bit floating point</text>
+  <text x="444" y="409" fill="#cbd5e1" font-size="12">— hard to make constant-time on CPUs.</text>
+
+  <line x1="746" y1="266" x2="782" y2="266" stroke="#009E73" stroke-width="2.5" marker-end="url(#aTeal)"/>
+
+  <!-- PANEL 3: Compact Verify -->
+  <rect x="790" y="88" width="294" height="356" rx="12" fill="#111827" stroke="#56B4E9" stroke-width="1.8"/>
+  <text x="937" y="116" text-anchor="middle" fill="#56B4E9" font-size="17" font-weight="800">3 · Tiny Verify (No Floats)</text>
+
+  <rect x="808" y="132" width="258" height="92" rx="10" fill="#082f49" stroke="#56B4E9" stroke-width="1.3"/>
+  <text x="822" y="155" fill="#e0f2fe" font-size="13.5" font-weight="800">◆ Only Send (r, compressed s₂)</text>
+  <text x="822" y="177" fill="#bae6fd" font-size="12.5">Public key h:  897 B (FN-DSA-512)</text>
+  <text x="822" y="196" fill="#bae6fd" font-size="12.5">Signature:    ~666 B (compressed)</text>
+  <text x="822" y="214" fill="#a7f3d0" font-size="11.5" font-weight="700">✓ Smallest lattice pk + sig!</text>
+
+  <rect x="808" y="238" width="258" height="122" rx="10" fill="#0b1626" stroke="#334155" stroke-width="1.3"/>
+  <text x="822" y="261" fill="#f8fafc" font-size="13.5" font-weight="800">Fast Integer-Only Verification</text>
+  <text x="822" y="283" fill="#cbd5e1" font-size="12">1. Recompute c = HashToPoint(r ‖ M)</text>
+  <text x="822" y="303" fill="#bae6fd" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">2. s₁ = c − s₂·h mod 12289</text>
+  <text x="822" y="324" fill="#cbd5e1" font-size="12">3. Check ‖s₁‖² + ‖s₂‖² ≤ ⌊β²⌋</text>
+  <text x="822" y="346" fill="#94a3b8" font-size="11.5">(Only one fast NTT multiply — no floats!)</text>
+
+  <rect x="808" y="376" width="258" height="48" rx="24" fill="#022c22" stroke="#009E73" stroke-width="1.8"/>
+  <text x="937" y="405" text-anchor="middle" fill="#a7f3d0" font-size="14" font-weight="800">✓ Short Pair → Valid Signature</text>
+
+  <!-- Footer -->
+  <rect x="36" y="458" width="1048" height="36" rx="8" fill="#0b1220" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="560" y="481" text-anchor="middle" fill="#94a3b8" font-size="13">Compactness champion for DNSSEC and constrained certs: FN-DSA-512 (~666 B) is ~3.6× smaller than ML-DSA-44 (2,420 B).</text>
+</svg>

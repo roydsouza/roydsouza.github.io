@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 510" width="1120" height="510" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="t">Hybrid KEMs for TLS 1.3 (X25519MLKEM768): Two locks in one handshake</title>
+  <desc id="d">Plain-English diagram of a TLS 1.3 hybrid post-quantum handshake using X25519MLKEM768. In ClientHello, the client sends both an ML-KEM-768 encapsulation key (1,184 bytes) and an X25519 public share (32 bytes) concatenated into one 1,216-byte KeyShareEntry. In ServerHello, the server replies with the ML-KEM-768 ciphertext (1,088 bytes) plus its X25519 share (32 bytes), totaling 1,120 bytes. Both sides compute two independent 32-byte secrets (K_PQ and K_X25519) and feed the 64-byte concatenation into TLS 1.3 HKDF so an attacker must break both algorithms to recover session keys.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <marker id="aSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#56B4E9"/>
+    </marker>
+    <marker id="aMag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#CC79A7"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="510" rx="16" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1117" height="507" rx="15" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="36" y="42" fill="#f8fafc" font-size="22" font-weight="800">TLS 1.3 Hybrid Handshake: Two locks in one round trip</text>
+  <text x="36" y="66" fill="#94a3b8" font-size="14">Plain-English view (X25519MLKEM768) · combines classical ECDHE with ML-KEM-768 so breaking one still leaves traffic safe</text>
+
+  <!-- Legend -->
+  <g transform="translate(724, 22)" font-size="11.5" font-weight="700">
+    <rect x="0" y="0" width="106" height="26" rx="13" fill="#082f49" stroke="#56B4E9" stroke-width="1.2"/>
+    <text x="53" y="17" text-anchor="middle" fill="#bae6fd">◆ PQ (ML-KEM)</text>
+    <rect x="114" y="0" width="118" height="26" rx="13" fill="#451a03" stroke="#E69F00" stroke-width="1.2"/>
+    <text x="173" y="17" text-anchor="middle" fill="#fde68a">▲ Classical (EC)</text>
+    <rect x="240" y="0" width="118" height="26" rx="13" fill="#022c22" stroke="#009E73" stroke-width="1.2"/>
+    <text x="299" y="17" text-anchor="middle" fill="#a7f3d0">✓ Combined Key</text>
+  </g>
+
+  <!-- CLIENT COLUMN -->
+  <rect x="36" y="88" width="320" height="356" rx="12" fill="#111827" stroke="#56B4E9" stroke-width="2"/>
+  <text x="196" y="116" text-anchor="middle" fill="#56B4E9" font-size="18" font-weight="800">CLIENT (Browser / App)</text>
+
+  <rect x="54" y="132" width="284" height="106" rx="10" fill="#0b1626" stroke="#56B4E9" stroke-width="1.5"/>
+  <text x="70" y="155" fill="#f8fafc" font-size="14.5" font-weight="800">1 · Generate Two Key Pairs</text>
+  <text x="70" y="178" fill="#bae6fd" font-size="12.5">◆ ML-KEM-768: (ek_PQ [1,184 B], dk)</text>
+  <text x="70" y="198" fill="#fde68a" font-size="12.5">▲ X25519:     (pk_CL [32 B], sk)</text>
+  <text x="70" y="222" fill="#94a3b8" font-size="12">Concatenate into one TLS KeyShare</text>
+
+  <rect x="54" y="254" width="284" height="114" rx="10" fill="#0b1626" stroke="#CC79A7" stroke-width="1.5"/>
+  <text x="70" y="277" fill="#f8fafc" font-size="14.5" font-weight="800">3 · Unwrap Both Secrets</text>
+  <text x="70" y="300" fill="#bae6fd" font-size="12.5">◆ K_PQ = ML-KEM.Decaps(dk, ct_PQ)</text>
+  <text x="70" y="320" fill="#fde68a" font-size="12.5">▲ K_CL = X25519(sk, pk_S)</text>
+  <text x="70" y="344" fill="#a7f3d0" font-size="12.5" font-weight="700">✓ Feed K_PQ ‖ K_CL (64 B) → HKDF</text>
+
+  <rect x="70" y="384" width="252" height="44" rx="22" fill="#022c22" stroke="#009E73" stroke-width="2"/>
+  <text x="196" y="411" text-anchor="middle" fill="#a7f3d0" font-size="14" font-weight="800">✓ TLS 1.3 Session Traffic Keys</text>
+
+  <!-- SERVER COLUMN -->
+  <rect x="764" y="88" width="320" height="356" rx="12" fill="#111827" stroke="#CC79A7" stroke-width="2"/>
+  <text x="924" y="116" text-anchor="middle" fill="#fbcfe8" font-size="18" font-weight="800">SERVER (Edge / Cloud)</text>
+
+  <rect x="782" y="164" width="284" height="154" rx="10" fill="#1c0d18" stroke="#CC79A7" stroke-width="1.5"/>
+  <text x="798" y="188" fill="#f8fafc" font-size="14.5" font-weight="800">2 · Encaps + ECDHE</text>
+  <text x="798" y="212" fill="#bae6fd" font-size="12.5">◆ (K_PQ, ct_PQ) = Encaps(ek_PQ)</text>
+  <text x="798" y="232" fill="#fde68a" font-size="12.5">▲ Ephemeral X25519 (pk_S, sk_S)</text>
+  <text x="798" y="252" fill="#fde68a" font-size="12.5">▲ K_CL = X25519(sk_S, pk_CL)</text>
+  <text x="798" y="278" fill="#a7f3d0" font-size="12.5" font-weight="700">✓ Feed K_PQ ‖ K_CL (64 B) → HKDF</text>
+  <text x="798" y="302" fill="#94a3b8" font-size="11.5">Same 1-RTT latency as classical TLS 1.3</text>
+
+  <rect x="798" y="384" width="252" height="44" rx="22" fill="#022c22" stroke="#009E73" stroke-width="2"/>
+  <text x="924" y="411" text-anchor="middle" fill="#a7f3d0" font-size="14" font-weight="800">✓ TLS 1.3 Session Traffic Keys</text>
+
+  <!-- NETWORK WIRE -->
+  <!-- ClientHello -->
+  <line x1="358" y1="184" x2="756" y2="184" stroke="#56B4E9" stroke-width="3" marker-end="url(#aSky)"/>
+  <rect x="394" y="128" width="332" height="44" rx="8" fill="#082f49" stroke="#56B4E9" stroke-width="1.3"/>
+  <text x="560" y="147" text-anchor="middle" fill="#e0f2fe" font-size="13" font-weight="800">ClientHello · KeyShare (1,216 B)</text>
+  <text x="560" y="164" text-anchor="middle" fill="#bae6fd" font-size="11.5">◆ ek_MLKEM768 [1,184 B]  ‖  ▲ pk_X25519 [32 B]</text>
+  <text x="560" y="203" text-anchor="middle" fill="#fde68a" font-size="11.5" font-weight="700">Note: pushes ClientHello past 1 Ethernet packet (~1,400 B)</text>
+
+  <!-- ServerHello -->
+  <line x1="762" y1="296" x2="364" y2="296" stroke="#CC79A7" stroke-width="3" marker-end="url(#aMag)"/>
+  <rect x="400" y="240" width="320" height="44" rx="8" fill="#3b0724" stroke="#CC79A7" stroke-width="1.3"/>
+  <text x="560" y="259" text-anchor="middle" fill="#fce7f3" font-size="13" font-weight="800">ServerHello · KeyShare (1,120 B)</text>
+  <text x="560" y="276" text-anchor="middle" fill="#f9a8d4" font-size="11.5">◆ ct_MLKEM768 [1,088 B]  ‖  ▲ pk_X25519 [32 B]</text>
+  <text x="560" y="315" text-anchor="middle" fill="#94a3b8" font-size="11.5">ServerHello + EncryptedExtensions + Certs follow immediately</text>
+
+  <!-- Hedge Guarantee Box -->
+  <rect x="386" y="352" width="348" height="78" rx="10" fill="#0f172a" stroke="#009E73" stroke-width="1.5"/>
+  <text x="560" y="375" text-anchor="middle" fill="#a7f3d0" font-size="13" font-weight="800">Why Hybrid Wins During Transition:</text>
+  <text x="560" y="395" text-anchor="middle" fill="#cbd5e1" font-size="12">• If X25519 falls (quantum or Curve Alarm) → ML-KEM holds.</text>
+  <text x="560" y="414" text-anchor="middle" fill="#cbd5e1" font-size="12">• If ML-KEM ever had a flaw → X25519 still protects today.</text>
+
+  <!-- Footer -->
+  <rect x="36" y="458" width="1048" height="36" rx="8" fill="#0b1220" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="560" y="481" text-anchor="middle" fill="#94a3b8" font-size="12.5">Default in Go 1.24, OpenSSL 3.5, Apple iOS/macOS 26, and Cloudflare (73% of browser connections PQ, Dec 2026) · group 0x11EC.</text>
+</svg>

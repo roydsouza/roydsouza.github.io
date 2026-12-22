@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 510" width="1120" height="510" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="t">Composite Post-Quantum Signatures in X.509 and CMS: Two signatures welded as one</title>
+  <desc id="d">Plain-English diagram of IETF LAMPS composite post-quantum signatures (such as ML-DSA plus ECDSA or Ed25519) in X.509 certificates and CMS. One single algorithm OID packages both a post-quantum key and a classical key into one public key, and both signatures into one SignatureValue. To verify, BOTH signatures must pass an AND gate over a domain-separated message, preventing an attacker from stripping the post-quantum half or replaying the classical signature elsewhere. Also notes pure PQ options (ML-DSA, SLH-DSA, and HSS/LMS in CMS) and the certificate-chain size challenge.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <marker id="aSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#56B4E9"/>
+    </marker>
+    <marker id="aAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#E69F00"/>
+    </marker>
+    <marker id="aTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#009E73"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="510" rx="16" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1117" height="507" rx="15" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="36" y="42" fill="#f8fafc" font-size="21" font-weight="800">Composite Signatures (X.509 &amp; CMS): Two welded as one</text>
+  <text x="36" y="66" fill="#94a3b8" font-size="14">Plain-English view · one OID, two independent algorithms, and a strict AND gate so neither half can be stripped</text>
+
+  <!-- Legend -->
+  <g transform="translate(744, 22)" font-size="11.5" font-weight="700">
+    <rect x="0" y="0" width="98" height="26" rx="13" fill="#082f49" stroke="#56B4E9" stroke-width="1.2"/>
+    <text x="49" y="17" text-anchor="middle" fill="#bae6fd">◆ PQ Half</text>
+    <rect x="106" y="0" width="114" height="26" rx="13" fill="#451a03" stroke="#E69F00" stroke-width="1.2"/>
+    <text x="163" y="17" text-anchor="middle" fill="#fde68a">▲ Classical</text>
+    <rect x="228" y="0" width="112" height="26" rx="13" fill="#022c22" stroke="#009E73" stroke-width="1.2"/>
+    <text x="284" y="17" text-anchor="middle" fill="#a7f3d0">✓ Both Pass</text>
+  </g>
+
+  <!-- PANEL 1: Signer creates one composite bundle -->
+  <rect x="36" y="88" width="340" height="356" rx="12" fill="#111827" stroke="#E69F00" stroke-width="1.8"/>
+  <text x="56" y="116" fill="#fde68a" font-size="17" font-weight="800">1 · Sign Once, Produce Two</text>
+
+  <rect x="54" y="132" width="304" height="68" rx="8" fill="#0b1626" stroke="#334155" stroke-width="1.3"/>
+  <text x="68" y="154" fill="#f8fafc" font-size="13.5" font-weight="800">Domain-Separated Message M′</text>
+  <text x="68" y="175" fill="#cbd5e1" font-size="12">Tags M with the exact composite OID label</text>
+  <text x="68" y="191" fill="#94a3b8" font-size="11.5">(stops classical sig replay as standalone!)</text>
+
+  <rect x="54" y="214" width="304" height="92" rx="8" fill="#082f49" stroke="#56B4E9" stroke-width="1.4"/>
+  <text x="68" y="236" fill="#bae6fd" font-size="13.5" font-weight="800">◆ Post-Quantum Half (ML-DSA)</text>
+  <text x="68" y="257" fill="#cbd5e1" font-size="12">Signs M′ with ML-DSA-65 (3,309 B sig).</text>
+  <text x="68" y="276" fill="#cbd5e1" font-size="12">Holds if quantum computers or the Curve</text>
+  <text x="68" y="294" fill="#bae6fd" font-size="12" font-weight="700">Alarm break ECDSA / Ed25519.</text>
+
+  <rect x="54" y="320" width="304" height="92" rx="8" fill="#1f1606" stroke="#E69F00" stroke-width="1.4"/>
+  <text x="68" y="342" fill="#fde68a" font-size="13.5" font-weight="800">▲ Classical Half (ECDSA / Ed25519)</text>
+  <text x="68" y="363" fill="#cbd5e1" font-size="12">Signs M′ with P-256 / P-384 / Ed25519 (64 B).</text>
+  <text x="68" y="382" fill="#cbd5e1" font-size="12">Adds &lt;3% size overhead while hedging against</text>
+  <text x="68" y="400" fill="#fde68a" font-size="12" font-weight="700">new-algorithm bugs &amp; FIPS compliance gaps.</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="378" y1="266" x2="414" y2="266" stroke="#56B4E9" stroke-width="2.5" marker-end="url(#aSky)"/>
+
+  <!-- PANEL 2: One Atomic X.509 / CMS Object -->
+  <rect x="422" y="88" width="310" height="356" rx="12" fill="#111827" stroke="#56B4E9" stroke-width="1.8"/>
+  <text x="577" y="116" text-anchor="middle" fill="#56B4E9" font-size="17" font-weight="800">2 · One Atomic Certificate</text>
+
+  <rect x="440" y="136" width="274" height="202" rx="10" fill="#0b1220" stroke="#56B4E9" stroke-width="1.5"/>
+  <text x="577" y="160" text-anchor="middle" fill="#f8fafc" font-size="13.5" font-weight="800">X.509 Cert / CMS SignerInfo</text>
+
+  <rect x="456" y="174" width="242" height="32" rx="6" fill="#1e293b" stroke="#94a3b8" stroke-width="1.1"/>
+  <text x="577" y="195" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="700">Single Composite OID</text>
+
+  <rect x="456" y="216" width="166" height="44" rx="6" fill="#082f49" stroke="#56B4E9" stroke-width="1.2"/>
+  <text x="539" y="236" text-anchor="middle" fill="#e0f2fe" font-size="11.5" font-weight="800">◆ pk_ML-DSA</text>
+  <text x="539" y="252" text-anchor="middle" fill="#bae6fd" font-size="10.5">(1,952 B)</text>
+  <rect x="626" y="216" width="72" height="44" rx="6" fill="#451a03" stroke="#E69F00" stroke-width="1.2"/>
+  <text x="662" y="236" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="800">▲ pk_CL</text>
+  <text x="662" y="252" text-anchor="middle" fill="#fde68a" font-size="10">(65 B)</text>
+
+  <rect x="456" y="272" width="166" height="48" rx="6" fill="#082f49" stroke="#56B4E9" stroke-width="1.2"/>
+  <text x="539" y="294" text-anchor="middle" fill="#e0f2fe" font-size="11.5" font-weight="800">◆ sig_ML-DSA</text>
+  <text x="539" y="311" text-anchor="middle" fill="#bae6fd" font-size="10.5">(3,309 B)</text>
+  <rect x="626" y="272" width="72" height="48" rx="6" fill="#451a03" stroke="#E69F00" stroke-width="1.2"/>
+  <text x="662" y="294" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="800">▲ sig_CL</text>
+  <text x="662" y="311" text-anchor="middle" fill="#fde68a" font-size="10">(64 B)</text>
+
+  <rect x="440" y="352" width="274" height="76" rx="10" fill="#1c0d18" stroke="#CC79A7" stroke-width="1.3"/>
+  <text x="454" y="374" fill="#fbcfe8" font-size="12.5" font-weight="800">⊘ Not Backward-Compatible</text>
+  <text x="454" y="394" fill="#cbd5e1" font-size="11.5">Old verifiers reject the new OID — that's</text>
+  <text x="454" y="411" fill="#cbd5e1" font-size="11.5">intentional: zero silent downgrade attacks!</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="734" y1="266" x2="770" y2="266" stroke="#009E73" stroke-width="2.5" marker-end="url(#aTeal)"/>
+
+  <!-- PANEL 3: Strict AND Verifier -->
+  <rect x="778" y="88" width="306" height="356" rx="12" fill="#111827" stroke="#009E73" stroke-width="1.8"/>
+  <text x="931" y="116" text-anchor="middle" fill="#a7f3d0" font-size="17" font-weight="800">3 · Strict AND Verification</text>
+
+  <rect x="796" y="136" width="270" height="72" rx="8" fill="#082f49" stroke="#56B4E9" stroke-width="1.3"/>
+  <text x="812" y="160" fill="#e0f2fe" font-size="13" font-weight="800">Check A · Verify ML-DSA(M′)</text>
+  <text x="812" y="182" fill="#bae6fd" font-size="12">Must pass independently over M′</text>
+
+  <rect x="886" y="216" width="90" height="28" rx="14" fill="#022c22" stroke="#009E73" stroke-width="1.4"/>
+  <text x="931" y="235" text-anchor="middle" fill="#a7f3d0" font-size="12.5" font-weight="800">AND</text>
+
+  <rect x="796" y="252" width="270" height="72" rx="8" fill="#1f1606" stroke="#E69F00" stroke-width="1.3"/>
+  <text x="812" y="276" fill="#fde68a" font-size="13" font-weight="800">Check B · Verify Classical(M′)</text>
+  <text x="812" y="298" fill="#cbd5e1" font-size="12">Must ALSO pass independently over M′</text>
+
+  <rect x="796" y="344" width="270" height="84" rx="10" fill="#022c22" stroke="#009E73" stroke-width="1.8"/>
+  <text x="931" y="370" text-anchor="middle" fill="#a7f3d0" font-size="14" font-weight="800">✓ Valid ONLY if Both Pass</text>
+  <text x="931" y="392" text-anchor="middle" fill="#d1fae5" font-size="12">If either fails → ⊘ Reject whole cert.</text>
+  <text x="931" y="411" text-anchor="middle" fill="#6ee7b7" font-size="11.5">Pure PQ (ML-DSA / SLH-DSA / HSS) skips B.</text>
+
+  <!-- Footer -->
+  <rect x="36" y="458" width="1048" height="36" rx="8" fill="#0b1220" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="560" y="481" text-anchor="middle" fill="#94a3b8" font-size="13">Pure PQ X.509/CMS uses ML-DSA, SLH-DSA, or HSS/LMS (RFC 8708) directly; composite LAMPS OIDs bridge the transition window.</text>
+</svg>

@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="t">ML-KEM (FIPS 203) Internals: K-PKE Engine and Fujisaki-Okamoto Transform</title>
+  <desc id="d">Technical architecture of ML-KEM (FIPS 203) in two layers over the polynomial ring Z_3329[X]/(X^256 + 1). Layer 1 (K-PKE, IND-CPA secure): KeyGen expands seed d via SHA3-512 into public NTT matrix A-hat and small CBD vectors s, e to compute t-hat = A-hat * s-hat + e-hat; Encrypt uses deterministic randomness r to compute compressed ciphertext (u, v); Decrypt computes w = v - NTT^-1(s-hat^T * NTT(u)) and rounds noise off via Compress_1 to recover m'. Layer 2 (Fujisaki-Okamoto wrapper, IND-CCA2 secure): Encaps derives (K, r) = G(m || H(ek)) and runs deterministic K-PKE.Encrypt; Decaps decrypts m', re-derives (K', r') and re-encrypts c', returning K' in constant time if c == c', or implicit-rejection key K-bar = J(z || c) via SHAKE256 otherwise. Footer lists FIPS 203 parameters for ML-KEM-512, -768, and -1024.</desc>
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <marker id="aSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#56B4E9"/>
+    </marker>
+    <marker id="aAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#E69F00"/>
+    </marker>
+    <marker id="aTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#009E73"/>
+    </marker>
+    <marker id="aMag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#CC79A7"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="760" rx="16" fill="url(#bg2)"/>
+  <rect x="1.5" y="1.5" width="1197" height="757" rx="15" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="36" y="42" fill="#f8fafc" font-size="22" font-weight="800">ML-KEM (FIPS 203) Internals: K-PKE Engine &amp; FO Transform</text>
+  <text x="36" y="66" fill="#94a3b8" font-size="13.5">Ring R_q = Z_3329[X] / (X^256 + 1) · NTT-domain multiplication · IND-CPA inner core upgraded to IND-CCA2</text>
+
+  <!-- Color-blind-safe legend -->
+  <g transform="translate(762, 22)" font-size="11.5" font-weight="700">
+    <rect x="0" y="0" width="96" height="26" rx="13" fill="#082f49" stroke="#56B4E9" stroke-width="1.2"/>
+    <text x="48" y="17" text-anchor="middle" fill="#bae6fd">◆ Public</text>
+
+    <rect x="104" y="0" width="106" height="26" rx="13" fill="#451a03" stroke="#E69F00" stroke-width="1.2"/>
+    <text x="157" y="17" text-anchor="middle" fill="#fde68a">▲ Secret</text>
+
+    <rect x="218" y="0" width="92" height="26" rx="13" fill="#022c22" stroke="#009E73" stroke-width="1.2"/>
+    <text x="264" y="17" text-anchor="middle" fill="#a7f3d0">✓ Valid</text>
+
+    <rect x="318" y="0" width="88" height="26" rx="13" fill="#3b0724" stroke="#CC79A7" stroke-width="1.2"/>
+    <text x="362" y="17" text-anchor="middle" fill="#fbcfe8">⊘ Reject</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- LAYER 1: K-PKE INNER ENGINE (IND-CPA)                                  -->
+  <!-- ===================================================================== -->
+  <rect x="36" y="88" width="1128" height="252" rx="12" fill="#0b1220" stroke="#56B4E9" stroke-width="1.8"/>
+  <rect x="52" y="100" width="386" height="26" rx="13" fill="#082f49" stroke="#56B4E9" stroke-width="1.2"/>
+  <text x="245" y="117" text-anchor="middle" fill="#bae6fd" font-size="12" font-weight="800" letter-spacing="0.4">LAYER 1 · INNER ENGINE: K-PKE (IND-CPA ONLY)</text>
+  <text x="1146" y="118" text-anchor="end" fill="#94a3b8" font-size="12.5">Passive security only — requires Layer 2 FO wrapper for real networks</text>
+
+  <!-- Card 1A: K-PKE.KeyGen -->
+  <rect x="52" y="138" width="346" height="188" rx="10" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <text x="68" y="162" fill="#56B4E9" font-size="15" font-weight="800" font-family="'SF Mono', Menlo, Consolas, monospace">K-PKE.KeyGen(d)</text>
+  <text x="68" y="186" fill="#cbd5e1" font-size="12.5">1. (ρ, σ) ← G(d ‖ k)   <tspan fill="#94a3b8">(SHA3-512)</tspan></text>
+  <text x="68" y="208" fill="#cbd5e1" font-size="12.5">2. <tspan fill="#56B4E9" font-weight="700">Â</tspan> ← SampleNTT(ρ)  <tspan fill="#94a3b8">(k×k matrix in NTT)</tspan></text>
+  <text x="68" y="230" fill="#cbd5e1" font-size="12.5">3. <tspan fill="#E69F00" font-weight="700">s, e</tspan> ← CBD_η1(σ)  <tspan fill="#94a3b8">(small secret + noise)</tspan></text>
+  <text x="68" y="254" fill="#fde68a" font-size="13" font-weight="700" font-family="'SF Mono', Menlo, Consolas, monospace">4. t̂ = Â ∘ ŝ + ê   (Module-LWE)</text>
+  <line x1="68" y1="268" x2="382" y2="268" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="68" y="289" fill="#bae6fd" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">◆ ek_PKE = ByteEncode₁₂(t̂) ‖ ρ</text>
+  <text x="68" y="310" fill="#fde68a" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">▲ dk_PKE = ByteEncode₁₂(ŝ)</text>
+
+  <!-- Arrow 1A -> 1B -->
+  <line x1="400" y1="232" x2="420" y2="232" stroke="#56B4E9" stroke-width="2.2" marker-end="url(#aSky)"/>
+
+  <!-- Card 1B: K-PKE.Encrypt -->
+  <rect x="427" y="138" width="346" height="188" rx="10" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <text x="443" y="162" fill="#56B4E9" font-size="15" font-weight="800" font-family="'SF Mono', Menlo, Consolas, monospace">K-PKE.Encrypt(ek, m, r)</text>
+  <text x="443" y="186" fill="#cbd5e1" font-size="12.5">1. Expand <tspan fill="#56B4E9" font-weight="700">Â</tspan> from ρ; decode <tspan fill="#56B4E9" font-weight="700">t̂</tspan>&#160; from ek_PKE</text>
+  <text x="443" y="208" fill="#cbd5e1" font-size="12.5">2. <tspan fill="#E69F00" font-weight="700">y, e₁, e₂</tspan> ← CBD(r)  <tspan fill="#94a3b8">(deterministic from r)</tspan></text>
+  <text x="443" y="232" fill="#e2e8f0" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">3. u = Comp_du(NTT⁻¹(Âᵀ∘ŷ) + e₁)</text>
+  <text x="443" y="254" fill="#e2e8f0" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">4. v = Comp_dv(NTT⁻¹(t̂ᵀ∘ŷ)+e₂+Dec₁(m))</text>
+  <line x1="443" y1="268" x2="757" y2="268" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="443" y="289" fill="#bae6fd" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">◆ c = ByteEncode(u) ‖ ByteEncode(v)</text>
+  <text x="443" y="310" fill="#94a3b8" font-size="12">Compression trims bits and adds bounded noise</text>
+
+  <!-- Arrow 1B -> 1C -->
+  <line x1="775" y1="232" x2="795" y2="232" stroke="#56B4E9" stroke-width="2.2" marker-end="url(#aSky)"/>
+
+  <!-- Card 1C: K-PKE.Decrypt -->
+  <rect x="802" y="138" width="346" height="188" rx="10" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <text x="818" y="162" fill="#56B4E9" font-size="15" font-weight="800" font-family="'SF Mono', Menlo, Consolas, monospace">K-PKE.Decrypt(dk, c)</text>
+  <text x="818" y="186" fill="#cbd5e1" font-size="12.5">1. Decompress (u, v); decode secret <tspan fill="#E69F00" font-weight="700">ŝ</tspan></text>
+  <text x="818" y="210" fill="#e2e8f0" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">2. w = v − NTT⁻¹(ŝᵀ ∘ NTT(u))</text>
+  <text x="818" y="232" fill="#cbd5e1" font-size="12.5">   <tspan fill="#94a3b8">Â cancels:</tspan> w ≈ Dec₁(m) + (eᵀy − sᵀe₁ + e₂)</text>
+  <text x="818" y="254" fill="#a7f3d0" font-size="12.5" font-weight="700" font-family="'SF Mono', Menlo, Consolas, monospace">3. m′ = Compress₁(w)  (round to 0/1)</text>
+  <line x1="818" y1="268" x2="1132" y2="268" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="818" y="289" fill="#fbcfe8" font-size="12" font-weight="700">⊘ Alone, an active attacker can probe</text>
+  <text x="818" y="308" fill="#94a3b8" font-size="12">malformed c to leak secret s bit-by-bit</text>
+
+  <!-- ===================================================================== -->
+  <!-- LAYER 2: FUJISAKI-OKAMOTO WRAPPER (IND-CCA2)                           -->
+  <!-- ===================================================================== -->
+  <rect x="36" y="358" width="1128" height="288" rx="12" fill="#0b1220" stroke="#009E73" stroke-width="1.8"/>
+  <rect x="52" y="370" width="446" height="26" rx="13" fill="#022c22" stroke="#009E73" stroke-width="1.2"/>
+  <text x="275" y="387" text-anchor="middle" fill="#a7f3d0" font-size="12" font-weight="800" letter-spacing="0.4">LAYER 2 · FUJISAKI–OKAMOTO (FO) WRAPPER (IND-CCA2)</text>
+  <text x="1146" y="388" text-anchor="end" fill="#94a3b8" font-size="12.5">Re-encryption + implicit rejection neutralize chosen-ciphertext attacks</text>
+
+  <!-- Left FO Card: ML-KEM.Encaps -->
+  <rect x="52" y="408" width="318" height="222" rx="10" fill="#111827" stroke="#009E73" stroke-width="1.5"/>
+  <text x="68" y="432" fill="#a7f3d0" font-size="15" font-weight="800" font-family="'SF Mono', Menlo, Consolas, monospace">ML-KEM.Encaps(ek)</text>
+  <text x="68" y="458" fill="#cbd5e1" font-size="12.5">1. Sample random 32 B seed <tspan fill="#E69F00" font-weight="700">m</tspan> ← RBG</text>
+  <text x="68" y="482" fill="#e2e8f0" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">2. (K, r) ← G(m ‖ H(ek))</text>
+  <text x="68" y="502" fill="#94a3b8" font-size="12">   G = SHA3-512 · H = SHA3-256</text>
+  <text x="68" y="526" fill="#e2e8f0" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">3. c ← K-PKE.Encrypt(ek, m, r)</text>
+  <text x="68" y="550" fill="#a7f3d0" font-size="12.5" font-weight="700">4. Return (✓ K [32 B], ◆ c)</text>
+  <rect x="68" y="570" width="286" height="44" rx="8" fill="#082f49" stroke="#56B4E9" stroke-width="1.1"/>
+  <text x="211" y="589" text-anchor="middle" fill="#e0f2fe" font-size="12" font-weight="700">Why deterministic r matters:</text>
+  <text x="211" y="606" text-anchor="middle" fill="#bae6fd" font-size="11.5">Given m &amp; ek, only one valid c can exist.</text>
+
+  <!-- Arrow Encaps -> Decaps -->
+  <line x1="372" y1="519" x2="394" y2="519" stroke="#56B4E9" stroke-width="2.4" marker-end="url(#aSky)"/>
+
+  <!-- Right FO Card: ML-KEM.Decaps -->
+  <rect x="402" y="408" width="746" height="222" rx="10" fill="#111827" stroke="#CC79A7" stroke-width="1.5"/>
+  <text x="418" y="432" fill="#fbcfe8" font-size="15" font-weight="800" font-family="'SF Mono', Menlo, Consolas, monospace">ML-KEM.Decaps(dk, c)</text>
+  <text x="1132" y="432" text-anchor="end" fill="#fde68a" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">▲ dk = dk_PKE ‖ ek ‖ H(ek) ‖ z</text>
+
+  <!-- Sub-stage 1: Decrypt -->
+  <rect x="418" y="450" width="184" height="126" rx="8" fill="#0b1626" stroke="#56B4E9" stroke-width="1.3"/>
+  <text x="432" y="472" fill="#56B4E9" font-size="13" font-weight="800">1 · Decrypt</text>
+  <text x="432" y="496" fill="#e2e8f0" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">m′ = K-PKE.Decrypt</text>
+  <text x="432" y="514" fill="#e2e8f0" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">     (dk_PKE, c)</text>
+  <text x="432" y="542" fill="#94a3b8" font-size="11.5">Recovers candidate</text>
+  <text x="432" y="558" fill="#94a3b8" font-size="11.5">32-byte seed m′</text>
+
+  <!-- Arrow Sub 1 -> Sub 2 -->
+  <line x1="604" y1="513" x2="624" y2="513" stroke="#E69F00" stroke-width="2.2" marker-end="url(#aAmb)"/>
+
+  <!-- Sub-stage 2: Re-encrypt -->
+  <rect x="632" y="450" width="216" height="126" rx="8" fill="#1f1606" stroke="#E69F00" stroke-width="1.3"/>
+  <text x="646" y="472" fill="#fde68a" font-size="13" font-weight="800">2 · Re-Derive &amp; Re-Encrypt</text>
+  <text x="646" y="496" fill="#e2e8f0" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">(K′, r′) = G(m′ ‖ H(ek))</text>
+  <text x="646" y="518" fill="#e2e8f0" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">c′ = K-PKE.Encrypt</text>
+  <text x="646" y="535" fill="#e2e8f0" font-size="12" font-family="'SF Mono', Menlo, Consolas, monospace">     (ek, m′, r′)</text>
+  <text x="646" y="559" fill="#fde68a" font-size="11.5">Also computes K̄ = J(z ‖ c)</text>
+
+  <!-- Arrow Sub 2 -> Sub 3 -->
+  <line x1="850" y1="513" x2="870" y2="513" stroke="#009E73" stroke-width="2.2" marker-end="url(#aTeal)"/>
+
+  <!-- Sub-stage 3: Constant-time select -->
+  <rect x="878" y="450" width="254" height="126" rx="8" fill="#0f172a" stroke="#94a3b8" stroke-width="1.3"/>
+  <text x="892" y="472" fill="#f8fafc" font-size="13" font-weight="800">3 · Constant-Time Compare</text>
+
+  <!-- Valid branch -->
+  <rect x="892" y="484" width="226" height="36" rx="6" fill="#022c22" stroke="#009E73" stroke-width="1.4"/>
+  <text x="904" y="507" fill="#a7f3d0" font-size="12.5" font-weight="800">✓ If c == c′ → return K′</text>
+
+  <!-- Reject branch -->
+  <rect x="892" y="528" width="226" height="38" rx="6" fill="#3b0724" stroke="#CC79A7" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <text x="904" y="546" fill="#fbcfe8" font-size="12" font-weight="800">⊘ If c ≠ c′ → return K̄ = J(z ‖ c)</text>
+  <text x="904" y="560" fill="#f9a8d4" font-size="10.5">SHAKE256 fallback (no error signal)</text>
+
+  <!-- Bottom note inside Decaps -->
+  <text x="418" y="608" fill="#cbd5e1" font-size="12">Constant-time select (no secret-dependent branch or division — prevents KyberSlash timing leaks &amp; CCA oracles).</text>
+
+  <!-- ===================================================================== -->
+  <!-- BAND 3: FIPS 203 PARAMETER SETS                                        -->
+  <!-- ===================================================================== -->
+  <rect x="36" y="662" width="1128" height="78" rx="10" fill="#0b1220" stroke="#334155" stroke-width="1.4"/>
+  <text x="54" y="685" fill="#f8fafc" font-size="13" font-weight="800">FIPS 203 PARAMETER SETS</text>
+  <text x="1146" y="685" text-anchor="end" fill="#94a3b8" font-size="12">All sets share q = 3329, n = 256, shared secret K = 32 B</text>
+
+  <!-- Param 512 -->
+  <rect x="54" y="696" width="346" height="34" rx="6" fill="#111827" stroke="#334155" stroke-width="1"/>
+  <text x="227" y="718" text-anchor="middle" fill="#cbd5e1" font-size="11.5"><tspan fill="#56B4E9" font-weight="800">ML-KEM-512</tspan> · Cat 1 · k=2 · ek 800 · ct 768 B</text>
+
+  <!-- Param 768 -->
+  <rect x="427" y="696" width="346" height="34" rx="6" fill="#082f49" stroke="#56B4E9" stroke-width="1.2"/>
+  <text x="600" y="718" text-anchor="middle" fill="#e0f2fe" font-size="11.5"><tspan fill="#56B4E9" font-weight="800">ML-KEM-768</tspan> (Default) · Cat 3 · k=3 · ek 1,184 · ct 1,088 B</text>
+
+  <!-- Param 1024 -->
+  <rect x="800" y="696" width="348" height="34" rx="6" fill="#022c22" stroke="#009E73" stroke-width="1.2"/>
+  <text x="974" y="718" text-anchor="middle" fill="#d1fae5" font-size="11.5"><tspan fill="#34d399" font-weight="800">ML-KEM-1024</tspan> (CNSA 2.0) · Cat 5 · k=4 · ek 1,568 · ct 1,568 B</text>
+</svg>

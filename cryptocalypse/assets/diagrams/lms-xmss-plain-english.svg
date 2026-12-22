@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 520" width="1120" height="520" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="t">LMS and XMSS (SP 800-208): Stateful hash-based signatures and the leaf counter rule</title>
+  <desc id="d">Plain-English diagram of stateful hash-based signatures LMS (RFC 8554) and XMSS (RFC 8391), standardized in NIST SP 800-208. A binary Merkle tree combines many one-time leaf signing keys into a single ~60-byte public root. A monotonic state counter tracks which leaf is next: used leaves 0 and 1 are retired forever, leaf 2 signs the current message and pairs with its sibling authentication path to prove membership in the root, and the counter advances atomically to 3. A red-magenta warning explains why restoring a backup and reusing a leaf index leaks secret chains and breaks security, which is why SP 800-208 requires HSMs and CNSA 2.0 deploys LMS/XMSS for firmware and boot signing.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <marker id="aAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#E69F00"/>
+    </marker>
+    <marker id="aTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#009E73"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="520" rx="16" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1117" height="517" rx="15" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="36" y="42" fill="#f8fafc" font-size="21" font-weight="800">LMS &amp; XMSS (SP 800-208): Hash-only signatures — if you count</text>
+  <text x="36" y="66" fill="#94a3b8" font-size="14">Plain-English view · a Merkle tree of one-time keys governed by a strict, never-rewind leaf counter</text>
+
+  <!-- Legend -->
+  <g transform="translate(724, 22)" font-size="11.5" font-weight="700">
+    <rect x="0" y="0" width="90" height="26" rx="13" fill="#022c22" stroke="#009E73" stroke-width="1.2"/>
+    <text x="45" y="17" text-anchor="middle" fill="#a7f3d0">✓ Root</text>
+    <rect x="98" y="0" width="94" height="26" rx="13" fill="#082f49" stroke="#56B4E9" stroke-width="1.2"/>
+    <text x="145" y="17" text-anchor="middle" fill="#bae6fd">◆ Sibling</text>
+    <rect x="200" y="0" width="84" height="26" rx="13" fill="#451a03" stroke="#E69F00" stroke-width="1.2"/>
+    <text x="242" y="17" text-anchor="middle" fill="#fde68a">▲ Active</text>
+    <rect x="292" y="0" width="84" height="26" rx="13" fill="#3b0724" stroke="#CC79A7" stroke-width="1.2"/>
+    <text x="334" y="17" text-anchor="middle" fill="#fbcfe8">⊘ Reuse</text>
+  </g>
+
+  <!-- LEFT: MERKLE TREE VISUAL -->
+  <rect x="36" y="88" width="612" height="364" rx="12" fill="#111827" stroke="#E69F00" stroke-width="1.8"/>
+  <text x="56" y="116" fill="#fde68a" font-size="17" font-weight="800">Merkle Tree + Authentication Path (Signing with Leaf #2)</text>
+
+  <!-- Root node -->
+  <rect x="242" y="132" width="200" height="40" rx="20" fill="#022c22" stroke="#009E73" stroke-width="2"/>
+  <text x="342" y="157" text-anchor="middle" fill="#a7f3d0" font-size="13.5" font-weight="800">✓ Public Root (~60 B)</text>
+
+  <!-- Tree edges (Level 0 -> Level 1) -->
+  <line x1="312" y1="172" x2="210" y2="210" stroke="#E69F00" stroke-width="2.6"/>
+  <line x1="372" y1="172" x2="474" y2="210" stroke="#56B4E9" stroke-width="2"/>
+
+  <!-- Level 1 nodes -->
+  <rect x="144" y="210" width="132" height="36" rx="8" fill="#1f1606" stroke="#E69F00" stroke-width="1.6"/>
+  <text x="210" y="233" text-anchor="middle" fill="#fde68a" font-size="12.5" font-weight="800">▲ H(0..3) path</text>
+
+  <rect x="408" y="210" width="132" height="36" rx="8" fill="#082f49" stroke="#56B4E9" stroke-width="1.6"/>
+  <text x="474" y="233" text-anchor="middle" fill="#bae6fd" font-size="12.5" font-weight="800">◆ Auth Sibling 1</text>
+
+  <!-- Tree edges (Level 1 -> Level 2) -->
+  <line x1="184" y1="246" x2="128" y2="286" stroke="#56B4E9" stroke-width="2"/>
+  <line x1="236" y1="246" x2="292" y2="286" stroke="#E69F00" stroke-width="2.6"/>
+  <line x1="450" y1="246" x2="412" y2="286" stroke="#334155" stroke-width="1.4"/>
+  <line x1="498" y1="246" x2="536" y2="286" stroke="#334155" stroke-width="1.4"/>
+
+  <!-- Level 2 nodes -->
+  <rect x="64" y="286" width="128" height="34" rx="8" fill="#082f49" stroke="#56B4E9" stroke-width="1.5"/>
+  <text x="128" y="308" text-anchor="middle" fill="#bae6fd" font-size="12" font-weight="700">◆ Auth Sibling 2</text>
+
+  <rect x="228" y="286" width="128" height="34" rx="8" fill="#1f1606" stroke="#E69F00" stroke-width="1.6"/>
+  <text x="292" y="308" text-anchor="middle" fill="#fde68a" font-size="12" font-weight="700">▲ H(Leaf 2, 3)</text>
+
+  <rect x="372" y="286" width="84" height="34" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1.1"/>
+  <text x="414" y="308" text-anchor="middle" fill="#64748b" font-size="11.5">H(4, 5)</text>
+
+  <rect x="494" y="286" width="84" height="34" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1.1"/>
+  <text x="536" y="308" text-anchor="middle" fill="#64748b" font-size="11.5">H(6, 7)</text>
+
+  <!-- Edges to Leaves -->
+  <line x1="274" y1="320" x2="250" y2="356" stroke="#E69F00" stroke-width="2.6"/>
+  <line x1="310" y1="320" x2="344" y2="356" stroke="#56B4E9" stroke-width="2"/>
+
+  <!-- Bottom Leaf Row (Counter State) -->
+  <rect x="54" y="356" width="72" height="50" rx="8" fill="#0f172a" stroke="#475569" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <text x="90" y="377" text-anchor="middle" fill="#64748b" font-size="11.5" font-weight="700">Leaf 0</text>
+  <text x="90" y="395" text-anchor="middle" fill="#64748b" font-size="10.5">spent</text>
+
+  <rect x="134" y="356" width="72" height="50" rx="8" fill="#0f172a" stroke="#475569" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <text x="170" y="377" text-anchor="middle" fill="#64748b" font-size="11.5" font-weight="700">Leaf 1</text>
+  <text x="170" y="395" text-anchor="middle" fill="#64748b" font-size="10.5">spent</text>
+
+  <rect x="214" y="356" width="84" height="50" rx="8" fill="#451a03" stroke="#E69F00" stroke-width="2.2"/>
+  <text x="256" y="377" text-anchor="middle" fill="#fde68a" font-size="12" font-weight="800">▲ Leaf 2</text>
+  <text x="256" y="396" text-anchor="middle" fill="#fde68a" font-size="10.5" font-weight="700">SIGN NOW</text>
+
+  <rect x="306" y="356" width="86" height="50" rx="8" fill="#082f49" stroke="#56B4E9" stroke-width="1.5"/>
+  <text x="349" y="377" text-anchor="middle" fill="#bae6fd" font-size="11.5" font-weight="700">◆ Leaf 3</text>
+  <text x="349" y="395" text-anchor="middle" fill="#bae6fd" font-size="10.5">sibling</text>
+
+  <rect x="400" y="356" width="72" height="50" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1.1"/>
+  <text x="436" y="377" text-anchor="middle" fill="#94a3b8" font-size="11.5">Leaf 4</text>
+  <text x="436" y="395" text-anchor="middle" fill="#94a3b8" font-size="10.5">unused</text>
+
+  <rect x="480" y="356" width="72" height="50" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1.1"/>
+  <text x="516" y="377" text-anchor="middle" fill="#94a3b8" font-size="11.5">Leaf 5</text>
+  <text x="516" y="395" text-anchor="middle" fill="#94a3b8" font-size="10.5">unused</text>
+
+  <rect x="560" y="356" width="72" height="50" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1.1"/>
+  <text x="596" y="377" text-anchor="middle" fill="#94a3b8" font-size="11.5">… 2^H−1</text>
+  <text x="596" y="395" text-anchor="middle" fill="#94a3b8" font-size="10.5">unused</text>
+
+  <!-- Counter bar -->
+  <rect x="54" y="416" width="578" height="24" rx="6" fill="#0b1220" stroke="#E69F00" stroke-width="1.1"/>
+  <text x="343" y="432" text-anchor="middle" fill="#fde68a" font-size="12" font-weight="700">Monotonic HSM Counter q: 0 → 1 → [2 signing] → 3 (advance BEFORE releasing signature!)</text>
+
+  <!-- RIGHT: STATE HAZARD & SWEET SPOT -->
+  <rect x="668" y="88" width="416" height="364" rx="12" fill="#111827" stroke="#CC79A7" stroke-width="1.8"/>
+  <text x="688" y="116" fill="#fbcfe8" font-size="17" font-weight="800">The State Rule &amp; Why It Shines</text>
+
+  <!-- Warning Box -->
+  <rect x="686" y="132" width="380" height="148" rx="10" fill="#1c0d18" stroke="#CC79A7" stroke-width="1.6" stroke-dasharray="5,3"/>
+  <text x="702" y="156" fill="#fbcfe8" font-size="14.5" font-weight="800">⊘ CATASTROPHIC RULE: NEVER REUSE A LEAF</text>
+  <text x="702" y="180" fill="#cbd5e1" font-size="12.5">Each leaf is a <tspan fill="#f8fafc" font-weight="700">one-time</tspan> Winternitz key. If a VM</text>
+  <text x="702" y="198" fill="#cbd5e1" font-size="12.5">snapshot or backup rolls counter q backward and</text>
+  <text x="702" y="216" fill="#cbd5e1" font-size="12.5">signs two messages with Leaf #2, the revealed</text>
+  <text x="702" y="234" fill="#cbd5e1" font-size="12.5">hash chains expose secret links → easy forgery.</text>
+  <text x="702" y="262" fill="#fde68a" font-size="12" font-weight="800">SP 800-208: keep keys in HSMs; never export!</text>
+
+  <!-- Sweet Spot Box -->
+  <rect x="686" y="294" width="380" height="142" rx="10" fill="#022c22" stroke="#009E73" stroke-width="1.5"/>
+  <text x="702" y="318" fill="#a7f3d0" font-size="14.5" font-weight="800">✓ Why CNSA 2.0 Put LMS/XMSS First</text>
+  <text x="702" y="342" fill="#d1fae5" font-size="12.5">• <tspan font-weight="800">Tiny boot-ROM verifier:</tspan> only needs SHA-256</text>
+  <text x="702" y="362" fill="#d1fae5" font-size="12.5">• <tspan font-weight="800">Compact:</tspan> ~60 B public key, ~1–5 KB sigs</text>
+  <text x="702" y="382" fill="#d1fae5" font-size="12.5">• <tspan font-weight="800">Rock-solid security:</tspan> pure hash assumptions</text>
+  <text x="702" y="402" fill="#d1fae5" font-size="12.5">• <tspan font-weight="800">Perfect fit:</tspan> firmware &amp; software signing inside</text>
+  <text x="702" y="420" fill="#a7f3d0" font-size="12.5">  a controlled build HSM (thousands of releases)</text>
+
+  <!-- Footer -->
+  <rect x="36" y="468" width="1048" height="36" rx="8" fill="#0b1220" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="560" y="491" text-anchor="middle" fill="#94a3b8" font-size="13">Need millions of signatures or cannot guarantee monotonic state? Stack trees (HSS / XMSS^MT) or switch to stateless SLH-DSA (FIPS 205).</text>
+</svg>

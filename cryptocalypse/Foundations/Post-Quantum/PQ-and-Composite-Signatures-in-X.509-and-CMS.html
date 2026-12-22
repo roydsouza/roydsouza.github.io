@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><title>PQ and composite signatures in X.509 and CMS</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Cryptocalypse"/><meta property="og:title" content="PQ and composite signatures in X.509 and CMS"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="PQ and composite signatures in X.509 and CMS"/><meta name="twitter:description" content="🔓 Cryptocalypse › Foundations › Post-quantum field guide › PQ and composite signatures in X.509 and CMS 🪪 PQ and composite signatures in X.509 and CMS: new seals for certificates At a glance The problemevery certificate, signed email and firmware image is signed with RSA or elliptic curves, which ..."/><meta property="og:description" content="🔓 Cryptocalypse › Foundations › Post-quantum field guide › PQ and composite signatures in X.509 and CMS 🪪 PQ and composite signatures in X.509 and CMS: new seals for certificates At a glance The problemevery certificate, signed email and firmware image is signed with RSA or elliptic curves, which ..."/><meta property="og:image:alt" content="🔓 Cryptocalypse › Foundations › Post-quantum field guide › PQ and composite signatures in X.509 and CMS 🪪 PQ and composite signatures in X.509 and CMS: new seals for certificates At a glance The problemevery certificate, signed email and firmware image is signed with RSA or elliptic curves, which ..."/><meta property="og:image" content="https://roydsouza.github.io/cryptocalypse/static/og-image.png"/><meta property="og:image:url" content="https://roydsouza.github.io/cryptocalypse/static/og-image.png"/><meta name="twitter:image" content="https://roydsouza.github.io/cryptocalypse/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="roydsouza.github.io/cryptocalypse"/><meta property="og:url" content="https://roydsouza.github.io/cryptocalypse/Foundations/Post-Quantum/PQ-and-Composite-Signatures-in-X.509-and-CMS"/><meta property="twitter:url" content="https://roydsouza.github.io/cryptocalypse/Foundations/Post-Quantum/PQ-and-Composite-Signatures-in-X.509-and-CMS"/><link rel="icon" href="../../static/icon.png"/><meta name="description" content="🔓 Cryptocalypse › Foundations › Post-quantum field guide › PQ and composite signatures in X.509 and CMS 🪪 PQ and composite signatures in X.509 and CMS: new seals for certificates At a glance The problemevery certificate, signed email and firmware image is signed with RSA or elliptic curves, which ..."/><meta name="generator" content="Quartz"/><link href="../../index.css" rel="stylesheet" type="text/css" spa-preserve/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  padding: 2rem;
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}</style><script src="../../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch("../../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://roydsouza.github.io/cryptocalypse/index.xml"/></head><body data-slug="Foundations/Post-Quantum/PQ-and-Composite-Signatures-in-X.509-and-CMS"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="../..">Cryptocalypse</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-58"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-58" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../Foundations/">Foundations</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../Foundations/Post-Quantum/">Post Quantum</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>PQ and composite signatures in X.509 and CMS</a></div></nav><h1 class="article-title">PQ and composite signatures in X.509 and CMS</h1><p show-comma="true" class="content-meta"><time datetime="2026-12-22T06:18:31.003Z">Dec 21, 2026</time><span>10 min read</span></p><ul class="tags"><li><a href="../../tags/cryptocalypse" class="internal tag-link">cryptocalypse</a></li><li><a href="../../tags/post-quantum" class="internal tag-link">post-quantum</a></li><li><a href="../../tags/signatures" class="internal tag-link">signatures</a></li><li><a href="../../tags/x509" class="internal tag-link">x509</a></li><li><a href="../../tags/cms" class="internal tag-link">cms</a></li><li><a href="../../tags/pki" class="internal tag-link">pki</a></li><li><a href="../../tags/composite" class="internal tag-link">composite</a></li><li><a href="../../tags/standard" class="internal tag-link">standard</a></li></ul></div></div><article class="popover-hint"><p>🔓 <a href="../../" class="internal alias" data-slug="index">Cryptocalypse</a> › <a href="../../Foundations/Foundations" class="internal alias" data-slug="Foundations/Foundations">Foundations</a> › <a href="../../Foundations/Post-Quantum/Post-Quantum-Field-Guide" class="internal alias" data-slug="Foundations/Post-Quantum/Post-Quantum-Field-Guide">Post-quantum field guide</a> › PQ and composite signatures in X.509 and CMS</p>
+<p><img src="../../assets/banners/banner-pq-composite-sigs-x509-cms.svg" width="auto" height="auto" alt="Thematic banner for post-quantum and composite signatures in X.509 certificates and CMS: a certificate sealed by two welded signatures, one classical and one post-quantum"/></p>
+<h1 id="-pq-and-composite-signatures-in-x509-and-cms-new-seals-for-certificates">🪪 PQ and composite signatures in X.509 and CMS: new seals for certificates<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-pq-and-composite-signatures-in-x509-and-cms-new-seals-for-certificates" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<blockquote class="callout abstract" data-callout="abstract">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>At a glance </p></div>
+                  
+                </div>
+<div class="callout-content">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th style="text-align:left;"></th><th style="text-align:left;"></th></tr></thead><tbody><tr><td style="text-align:left;"><strong>The problem</strong></td><td style="text-align:left;">every certificate, signed email and firmware image is signed with RSA or elliptic curves, which a quantum computer would break</td></tr><tr><td style="text-align:left;"><strong>Pure post-quantum</strong></td><td style="text-align:left;">ML-DSA (RFC 9881), SLH-DSA (RFC 9909), HSS and XMSS (RFC 9802) in certificates; ML-DSA (RFC 9882), SLH-DSA (RFC 9814) and HSS/LMS (RFC 9708) in CMS ✅</td></tr><tr><td style="text-align:left;"><strong>Composite</strong></td><td style="text-align:left;"><strong>RFC 10073</strong> (Proposed Standard, November 2026): ML-DSA welded to RSA, ECDSA, Ed25519 or Ed448 under one identifier ✅</td></tr><tr><td style="text-align:left;"><strong>Composite KEMs</strong></td><td style="text-align:left;">composite ML-KEM for certificates is in the RFC Editor’s queue</td></tr><tr><td style="text-align:left;"><strong>NSA</strong></td><td style="text-align:left;">doesn’t want composites: build a parallel post-quantum PKI instead ✅</td></tr><tr><td style="text-align:left;"><strong>The catch</strong></td><td style="text-align:left;">size: an ML-DSA-65 certificate chain carries roughly 14 KB of keys and signatures, against a few hundred bytes for ECDSA</td></tr></tbody></table></div>
+</div>
+</blockquote>
+<h2 id="how-it-works-in-plain-english">How it works, in plain English<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#how-it-works-in-plain-english" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>A certificate is a public key plus a signature from someone who vouches for it. Swapping in a post-quantum signature is conceptually simple: put an ML-DSA key in the certificate and have the certificate authority sign with ML-DSA. That’s <strong>pure post-quantum</strong>, and the IETF has published the formats for it.</p>
+<p>A <strong>composite</strong> signature hedges instead. It carries two keys and two signatures, one ML-DSA and one classical, under a single algorithm identifier. A verifier accepts only if <strong>both</strong> check out. If a quantum computer breaks the classical half, ML-DSA still holds; if a flaw turns up in ML-DSA, the classical half still holds against everyone else.</p>
+<p>The subtle part is stopping an attacker from <strong>peeling off</strong> one half and presenting it as a standalone signature. Composite ML-DSA prevents that by signing not the message itself but a modified message that names the composite algorithm, so neither half is a valid signature on the original.</p>
+<p><img src="../../assets/diagrams/pq-composite-sigs-plain-english.svg" width="auto" height="auto" alt="Plain-English diagram of a composite signature: the message is tagged with the composite algorithm's label, ML-DSA-65 and a classical algorithm each sign the tagged message, both keys and both signatures travel under one identifier in the certificate, and a verifier accepts only if both signatures pass"/></p>
+<h2 id="how-it-works-precisely">How it works, precisely<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#how-it-works-precisely" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>Composite ML-DSA (RFC 10073).</strong> The RFC combines ML-DSA “with traditional algorithms RSASSA-PKCS1-v1_5, RSASSA-PSS, ECDSA, Ed25519, and Ed448”, for operators who want “extra protection against breaks or catastrophic bugs in ML-DSA”.[68] It defines 18 fixed pairings, each with its own identifier and label, from ML-DSA-44 with RSA-2048 or P-256 up to ML-DSA-87 with P-521 or Ed448. For example, <code>id-MLDSA65-ECDSA-P256-SHA512</code> has the OID 1.3.6.1.5.5.7.6.45.[68]</p>
+<ul>
+<li><strong>Signing:</strong> both components sign the same pre-hashed, labelled message, <code>M' = Prefix || Label || len(ctx) || ctx || PH(M)</code>, where PH is SHA-512 for most pairings.[68] The label is unique to the pairing, which is what stops a component signature from verifying on its own.</li>
+<li><strong>Verifying:</strong> “Check each component signature individually … If any fail, then the entire signature validation fails.”[68]</li>
+<li><strong>Security claim:</strong> the RFC says it “achieves weak non-separability” and warns that, even so, “key reuse MUST be avoided”: never use a composite’s ML-DSA or classical key on its own elsewhere.[68]</li>
+<li><strong>Encoding:</strong> the public key is simply <code>mldsaPK || tradPK</code>, and the signature <code>mldsaSig || tradSig</code>; ML-DSA’s fixed sizes make them easy to split.[68]</li>
+</ul>
+<p><strong>Pure ML-DSA in certificates (RFC 9881).</strong> One notable rule: “The HashML-DSA mode defined in Section 5.4 of FIPS 204 MUST NOT be used” in certificates and CRLs, “primarily to increase interoperability”, because the two modes need different verify routines.[69]</p>
+<p><img src="../../assets/diagrams/pq-composite-sigs-structure-chain.svg" width="65" height="auto" alt="Structure and size diagram: composite ML-DSA encodes the ML-DSA key and signature first and the classical ones second under a single OID, signs the labelled message M-prime, and a TLS certificate chain grows from about 2 KB with ECDSA to about 14 KB with ML-DSA-"/></p>
+<h2 id="systems-constraints">Systems constraints<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#systems-constraints" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th style="text-align:left;">Signature in a TLS chain</th><th style="text-align:right;">Public key</th><th style="text-align:right;">Signature</th><th style="text-align:right;">Keys + signatures in a two-certificate chain*</th></tr></thead><tbody><tr><td style="text-align:left;">ECDSA P-256</td><td style="text-align:right;">65 B</td><td style="text-align:right;">≤ 72 B</td><td style="text-align:right;">≈ 350 B</td></tr><tr><td style="text-align:left;">ML-DSA-44</td><td style="text-align:right;">1,312 B</td><td style="text-align:right;">2,420 B</td><td style="text-align:right;">≈ 9.9 KB</td></tr><tr><td style="text-align:left;">ML-DSA-65</td><td style="text-align:right;">1,952 B</td><td style="text-align:right;">3,309 B</td><td style="text-align:right;">≈ 13.8 KB</td></tr><tr><td style="text-align:left;">ML-DSA-65 + ECDSA P-256 (composite)</td><td style="text-align:right;">2,017 B</td><td style="text-align:right;">≈ 3,381 B</td><td style="text-align:right;">≈ 14.2 KB</td></tr></tbody></table></div>
+<p><em>*Two public keys (leaf and intermediate) plus three signatures (on the leaf, on the intermediate, and the handshake’s CertificateVerify), before names, extensions and ASN.1 overhead. ML-DSA sizes from FIPS 204, Table 2.[22] The arithmetic is ours.</em></p>
+<ul>
+<li><strong>The handshake grows tenfold or more.</strong> TCP sends about ten packets before waiting for an acknowledgement, so a 14 KB certificate flight can cost an extra round trip. That cost is the main practical obstacle to post-quantum certificates on the web, while key exchange is already post-quantum by default (see <a href="../../Foundations/Post-Quantum/Hybrid-KEMs-for-TLS-1.3" class="internal alias" data-slug="Foundations/Post-Quantum/Hybrid-KEMs-for-TLS-1.3">Hybrid KEMs for TLS 1.3</a>).</li>
+<li><strong>The classical half is nearly free.</strong> Composite adds well under 5% to an ML-DSA chain. The size problem is ML-DSA itself, not the hedge.</li>
+<li><strong>Stored and offline signatures care less.</strong> Signed email (CMS), code signing and firmware don’t pay a per-connection cost, so they can afford larger signatures, including hash-based ones.</li>
+</ul>
+<h2 id="challenges">Challenges<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#challenges" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>Old software rejects new identifiers.</strong> A verifier that doesn’t know the composite OID treats the certificate as unknown. That’s deliberate (no silent downgrade), but it means composite certificates can’t be dropped into an existing PKI without updating every relying party.</li>
+<li><strong>Two migrations or one.</strong> Composite is a stepping stone: you’ll eventually drop the classical half, which is another reissue.</li>
+<li><strong>Key management.</strong> A composite private key holds two keys; HSMs and key formats must support the pair.</li>
+<li><strong>Hash-based signatures are stateful.</strong> HSS and XMSS (RFC 9802) suit roots and firmware but need strict state management; see <a href="../../Foundations/Post-Quantum/LMS-and-XMSS" class="internal alias" data-slug="Foundations/Post-Quantum/LMS-and-XMSS">LMS and XMSS</a>.</li>
+</ul>
+<h2 id="the-nsa-position">The NSA position<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#the-nsa-position" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>The CNSA 2.0 FAQ asks: “Do I need to use a composite signature? A: No.”[56] Its reasoning is historical: past PKI migrations, from one hash to another and from RSA to elliptic curves, worked by “standing up a parallel PKI using the new cryptographic algorithm rather than attempting to add an additional algorithm into an existing PKI structure”.[56] For national security systems that means pure ML-DSA-87 certificates (and LMS or XMSS for firmware), issued as devices are replaced.[7] Composite exists mainly for regulators and operators outside that world who want a hedge.</p>
+<h2 id="primary--backup">Primary ↔ backup<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#primary--backup" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>ML-DSA is the primary</strong> post-quantum signature in every format here. Its stateless backup is <a href="../../Foundations/Post-Quantum/SLH-DSA" class="internal alias" data-slug="Foundations/Post-Quantum/SLH-DSA">SLH-DSA</a> (RFC 9909 for certificates, RFC 9814 for CMS).[70][72] The stateful options are <a href="../../Foundations/Post-Quantum/LMS-and-XMSS" class="internal alias" data-slug="Foundations/Post-Quantum/LMS-and-XMSS">LMS and XMSS</a> (RFC 9802 for certificates, RFC 9708 for CMS).[73][76] FN-DSA waits on FIPS 206, which isn’t final.</li>
+<li>Side by side with the other standards: <a href="../../Standards-and-Deadlines/Primary-and-Backup-Suites" class="internal alias" data-slug="Standards-and-Deadlines/Primary-and-Backup-Suites">Primary and Backup Suites</a>.</li>
+</ul>
+<h2 id="specifications">Specifications<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#specifications" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th style="text-align:left;">Format</th><th style="text-align:left;">Algorithm</th><th style="text-align:left;">Specification</th><th style="text-align:left;">Status</th></tr></thead><tbody><tr><td style="text-align:left;">X.509</td><td style="text-align:left;">ML-DSA</td><td style="text-align:left;">RFC 9881[69]</td><td style="text-align:left;">✅ Proposed Standard, October 2025</td></tr><tr><td style="text-align:left;">X.509</td><td style="text-align:left;">SLH-DSA</td><td style="text-align:left;">RFC 9909[70]</td><td style="text-align:left;">✅ Proposed Standard, December 2025</td></tr><tr><td style="text-align:left;">X.509</td><td style="text-align:left;">HSS, XMSS, XMSS^MT</td><td style="text-align:left;">RFC 9802[73]</td><td style="text-align:left;">✅ Proposed Standard, June 2025</td></tr><tr><td style="text-align:left;">X.509</td><td style="text-align:left;">composite ML-DSA</td><td style="text-align:left;">RFC 10073[68]</td><td style="text-align:left;">✅ Proposed Standard, November 2026</td></tr><tr><td style="text-align:left;">X.509</td><td style="text-align:left;">ML-KEM (encryption keys)</td><td style="text-align:left;">RFC 9935[74]</td><td style="text-align:left;">✅ Proposed Standard, March 2026</td></tr><tr><td style="text-align:left;">X.509</td><td style="text-align:left;">composite ML-KEM</td><td style="text-align:left;">draft-ietf-lamps-pq-composite-kem-24[75]</td><td style="text-align:left;">🟡 RFC Editor’s queue</td></tr><tr><td style="text-align:left;">CMS</td><td style="text-align:left;">ML-DSA</td><td style="text-align:left;">RFC 9882[71]</td><td style="text-align:left;">✅ Proposed Standard, October 2025</td></tr><tr><td style="text-align:left;">CMS</td><td style="text-align:left;">SLH-DSA</td><td style="text-align:left;">RFC 9814[72]</td><td style="text-align:left;">✅ Proposed Standard, July 2025</td></tr><tr><td style="text-align:left;">CMS</td><td style="text-align:left;">HSS/LMS</td><td style="text-align:left;">RFC 9708 (obsoletes RFC 8708)[76]</td><td style="text-align:left;">✅ Proposed Standard, January 2025</td></tr></tbody></table></div>
+<p>Encryption to a post-quantum key in CMS (RFC 9629 and RFC 9936) is on <a href="../../Foundations/Post-Quantum/Hybrid-KEMs-Elsewhere" class="internal alias" data-slug="Foundations/Post-Quantum/Hybrid-KEMs-Elsewhere">Hybrid KEMs elsewhere</a>.</p>
+<h2 id="in-go">In Go<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#in-go" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><code>crypto/mldsa</code> gives you ML-DSA signing and verification in the standard library (see <a href="../../Foundations/Post-Quantum/ML-DSA" class="internal alias" data-slug="Foundations/Post-Quantum/ML-DSA">ML-DSA</a> for the version).</li>
+<li><code>crypto/x509</code> support for ML-DSA and composite certificates is a separate question from the signature package: check the release notes of your Go version before issuing or verifying such certificates, and test against another implementation.</li>
+</ul>
+<h2 id="tutorials-and-explainers">Tutorials and explainers<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#tutorials-and-explainers" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>RFC 10073, sections 1 and 9</strong>: why composites exist and what “non-separability” does and doesn’t guarantee.[68]</li>
+<li><strong>RFC 9881, section 8</strong>: practical notes on private-key formats and why HashML-DSA is excluded.[69]</li>
+<li>In this vault: <a href="../../Foundations/Post-Quantum/ML-DSA" class="internal alias" data-slug="Foundations/Post-Quantum/ML-DSA">ML-DSA</a>, <a href="../../Foundations/Post-Quantum/SLH-DSA" class="internal alias" data-slug="Foundations/Post-Quantum/SLH-DSA">SLH-DSA</a>, <a href="../../Foundations/Post-Quantum/LMS-and-XMSS" class="internal alias" data-slug="Foundations/Post-Quantum/LMS-and-XMSS">LMS and XMSS</a>, and <a href="../../Standards-and-Deadlines/Standards-Tracker" class="internal alias" data-slug="Standards-and-Deadlines/Standards-Tracker">the Standards Tracker</a>.</li>
+</ul>
+<h2 id="sources">Sources<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#sources" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>[7] <a href="https://media.defense.gov/2025/May/30/2003728741/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS.PDF" class="external">https://media.defense.gov/2025/May/30/2003728741/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS.PDF<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — NSA: Announcing the Commercial National Security Algorithm Suite 2.0
+> “Use Level V parameters for all classification levels.”
+> “requires a waiver specific to the algorithm, implementation, and use case”
+> “NSA recommends Leighton-Micali with SHA-256/192, but all NIST SP 800-208 algorithms are approved for this use case.”
+> “The algorithms chosen for software- and firmware-signing are those specified in NIST Special Publication 800-208.”
+> ”| CRYSTALS-Kyber | Asymmetric algorithm for key establishment | TBD | Use Level V parameters for all classification levels. |”
+> ”| CRYSTALS-Dilithium | Asymmetric algorithm for digital signatures | TBD | Use Level V parameters for all classification levels. |”
+> “Use 256-bit keys for all classification levels.”
+> “Use SHA-384 or SHA-512 for all classification levels.”
+> “NSA expects the transition to QR algorithms for NSS to be complete by 2035 in line with NSM-10.”
+[22] <a href="https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.204.pdf" class="external">https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.204.pdf<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — FIPS 204: Module-Lattice-Based Digital Signature Standard (NIST, 2024-08-13)
+> “This is referred to as the “hedged” variant of the signing procedure.”
+> “ML-DSA-87 is claimed to be in category 5”
+> “ML-DSA is believed to be secure, even against adversaries in possession of a large-scale quantum computer.”
+> “Public Key 1312 1952 2592 16 Signature Size 2420 3309 4627”
+[56] <a href="https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0_FAQ_.PDF" class="external">https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0_FAQ_.PDF<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — NSA, The Commercial National Security Algorithm Suite 2.0 and Quantum Computing FAQ
+> “NSA has confidence in CNSA 2.0 algorithms and will not require NSS developers to use hybrid certified products for security purposes”
+> “Hybrid solutions add complexity to protocols and cryptographic libraries”
+> “hybrid deployments add a second transition later as users eventually move away from classical algorithms entirely”
+> “Due to difficulties introduced when unencrypted IKEv2 messages exceed a certain byte size, it is not possible to directly replace the CNSA 1.0 public key algorithms with ML-KEM-1024”
+> “Do I need to use a composite signature? A: No.”
+> “standing up a parallel PKI using the new cryptographic algorithm rather than attempting to add an additional algorithm into an existing PKI structure”
+[68] <a href="https://datatracker.ietf.org/doc/rfc10073" class="external">https://datatracker.ietf.org/doc/rfc10073<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — RFC 10073: Composite ML-DSA for Use in X.509 Public Key Infrastructure (Proposed Standard, November 2026)
+> “RFC - Proposed Standard (November 2026)”
+> “combine the US NIST Module-Lattice-Based Digital Signature Algorithm (ML-DSA) with traditional algorithms RSASSA- PKCS1-v15, RSASSA-PSS, ECDSA, Ed25519, and Ed448”
+> “where the operator wants extra protection against breaks or catastrophic bugs in ML-DSA”
+> “M’ = Prefix || Label || len(ctx) || ctx || PH( M )”
+> “Check each component signature individually, according to its algorithm specification. If any fail, then the entire signature validation fails”
+> “Composite ML-DSA achieves weak non-separability”
+> “id-MLDSA65-ECDSA-P256-SHA512 OID: 1.3.6.1.5.5.7.6.45”
+> “output mldsaPK || tradPK”
+> “Despite the weak non-separability property offered by the composite signature combiner, key reuse MUST be avoided”
+[69] <a href="https://datatracker.ietf.org/doc/rfc9881" class="external">https://datatracker.ietf.org/doc/rfc9881<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — RFC 9881: Algorithm Identifiers for ML-DSA in X.509 (Proposed Standard, October 2025)
+> “RFC - Proposed Standard (October 2025)”
+> “The HashML-DSA mode defined in Section 5.4 of [FIPS204] MUST NOT be used”
+> “This restriction is primarily to increase interoperability”
+[70] <a href="https://datatracker.ietf.org/doc/rfc9909" class="external">https://datatracker.ietf.org/doc/rfc9909<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — RFC 9909: Algorithm Identifiers for SLH-DSA in X.509 (Proposed Standard, December 2025)
+> “RFC - Proposed Standard (December 2025)”
+[71] <a href="https://datatracker.ietf.org/doc/rfc9882" class="external">https://datatracker.ietf.org/doc/rfc9882<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — RFC 9882: Use of ML-DSA in the Cryptographic Message Syntax (CMS) (Proposed Standard, October 2025)
+> “RFC - Proposed Standard (October 2025)”
+[72] <a href="https://datatracker.ietf.org/doc/rfc9814" class="external">https://datatracker.ietf.org/doc/rfc9814<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — RFC 9814: Use of SLH-DSA in the Cryptographic Message Syntax (CMS) (Proposed Standard, July 2025)
+> “RFC - Proposed Standard (July 2025)”
+[73] <a href="https://datatracker.ietf.org/doc/rfc9802" class="external">https://datatracker.ietf.org/doc/rfc9802<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — RFC 9802: Use of HSS and XMSS in X.509 (Proposed Standard, June 2025)
+> “RFC - Proposed Standard (June 2025)”
+[74] <a href="https://datatracker.ietf.org/doc/rfc9935" class="external">https://datatracker.ietf.org/doc/rfc9935<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — RFC 9935: Algorithm Identifiers for ML-KEM in X.509 (Proposed Standard, March 2026)
+> “RFC - Proposed Standard (March 2026)”
+[75] <a href="https://datatracker.ietf.org/doc/draft-ietf-lamps-pq-composite-kem" class="external">https://datatracker.ietf.org/doc/draft-ietf-lamps-pq-composite-kem<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — draft-ietf-lamps-pq-composite-kem-24, Composite ML-KEM for use in X.509 PKI
+> “IESG state RFC Ed Queue”
+> “This document defines combinations of US NIST ML-KEM in hybrid with traditional algorithms RSA-OAEP, ECDH, X25519, and X448”
+[76] <a href="https://datatracker.ietf.org/doc/rfc9708" class="external">https://datatracker.ietf.org/doc/rfc9708<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — RFC 9708: Use of the HSS/LMS Hash-Based Signature Algorithm in CMS
+> “RFC - Proposed Standard (January 2025)”
+> “Obsoletes RFC 8708”</p></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-24" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#-pq-and-composite-signatures-in-x509-and-cms-new-seals-for-certificates" data-for="-pq-and-composite-signatures-in-x509-and-cms-new-seals-for-certificates">🪪 PQ and composite signatures in X.509 and CMS: new seals for certificates</a></li><li class="depth-1"><a href="#how-it-works-in-plain-english" data-for="how-it-works-in-plain-english">How it works, in plain English</a></li><li class="depth-1"><a href="#how-it-works-precisely" data-for="how-it-works-precisely">How it works, precisely</a></li><li class="depth-1"><a href="#systems-constraints" data-for="systems-constraints">Systems constraints</a></li><li class="depth-1"><a href="#challenges" data-for="challenges">Challenges</a></li><li class="depth-1"><a href="#the-nsa-position" data-for="the-nsa-position">The NSA position</a></li><li class="depth-1"><a href="#primary--backup" data-for="primary--backup">Primary ↔ backup</a></li><li class="depth-1"><a href="#specifications" data-for="specifications">Specifications</a></li><li class="depth-1"><a href="#in-go" data-for="in-go">In Go</a></li><li class="depth-1"><a href="#tutorials-and-explainers" data-for="tutorials-and-explainers">Tutorials and explainers</a></li><li class="depth-1"><a href="#sources" data-for="sources">Sources</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="../../Foundations/Post-Quantum/Post-Quantum-Field-Guide" class="internal">Post-Quantum Field Guide</a></li><li><a href="../../Standards-and-Deadlines/Standards-Tracker" class="internal">Standards Tracker</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://roydsouza.github.io/">Roy Peter D'Souza</a></li></ul></footer></div></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module">function f(i,e){if(!i)return;function r(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function t(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}i?.addEventListener("click",r),window.addCleanup(()=>i?.removeEventListener("click",r)),document.addEventListener("keydown",t),window.addCleanup(()=>document.removeEventListener("keydown",t))}function y(i){for(;i.firstChild;)i.removeChild(i.firstChild)}var h=class{constructor(e,r){this.container=e;this.content=r;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),r=this.onMouseMove.bind(this),t=this.onMouseUp.bind(this),o=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",r),document.addEventListener("mouseup",t),window.addEventListener("resize",o),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",r),()=>document.removeEventListener("mouseup",t),()=>window.removeEventListener("resize",o))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let r=this.createButton("+",()=>this.zoom(.1)),t=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(t),e.appendChild(o),e.appendChild(r),this.container.appendChild(e)}createButton(e,r){let t=document.createElement("button");return t.textContent=e,t.className="mermaid-control-button",t.addEventListener("click",r),window.addCleanup(()=>t.removeEventListener("click",r)),t}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}zoom(e){let r=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),t=this.content.getBoundingClientRect(),o=t.width/2,n=t.height/2,c=r-this.scale;this.currentPan.x-=o*c,this.currentPan.y-=n*c,this.scale=r,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){this.scale=1;let e=this.content.querySelector("svg");this.currentPan={x:e.getBoundingClientRect().width/2,y:e.getBoundingClientRect().height/2},this.updateTransform()}},C=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],E;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;E||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let r=E.default,t=new WeakMap;for(let n of e)t.set(n,n.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let a=t.get(s);a&&(s.innerHTML=a)}let n=C.reduce((s,a)=>(s[a]=window.getComputedStyle(document.documentElement).getPropertyValue(a),s),{}),c=document.documentElement.getAttribute("saved-theme")==="dark";r.initialize({startOnLoad:!1,securityLevel:"loose",theme:c?"dark":"base",themeVariables:{fontFamily:n["--codeFont"],primaryColor:n["--light"],primaryTextColor:n["--darkgray"],primaryBorderColor:n["--tertiary"],lineColor:n["--darkgray"],secondaryColor:n["--secondary"],tertiaryColor:n["--tertiary"],clusterBkg:n["--light"],edgeLabelBackground:n["--highlight"]}}),await r.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let n=0;n<e.length;n++){let v=function(){let g=l.querySelector("#mermaid-space"),m=l.querySelector(".mermaid-content");if(!m)return;y(m);let w=c.querySelector("svg").cloneNode(!0);m.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new h(g,m)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},c=e[n],s=c.parentElement,a=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(a),L=a.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),f(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="../../postscript.js" type="module"></script></html>
