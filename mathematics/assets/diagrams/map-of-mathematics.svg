@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="t">Map of Mathematics: Taxonomy and Frontier AI Traction</title>
+  <desc id="d">Visual map of mathematics grounded in MSC 2020 and Walliman, organized into three connected continents on a dark midnight sapphire, ultraviolet, and crimson sci-fi palette: Foundations and Logic (Set Theory, Category Theory, Type Theory and Lean 4 with high AI traction, Computability); Pure Mathematics Core (Number Theory highlighting hidden structure and linking the standalone Collatz vault, Algebra, Geometry and Topology, Analysis and PDEs, and Combinatorics with high AI traction); and Applied, Computational, and Crypto-Adjacent Mathematics (Cryptography linking Cryptocalypse, Lattice-Based, and Hash-Based vaults, Information Theory, Probability and Random Matrix Theory, Optimization and AlphaEvolve algorithms, and Mathematical Physics). Badges mark where frontier AI has highest traction today.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="55%" stop-color="#0d1026"/>
+      <stop offset="100%" stop-color="#190c24"/>
+    </linearGradient>
+    <marker id="aBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#56B4E9"/>
+    </marker>
+    <marker id="aRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#f43f5e"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="760" rx="16" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1197" height="757" rx="15" fill="none" stroke="#4c1d95" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="36" y="42" fill="#f8fafc" font-size="22" font-weight="800">Map of Mathematics: Continents, Bridges &amp; Frontier AI Traction</text>
+  <text x="36" y="66" fill="#cbd5e1" font-size="13.5">Oriented for engineers &amp; cryptographers (MSC 2020 + Walliman taxonomy) · highlighting where frontier LLMs hit hardest</text>
+
+  <!-- Legend -->
+  <g transform="translate(718, 22)" font-size="11.5" font-weight="700">
+    <rect x="0" y="0" width="142" height="26" rx="13" fill="#4c0519" stroke="#f43f5e" stroke-width="1.2"/>
+    <text x="71" y="17" text-anchor="middle" fill="#fecdd3">★ High AI Traction</text>
+    <rect x="150" y="0" width="148" height="26" rx="13" fill="#2e1065" stroke="#a78bfa" stroke-width="1.2"/>
+    <text x="224" y="17" text-anchor="middle" fill="#ddd6fe">◆ Pattern Discovery</text>
+    <rect x="306" y="0" width="140" height="26" rx="13" fill="#082f49" stroke="#56B4E9" stroke-width="1.2"/>
+    <text x="376" y="17" text-anchor="middle" fill="#bae6fd">● Deep Frontier</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- BAND 1: FOUNDATIONS & LOGIC (BEDROCK)                                  -->
+  <!-- ===================================================================== -->
+  <rect x="36" y="88" width="1128" height="118" rx="12" fill="#0b1024" stroke="#56B4E9" stroke-width="1.6"/>
+  <rect x="52" y="100" width="320" height="24" rx="12" fill="#082f49" stroke="#56B4E9" stroke-width="1.1"/>
+  <text x="212" y="116" text-anchor="middle" fill="#bae6fd" font-size="11.5" font-weight="800">CONTINENT 1 · FOUNDATIONS &amp; FORMAL LOGIC</text>
+  <text x="1146" y="117" text-anchor="end" fill="#94a3b8" font-size="12">The bedrock rules of proof — and the machine-checkable kernel powering AI verifiers</text>
+
+  <rect x="52" y="134" width="256" height="58" rx="8" fill="#111630" stroke="#334155" stroke-width="1.2"/>
+  <text x="66" y="156" fill="#bae6fd" font-size="13" font-weight="800">● Set Theory &amp; Model Theory</text>
+  <text x="66" y="176" fill="#cbd5e1" font-size="11.5">Axioms (ZFC), infinity, independence</text>
+
+  <rect x="324" y="134" width="268" height="58" rx="8" fill="#1e0b2e" stroke="#f43f5e" stroke-width="1.4"/>
+  <text x="338" y="156" fill="#fecdd3" font-size="13" font-weight="800">★ Type Theory &amp; Lean 4 / Mathlib</text>
+  <text x="338" y="176" fill="#e2e8f0" font-size="11">Proof kernel powering AlphaProof &amp; Aristotle</text>
+
+  <rect x="608" y="134" width="256" height="58" rx="8" fill="#111630" stroke="#a78bfa" stroke-width="1.2"/>
+  <text x="622" y="156" fill="#ddd6fe" font-size="13" font-weight="800">◆ Category Theory</text>
+  <text x="622" y="176" fill="#cbd5e1" font-size="11.5">Unifying language of maps &amp; symmetries</text>
+
+  <rect x="880" y="134" width="268" height="58" rx="8" fill="#111630" stroke="#56B4E9" stroke-width="1.2"/>
+  <text x="894" y="156" fill="#bae6fd" font-size="13" font-weight="800">● Computability &amp; Complexity</text>
+  <text x="894" y="176" fill="#cbd5e1" font-size="11.5">P vs NP, BQP, hard crypto problems</text>
+
+  <!-- ===================================================================== -->
+  <!-- BAND 2: PURE MATHEMATICS CORE (LEFT 570px) & APPLIED/CRYPTO (RIGHT)    -->
+  <!-- ===================================================================== -->
+  <!-- PURE CORE -->
+  <rect x="36" y="222" width="584" height="422" rx="12" fill="#0b1024" stroke="#a78bfa" stroke-width="1.8"/>
+  <rect x="52" y="234" width="320" height="24" rx="12" fill="#2e1065" stroke="#a78bfa" stroke-width="1.1"/>
+  <text x="212" y="250" text-anchor="middle" fill="#ddd6fe" font-size="11.5" font-weight="800">CONTINENT 2 · PURE MATHEMATICS CORE</text>
+
+  <!-- Number Theory (Featured!) -->
+  <rect x="52" y="270" width="552" height="92" rx="10" fill="#230b29" stroke="#f43f5e" stroke-width="1.8"/>
+  <text x="68" y="294" fill="#fecdd3" font-size="14.5" font-weight="800">◆ NUMBER THEORY — Core Focus: Hidden Structure</text>
+  <text x="68" y="316" fill="#e2e8f0" font-size="12">Primes, elliptic curves, murmurations (ML-discovered!), L-functions, Langlands, Riemann Zeta.</text>
+  <text x="68" y="336" fill="#ddd6fe" font-size="11.5">Simple integer rules hiding deep spectral &amp; algebraic symmetry — direct bridge to crypto.</text>
+  <text x="68" y="354" fill="#fde68a" font-size="11.5" font-weight="700">→ Sister Vault: Collatz (standalone 3n+1 conjecture vault, linked from Wing 4 &amp; Wing 5)</text>
+
+  <!-- Algebra + Combinatorics -->
+  <rect x="52" y="374" width="268" height="122" rx="8" fill="#111630" stroke="#56B4E9" stroke-width="1.3"/>
+  <text x="66" y="396" fill="#56B4E9" font-size="13.5" font-weight="800">◆ Algebra &amp; Algebraic Geom.</text>
+  <text x="66" y="418" fill="#cbd5e1" font-size="12">Groups, rings, Galois theory,</text>
+  <text x="66" y="436" fill="#cbd5e1" font-size="12">module lattices &amp; polynomial rings.</text>
+  <text x="66" y="458" fill="#bae6fd" font-size="11.5" font-weight="700">Crypto engine: ML-KEM / ML-DSA</text>
+  <text x="66" y="478" fill="#94a3b8" font-size="11">and elliptic-curve group laws live here</text>
+
+  <rect x="336" y="374" width="268" height="122" rx="8" fill="#1e0b2e" stroke="#f43f5e" stroke-width="1.4"/>
+  <text x="350" y="396" fill="#fecdd3" font-size="13.5" font-weight="800">★ Combinatorics &amp; Discrete</text>
+  <text x="350" y="418" fill="#e2e8f0" font-size="12">Graph theory, Ramsey bounds,</text>
+  <text x="350" y="436" fill="#e2e8f0" font-size="12">cap sets, additive combinatorics.</text>
+  <text x="350" y="458" fill="#fecdd3" font-size="11.5" font-weight="700">Hottest AI arena today:</text>
+  <text x="350" y="478" fill="#cbd5e1" font-size="11">FunSearch, AlphaEvolve &amp; Erdős problems</text>
+
+  <!-- Geometry/Topology + Analysis -->
+  <rect x="52" y="508" width="268" height="122" rx="8" fill="#111630" stroke="#a78bfa" stroke-width="1.3"/>
+  <text x="66" y="530" fill="#ddd6fe" font-size="13.5" font-weight="800">◆ Geometry &amp; Topology</text>
+  <text x="66" y="552" fill="#cbd5e1" font-size="12">Manifolds, curvature, knot invariants,</text>
+  <text x="66" y="570" fill="#cbd5e1" font-size="12">high-dimensional sphere packing.</text>
+  <text x="66" y="592" fill="#ddd6fe" font-size="11.5" font-weight="700">AI wins: AlphaGeometry (IMO),</text>
+  <text x="66" y="612" fill="#94a3b8" font-size="11">DeepMind knot-theory ML conjectures</text>
+
+  <rect x="336" y="508" width="268" height="122" rx="8" fill="#111630" stroke="#56B4E9" stroke-width="1.3"/>
+  <text x="350" y="530" fill="#56B4E9" font-size="13.5" font-weight="800">● Analysis &amp; PDEs</text>
+  <text x="350" y="552" fill="#cbd5e1" font-size="12">Real/complex analysis, Fourier &amp;</text>
+  <text x="350" y="570" fill="#cbd5e1" font-size="12">harmonic analysis, Navier–Stokes.</text>
+  <text x="350" y="592" fill="#bae6fd" font-size="11.5" font-weight="700">Deep frontier: analytic bounds</text>
+  <text x="350" y="612" fill="#94a3b8" font-size="11">drive zeta functions &amp; physics PDEs</text>
+
+  <!-- APPLIED, COMPUTATIONAL & CRYPTO-ADJACENT -->
+  <rect x="636" y="222" width="528" height="422" rx="12" fill="#0b1024" stroke="#f43f5e" stroke-width="1.8"/>
+  <rect x="652" y="234" width="386" height="24" rx="12" fill="#4c0519" stroke="#f43f5e" stroke-width="1.1"/>
+  <text x="845" y="250" text-anchor="middle" fill="#fecdd3" font-size="11.5" font-weight="800">CONTINENT 3 · APPLIED, COMPUTATIONAL &amp; CRYPTO</text>
+
+  <!-- Cryptography -->
+  <rect x="652" y="270" width="496" height="92" rx="10" fill="#082f49" stroke="#56B4E9" stroke-width="1.5"/>
+  <text x="668" y="294" fill="#e0f2fe" font-size="14" font-weight="800">★ Cryptography &amp; Post-Quantum Security</text>
+  <text x="668" y="316" fill="#bae6fd" font-size="12">Where pure-math breakthroughs immediately shake real-world security</text>
+  <text x="668" y="334" fill="#bae6fd" font-size="12">(discrete logs, factoring, lattice reduction, code decoding, hash proofs).</text>
+  <text x="668" y="354" fill="#fde68a" font-size="11.5" font-weight="700">→ Sister Vaults: Cryptocalypse · Lattice-Based · Hash-Based Cryptography</text>
+
+  <!-- Optimization & Algorithms -->
+  <rect x="652" y="374" width="496" height="78" rx="8" fill="#1e0b2e" stroke="#f43f5e" stroke-width="1.3"/>
+  <text x="668" y="396" fill="#fecdd3" font-size="13.5" font-weight="800">★ Algorithms, Search &amp; Optimization</text>
+  <text x="668" y="417" fill="#e2e8f0" font-size="12">Matrix multiplication, sorting networks, scheduling &amp; circuit discovery.</text>
+  <text x="668" y="436" fill="#cbd5e1" font-size="11.5">AlphaTensor &amp; AlphaEvolve broke decades-old algebraic bounds here.</text>
+
+  <!-- Probability & Random Matrix Theory -->
+  <rect x="652" y="464" width="496" height="78" rx="8" fill="#111630" stroke="#a78bfa" stroke-width="1.3"/>
+  <text x="668" y="486" fill="#ddd6fe" font-size="13.5" font-weight="800">◆ Probability, Information Theory &amp; Random Matrices</text>
+  <text x="668" y="507" fill="#cbd5e1" font-size="12">Error-correcting codes (HQC/RS/RM), entropy, stochastic processes.</text>
+  <text x="668" y="526" fill="#cbd5e1" font-size="11.5">Random Matrix Theory links prime-number zeta zeros to quantum chaos!</text>
+
+  <!-- Mathematical Physics -->
+  <rect x="652" y="554" width="496" height="76" rx="8" fill="#111630" stroke="#56B4E9" stroke-width="1.3"/>
+  <text x="668" y="576" fill="#bae6fd" font-size="13.5" font-weight="800">● Mathematical Physics &amp; Quantum Information</text>
+  <text x="668" y="597" fill="#cbd5e1" font-size="12">Symmetry groups, gauge dualities (geometric Langlands), Shor/Grover.</text>
+  <text x="668" y="616" fill="#94a3b8" font-size="11.5">Pure math discovered for its own sake repeatedly turns out to describe nature.</text>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER: NAVIGATING THIS VAULT                                          -->
+  <!-- ===================================================================== -->
+  <rect x="36" y="660" width="1128" height="80" rx="10" fill="#0b1024" stroke="#4c1d95" stroke-width="1.4"/>
+  <text x="54" y="683" fill="#f8fafc" font-size="13" font-weight="800">HOW FRONTIER AI IS CHANGING THE MAP (2024–2026+)</text>
+  <text x="1146" y="683" text-anchor="end" fill="#cbd5e1" font-size="12">Focus of this vault: meaning, breakthroughs &amp; impact — not proof grinding</text>
+
+  <rect x="54" y="694" width="346" height="36" rx="6" fill="#1e0b2e" stroke="#f43f5e" stroke-width="1.1"/>
+  <text x="227" y="717" text-anchor="middle" fill="#fecdd3" font-size="11.5"><tspan font-weight="800">Fastest Wins:</tspan> Combinatorics, Lean 4, Algorithms</text>
+
+  <rect x="427" y="694" width="346" height="36" rx="6" fill="#2e1065" stroke="#a78bfa" stroke-width="1.1"/>
+  <text x="600" y="717" text-anchor="middle" fill="#ddd6fe" font-size="11.5"><tspan font-weight="800">Hidden Patterns:</tspan> Number Theory, Knots, L-Functions</text>
+
+  <rect x="800" y="694" width="348" height="36" rx="6" fill="#082f49" stroke="#56B4E9" stroke-width="1.1"/>
+  <text x="974" y="717" text-anchor="middle" fill="#bae6fd" font-size="11.5"><tspan font-weight="800">Live Horizon:</tspan> Weekly frontier-lab math sweep</text>
+</svg>

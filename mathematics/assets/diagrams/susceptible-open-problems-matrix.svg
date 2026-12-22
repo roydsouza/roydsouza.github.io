@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="t">Open Problems Susceptibility Matrix: Where Frontier LLMs Strike Next</title>
+  <desc id="d">Two-dimensional susceptibility matrix explaining which open mathematical problems are most vulnerable to frontier LLMs versus which remain conceptually distant as of December 2026. Horizontal axis runs from Automatic Checkable Feedback (left: Lean kernel or scoreable bound) to Deep Conceptual Invention Required (right). Vertical axis runs from Explicit Constructions and Combinatorics (top) to Global Infinite Arithmetic Structure (bottom). Top-left Sweet Spot highlights Erdős combinatorial problems, Ramsey and extremal bounds, matrix multiplication and packing constructions, and formalizing known proofs in Lean 4. Bottom-left ML Pattern Zone highlights elliptic-curve murmurations, LMFDB data mining, and knot invariants. Middle-right Boundary highlights the Collatz 3n+1 conjecture (linking the standalone Collatz vault) and structured-lattice cryptanalysis. Bottom-right Distant Frontier highlights Birch and Swinnerton-Dyer (noting Riemann Hypothesis moved out via Nov-Dec 2026 Lean-checked proofs), P vs NP (relativization and natural-proof barriers) alongside unforced Navier-Stokes (A/B open while forced C/D claim is disputed), and General Arithmetic Langlands.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="55%" stop-color="#0d1026"/>
+      <stop offset="100%" stop-color="#190c24"/>
+    </linearGradient>
+    <marker id="aAxis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="760" rx="16" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1197" height="757" rx="15" fill="none" stroke="#4c1d95" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="36" y="42" fill="#f8fafc" font-size="22" font-weight="800">Which Open Problems Yield to Frontier AI — And Why?</text>
+  <text x="36" y="66" fill="#cbd5e1" font-size="13.5">Mapping open mathematics by verifiability vs. conceptual depth (near-term breakthroughs vs. deep multi-decade frontiers)</text>
+
+  <!-- Quadrant Grid (x=96..1156, y=104..616; midX=626, midY=360) -->
+  <!-- Q1 Top-Left: Highest Near-Term AI Yield -->
+  <rect x="96" y="104" width="522" height="248" rx="12" fill="#230b29" stroke="#f43f5e" stroke-width="1.8"/>
+  <rect x="112" y="118" width="290" height="24" rx="12" fill="#4c0519" stroke="#f43f5e" stroke-width="1.1"/>
+  <text x="257" y="134" text-anchor="middle" fill="#fecdd3" font-size="11.5" font-weight="800">★ HIGHEST NEAR-TERM AI YIELD (2025–2028)</text>
+
+  <rect x="112" y="152" width="238" height="86" rx="8" fill="#111630" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="124" y="172" fill="#fecdd3" font-size="12.5" font-weight="800">Erdős Combinatorial List</text>
+  <text x="124" y="191" fill="#e2e8f0" font-size="11.5">1,000+ concrete open problems;</text>
+  <text x="124" y="208" fill="#e2e8f0" font-size="11.5">many yield to literature synthesis,</text>
+  <text x="124" y="224" fill="#fecdd3" font-size="11.5">counterexamples &amp; Lean 4 search.</text>
+
+  <rect x="364" y="152" width="238" height="86" rx="8" fill="#111630" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="376" y="172" fill="#fecdd3" font-size="12.5" font-weight="800">Extremal &amp; Packing Bounds</text>
+  <text x="376" y="191" fill="#e2e8f0" font-size="11.5">Ramsey numbers, cap sets, sphere</text>
+  <text x="376" y="208" fill="#e2e8f0" font-size="11.5">packing, kissing numbers, matmul.</text>
+  <text x="376" y="224" fill="#fecdd3" font-size="11.5">AlphaEvolve / FunSearch sweet spot.</text>
+
+  <rect x="112" y="250" width="490" height="86" rx="8" fill="#022c22" stroke="#009E73" stroke-width="1.2"/>
+  <text x="126" y="272" fill="#a7f3d0" font-size="12.5" font-weight="800">✓ Auto-Formalizing Known Proofs &amp; Filling Technical Lemmas (Lean 4)</text>
+  <text x="126" y="293" fill="#d1fae5" font-size="11">High-leverage multiplier: turns human proof sketches into verified Mathlib modules,</text>
+  <text x="126" y="311" fill="#d1fae5" font-size="11.5">making the next wave of open problems directly accessible to RL provers.</text>
+
+  <!-- Q2 Top-Right: Tricky Elementary Statements -->
+  <rect x="634" y="104" width="522" height="248" rx="12" fill="#160f2e" stroke="#a78bfa" stroke-width="1.6"/>
+  <rect x="650" y="118" width="320" height="24" rx="12" fill="#2e1065" stroke="#a78bfa" stroke-width="1.1"/>
+  <text x="810" y="134" text-anchor="middle" fill="#ddd6fe" font-size="11.5" font-weight="800">◆ SIMPLE TO TEST, HARD TO PROVE GLOBALLY</text>
+
+  <rect x="650" y="152" width="490" height="88" rx="8" fill="#1f1606" stroke="#E69F00" stroke-width="1.5"/>
+  <text x="664" y="173" fill="#fde68a" font-size="13" font-weight="800">Collatz Conjecture (3n + 1) — Sister Vault Link</text>
+  <text x="664" y="193" fill="#e2e8f0" font-size="11.5">Trivial to compute up to 2^71, yet resists every known global proof method.</text>
+  <text x="664" y="210" fill="#cbd5e1" font-size="11">AI hunts anomalies &amp; formalizes partial bounds (Tao 2019), not brute-force ∞.</text>
+  <text x="664" y="229" fill="#fde68a" font-size="11" font-weight="700">→ Explored in depth in the standalone Collatz vault</text>
+
+  <rect x="650" y="252" width="490" height="84" rx="8" fill="#111630" stroke="#a78bfa" stroke-width="1.2"/>
+  <text x="664" y="273" fill="#ddd6fe" font-size="12.5" font-weight="800">Cryptographic Hardness &amp; Algebraic Shortcuts</text>
+  <text x="664" y="294" fill="#cbd5e1" font-size="11.5">Elliptic-curve discrete logs, structured lattices, multivariate/code attacks: a single</text>
+  <text x="664" y="312" fill="#cbd5e1" font-size="11">novel shortcut is quickly verifiable once found — high-stakes frontier (Cryptocalypse).</text>
+
+  <!-- Q3 Bottom-Left: ML Pattern & Conjecture Discovery -->
+  <rect x="96" y="368" width="522" height="248" rx="12" fill="#0b152d" stroke="#56B4E9" stroke-width="1.6"/>
+  <rect x="112" y="382" width="320" height="24" rx="12" fill="#082f49" stroke="#56B4E9" stroke-width="1.1"/>
+  <text x="272" y="398" text-anchor="middle" fill="#bae6fd" font-size="11.5" font-weight="800">◆ ML PATTERN &amp; CONJECTURE DISCOVERY ZONE</text>
+
+  <rect x="112" y="416" width="490" height="90" rx="8" fill="#111630" stroke="#56B4E9" stroke-width="1.3"/>
+  <text x="126" y="437" fill="#bae6fd" font-size="13" font-weight="800">Hidden Structure in Number Theory (LMFDB / OEIS)</text>
+  <text x="126" y="457" fill="#e2e8f0" font-size="10.8">Elliptic-curve murmurations, L-function statistics, modular forms, and prime-gap patterns.</text>
+  <text x="126" y="475" fill="#cbd5e1" font-size="11">Massive clean datasets let ML uncover statistical laws invisible to hand calculations.</text>
+  <text x="126" y="494" fill="#a7f3d0" font-size="11" font-weight="700">✓ Already delivered real new number theory (2022–2026)</text>
+
+  <rect x="112" y="518" width="490" height="82" rx="8" fill="#111630" stroke="#334155" stroke-width="1.2"/>
+  <text x="126" y="539" fill="#ddd6fe" font-size="12.5" font-weight="800">Low-Dimensional Topology, Knots &amp; Representation Theory</text>
+  <text x="126" y="560" fill="#cbd5e1" font-size="11.5">Millions of computable invariants let neural saliency models pinpoint exact conjectural</text>
+  <text x="126" y="578" fill="#cbd5e1" font-size="11">identities (e.g., Kazhdan–Lusztig polynomials, hyperbolic vs algebraic knot signatures).</text>
+
+  <!-- Q4 Bottom-Right: Deep Conceptual Frontier -->
+  <rect x="634" y="368" width="522" height="248" rx="12" fill="#0b1024" stroke="#475569" stroke-width="1.6" stroke-dasharray="6,4"/>
+  <rect x="650" y="382" width="356" height="24" rx="12" fill="#1e293b" stroke="#94a3b8" stroke-width="1.1"/>
+  <text x="828" y="398" text-anchor="middle" fill="#e2e8f0" font-size="11.5" font-weight="800">● DEEP CONCEPTUAL FRONTIER (NEW THEORY NEEDED)</text>
+
+  <rect x="650" y="416" width="238" height="92" rx="8" fill="#111630" stroke="#475569" stroke-width="1.2"/>
+  <text x="662" y="437" fill="#f8fafc" font-size="12.5" font-weight="800">Birch &amp; Swinnerton-Dyer</text>
+  <text x="662" y="457" fill="#cbd5e1" font-size="11">Deep arithmetic geometry linking</text>
+  <text x="662" y="474" fill="#cbd5e1" font-size="11">curve rank to L(E,1); still open</text>
+  <text x="662" y="491" fill="#94a3b8" font-size="10.5">(RH left this box in Nov–Dec '26).</text>
+
+  <rect x="902" y="416" width="238" height="92" rx="8" fill="#111630" stroke="#475569" stroke-width="1.2"/>
+  <text x="914" y="437" fill="#f8fafc" font-size="12" font-weight="800">P vs NP · Unforced N–S</text>
+  <text x="914" y="457" fill="#cbd5e1" font-size="11">P vs NP faces relativization &amp; natural-</text>
+  <text x="914" y="474" fill="#cbd5e1" font-size="11">proof barriers; unforced N–S (A/B)</text>
+  <text x="914" y="491" fill="#94a3b8" font-size="10.5">stays open (forced C/D disputed).</text>
+
+  <rect x="650" y="520" width="490" height="80" rx="8" fill="#111630" stroke="#334155" stroke-width="1.2"/>
+  <text x="664" y="541" fill="#bae6fd" font-size="12.5" font-weight="800">General Arithmetic Langlands Program</text>
+  <text x="664" y="562" fill="#cbd5e1" font-size="11.5">Generational architecture — AI contributes first by formalizing stepping stones and</text>
+  <text x="664" y="580" fill="#cbd5e1" font-size="11.5">discovering numerical hints (Layer 2 → Layer 3), not one-shotting the grand theorem.</text>
+
+  <!-- Axis Labels -->
+  <text x="52" y="360" text-anchor="middle" fill="#cbd5e1" font-size="12" font-weight="800" transform="rotate(-90 52 360)">FINITE CONSTRUCTIONS  ↑   ·   ↓  GLOBAL INFINITE STRUCTURE</text>
+  <line x1="120" y1="638" x2="1130" y2="638" stroke="#64748b" stroke-width="1.8" marker-end="url(#aAxis)"/>
+  <text x="120" y="658" fill="#fecdd3" font-size="12" font-weight="800">← Fast Verifiable Feedback (Lean 4 / Scoreable Evaluator / Clean Dataset)</text>
+  <text x="1130" y="658" text-anchor="end" fill="#94a3b8" font-size="12" font-weight="800">Requires Inventing New Mathematical Frameworks →</text>
+
+  <!-- Footer takeaway -->
+  <rect x="36" y="680" width="1128" height="58" rx="10" fill="#0b1024" stroke="#4c1d95" stroke-width="1.4"/>
+  <text x="600" y="704" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="800">The Rule of Thumb: Wherever AI can test ideas against a sharp verifier, breakthroughs accelerate.</text>
+  <text x="600" y="724" text-anchor="middle" fill="#cbd5e1" font-size="12">As Lean 4 &amp; Mathlib expand, even former "distant" targets (such as RH &amp; ERH in Nov–Dec 2026) migrate leftward.</text>
+</svg>

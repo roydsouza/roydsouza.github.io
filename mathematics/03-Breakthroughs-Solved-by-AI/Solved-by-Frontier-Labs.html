@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><title>Solved by Frontier Labs</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Mathematics"/><meta property="og:title" content="Solved by Frontier Labs"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Solved by Frontier Labs"/><meta name="twitter:description" content="A dated registry of what AI systems actually produced in mathematics, 2021–2026, and what the evidence supports"/><meta property="og:description" content="A dated registry of what AI systems actually produced in mathematics, 2021–2026, and what the evidence supports"/><meta property="og:image:alt" content="A dated registry of what AI systems actually produced in mathematics, 2021–2026, and what the evidence supports"/><meta property="og:image" content="https://roydsouza.github.io/mathematics/static/og-image.png"/><meta property="og:image:url" content="https://roydsouza.github.io/mathematics/static/og-image.png"/><meta name="twitter:image" content="https://roydsouza.github.io/mathematics/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="roydsouza.github.io/mathematics"/><meta property="og:url" content="https://roydsouza.github.io/mathematics/03-Breakthroughs-Solved-by-AI/Solved-by-Frontier-Labs"/><meta property="twitter:url" content="https://roydsouza.github.io/mathematics/03-Breakthroughs-Solved-by-AI/Solved-by-Frontier-Labs"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="A dated registry of what AI systems actually produced in mathematics, 2021–2026, and what the evidence supports"/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" spa-preserve/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  padding: 2rem;
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}</style><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" spa-preserve/><script src="../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://roydsouza.github.io/mathematics/index.xml"/></head><body data-slug="03-Breakthroughs-Solved-by-AI/Solved-by-Frontier-Labs"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">Mathematics</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-25"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-25" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../03-Breakthroughs-Solved-by-AI/">03 Breakthroughs Solved by AI</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>Solved by Frontier Labs</a></div></nav><h1 class="article-title">Solved by Frontier Labs</h1><p show-comma="true" class="content-meta"><time datetime="2026-12-22T06:15:05.337Z">Dec 21, 2026</time><span>16 min read</span></p><ul class="tags"><li><a href="../tags/mathematics" class="internal tag-link">mathematics</a></li><li><a href="../tags/breakthroughs" class="internal tag-link">breakthroughs</a></li><li><a href="../tags/ai" class="internal tag-link">ai</a></li></ul></div></div><article class="popover-hint"><p>∑ <a href="../" class="internal alias" data-slug="index">Mathematics</a> › Solved by Frontier Labs</p>
+<p><img src="../assets/banners/banner-solved-by-ai.svg" width="auto" height="auto" alt="Breakthroughs Solved by AI — Wing 3 Milestones banner"/></p>
+<h1 id="-solved-by-frontier-labs">🏆 Solved by Frontier Labs<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-solved-by-frontier-labs" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<p><img src="../assets/diagrams/ai-math-breakthroughs-timeline.svg" width="auto" height="auto" alt="Timeline of AI breakthroughs in pure mathematics, 2021–2026, and why each matters"/></p>
+<p>“AI solved a math problem” can mean a checked proof of a new theorem, a useful construction, a formalization of a known result, or a contest score. Those are different achievements. This registry gives the date, what the system produced, and what the evidence supports. The status labels are deliberately narrow: a proof assistant accepting a proof is not the same thing as the mathematical community understanding and accepting it.</p>
+<blockquote class="callout tip" data-callout="tip">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>As of 21 December 2026 </p></div>
+                  
+                </div>
+<div class="callout-content">
+<p>Two proofs of the Riemann hypothesis now exist as machine-checked Lean proofs: Levent Alpöge’s, found with Anthropic’s Claude (announced 20 November 2026), and OpenAI’s proof of the more general extended Riemann hypothesis (released 12 December 2026). Both passed independent formal checks.[32][35] Neither has yet met the Clay Institute’s conditions for the prize: publication, two years, and general acceptance.[29][30]</p>
+</div>
+</blockquote>
+<h2 id="the-registry">The registry<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#the-registry" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Date</th><th>Result and status</th><th>What the system did</th><th>Why it matters, and the boundary</th></tr></thead><tbody><tr><td>Dec 2021</td><td><strong>📗 Expert-reviewed</strong>: knot theory and representation theory (Google DeepMind with mathematicians, <em>Nature</em>)[20]</td><td>Machine-learning models spotted a relation between algebraic and geometric invariants of knots, which the mathematicians then proved; the same framework suggested a conjecture in representation theory.[20]</td><td>AI pointing human intuition at a theorem. A collaboration, not an autonomous prover.</td></tr><tr><td>Oct 2022</td><td><strong>📗 Expert-reviewed</strong>: AlphaTensor matrix-multiplication algorithms (Google DeepMind, <em>Nature</em>)[21]</td><td>Reinforcement learning searched for tensor decompositions that encode multiplication algorithms. It found provably correct algorithms with fewer scalar multiplications, including a 4×4 algorithm over a finite field that beat Strassen’s two-level method for the first time since 1969.[21]</td><td>Fewer multiplications means less arithmetic inside numerical software. The result holds for particular sizes and number systems; it does not settle the general complexity of matrix multiplication.</td></tr><tr><td>Dec 2023</td><td><strong>📗 Expert-reviewed</strong>: FunSearch cap sets and bin packing (Google DeepMind, <em>Nature</em>, with Jordan Ellenberg)[8]</td><td>A language model proposed programs and an evaluator scored them. It found larger cap sets than any known, “the largest increase in the size of cap sets in the past 20 years”, and better bin-packing heuristics.[8]</td><td>Search improves concrete objects when a fast evaluator gives feedback. A bigger construction is not a solution of the general cap-set problem.</td></tr><tr><td>Jul 2024</td><td><strong>🧪 Benchmark</strong>: IMO 2024 silver standard (AlphaProof and AlphaGeometry 2)[7]</td><td>The systems scored 28 of 42 points; gold started at 29. The problems were translated into formal language by hand first.[7]</td><td>A demanding, bounded contest, graded by Gowers and Myers. Not an open research problem.</td></tr><tr><td>2025</td><td><strong>🧪 Benchmark</strong>: Aristotle at IMO 2025 (Harmonic)[14]</td><td>Complete Lean proofs, without gaps, for five of the six problems.[14]</td><td>Formal checking makes the contest result reliable. Contest problems are selected and time-bounded, so this says little about research autonomy.</td></tr><tr><td>2025</td><td><strong>📄 Lab or preprint report</strong>: AlphaEvolve construction search (Georgiev, Gómez-Serrano, Tao, Wagner)[9]</td><td>On 67 problems across analysis, combinatorics, geometry and number theory, it rediscovered the best known solutions in most cases and improved several.[9]</td><td>Evaluator-guided program evolution can find better finite constructions, sometimes generalizing them into formulas. Each improvement still needs mathematical interpretation.</td></tr><tr><td>May 2026</td><td><strong>📗 Expert-reviewed</strong>: Erdős unit-distance conjecture disproved (OpenAI)[23][24]</td><td>An internal OpenAI model built point sets with more unit distances than the conjecture allowed, using tools from algebraic number theory. Nine mathematicians, including Alon, Gowers and Tsimerman, published a “human-verified” digest of the counterexample.[23][24] Gowers said that had a human submitted it to the <em>Annals of Mathematics</em> he “would have recommended acceptance without any hesitation”; Will Sawin has since shown the exponent can be taken as δ = 0.014.[23]</td><td>A famous conjecture refuted by a machine-found construction. The polished account is human work, and the wider unit-distance problem stays open.</td></tr><tr><td>May 2026</td><td><strong>📄 Lab or preprint report</strong>: formal proof search on Erdős problems (Tsoukalas and 20 co-authors)[22]</td><td>An agent that generates Lean proofs “autonomously resolved 9 of 353 open Erdős problems” at a few hundred dollars each, and proved 44 of 492 OEIS conjectures.[22]</td><td>Small, precisely stated problems suit formal search. The counts are the authors’; inspect each theorem’s statement.</td></tr><tr><td>Sep 2026</td><td><strong>📄 Lab or preprint report, disputed</strong>: Navier–Stokes blow-up with a smooth force (OpenAI)[26][27][28]</td><td>OpenAI released a written proof and a Lean formalization that a smooth fluid at rest, pushed by a smooth external force, can develop a singularity in finite time. It says this establishes statements C and D of the official Millennium formulation.[26] A King’s College London and Cambridge preprint found that the Lean version and the written proof “make different mathematical claims”: in one place “the written proof makes a claim that is stronger than the corresponding claim in the computer-checked version”.[27] OpenAI says it does not intend to claim the Millennium Prize.[26]</td><td>Under Fefferman’s official formulation, proving any one of four statements would do, so a correct forced construction would count.[28] It would not settle the unforced questions A and B, which many regard as the physical heart of the problem.[28] Until the mismatch is resolved, treat it as an open claim.</td></tr><tr><td>Sep 2026</td><td><strong>📄 Lab or preprint report</strong>: unforced Euler blow-up (OpenAI)[26]</td><td>In the same release, OpenAI reports that about 100 agents working for some 50 hours resolved the regularity question for the Euler equations (Navier–Stokes without viscosity) in its unforced version, showing blow-up with no external force.[26] It credits concurrent work by Levent Alpöge and Tristan Buckmaster, who proved a forced Euler result, and says an investigation confirmed that Buckmaster’s Codex prompts could not have influenced its system.[26]</td><td>Euler regularity is not a Millennium problem. This vault has found no independent check of the claim yet, so treat it as a lab report.</td></tr><tr><td>Oct 2026</td><td><strong>🧪 Benchmark</strong>: First Proof, third batch[25]</td><td>Five AI systems attempted ten research problems whose known solutions run to at most 12 pages; thirty expert reviewers graded correctness, exposition and citation. The best system solved 9 of 10 at a cost of <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9463em;vertical-align:-0.1944em;"></span><span class="mord">1</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">888</span><span class="mpunct">;</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">Op</span><span class="mord mathnormal">e</span><span class="mord mathnormal">n</span><span class="mord mathnormal">A</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.07847em;">I</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7519em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">′</span></span></span></span></span></span></span></span></span><span class="mord mathnormal">s</span><span class="mord mathnormal">m</span><span class="mord mathnormal">o</span><span class="mord mathnormal">d</span><span class="mord mathnormal">e</span><span class="mord mathnormal" style="margin-right:0.01968em;">l</span><span class="mord mathnormal">a</span><span class="mord mathnormal" style="margin-right:0.01968em;">l</span><span class="mord mathnormal">o</span><span class="mord mathnormal">n</span><span class="mord mathnormal">eso</span><span class="mord mathnormal" style="margin-right:0.01968em;">l</span><span class="mord mathnormal" style="margin-right:0.03588em;">v</span><span class="mord mathnormal">e</span><span class="mord mathnormal">d</span><span class="mord">7</span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mord mathnormal" style="margin-right:0.02778em;">or</span></span></span></span>36; an open-weight system solved none.[25]</td><td>The best current test of research-level proof writing. It measures proof attempts on problems that already have solutions, not new theorems.</td></tr><tr><td>Nov 2026</td><td><strong>✅ Proof-checked</strong>: the Riemann hypothesis (Levent Alpöge, working with Claude)[31][32][33]</td><td>Alpöge announced a proof found with Claude of the Riemann hypothesis and the generalized Riemann hypothesis for Dirichlet L-functions, released as a Lean library of about 17 million lines.[31][32] A day later the Lean FRO and Mathlib Initiative certified “both the statement and the proof”; two tools confirmed the theorem is exactly Mathlib’s statement of RH.[32] On 25 November Luke Sernau and Anthropic colleagues released a 76,000-line rewrite of the same theorems, which all six kernels in Lean’s comparator accepted; Andrew Sutherland at MIT and others published their own checks, and a public dashboard tracks who has checked what.[33]</td><td>The first machine-checked proof of the most famous open problem in mathematics. The formal proof is complete; the human understanding is not. Rubinstein’s guide to the proof reduces the central inequality to thirteen hypotheses that it does not yet prove by hand.[33] The Clay Institute calls the road to “rigorous human understanding” arduous.[29]</td></tr><tr><td>Dec 2026</td><td><strong>✅ Proof-checked</strong>: the extended Riemann hypothesis for Dedekind zeta functions (OpenAI)[34][35]</td><td>A 145-page manuscript and a Lean proof that every zero of the Dedekind zeta function of a number field in the critical strip lies on the line Re s = 1/2; the rational numbers give the Riemann hypothesis.[34][35] Michael Rubinstein’s independent run passed every check, including the Comparator tool and five independent proof checkers.[35]</td><td>A second, independent route to RH, generalized to all number fields. Rubinstein notes that checking that the Lean statements say what the hypotheses say “is a separate matter”.[35] OpenAI calls its manuscripts “raw research data, rather than polished academic papers”.[36]</td></tr></tbody></table></div>
+<h3 id="reading-the-status-labels">Reading the status labels<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#reading-the-status-labels" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>✅ Proof-checked</strong>: a proof assistant accepted a proof of a stated formal proposition, and someone checked that the formal statement matches the intended one. The strongest evidence of correctness; it says nothing yet about understanding or acceptance.</li>
+<li><strong>📗 Expert-reviewed</strong>: mathematicians have checked the argument, for example in a refereed journal.</li>
+<li><strong>📄 Lab or preprint report</strong>: a lab or manuscript makes the claim; independent review is pending or disputed.</li>
+<li><strong>🧪 Benchmark</strong>: a result on a fixed set of tasks, not a claim about new mathematics.</li>
+</ul>
+<h2 id="what-the-2026-results-change">What the 2026 results change<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#what-the-2026-results-change" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Three things stand out for an engineer reading this list.</p>
+<ol>
+<li><strong>Formal proof became the currency of trust.</strong> The RH and ERH proofs were accepted as formally correct within days, not years, because anyone could rerun the checkers. The Lean community spelled out what it checked for RH: the statement, the compilation, the match between them, and the proof itself, using several independent checkers.[32] The two proofs differ in how they were vouched for: Alpöge’s was certified by the Lean FRO and Mathlib Initiative on behalf of the community, with many independent reruns;[32][33] OpenAI’s, so far, rests on its own release plus one thorough independent check by Rubinstein.[35] Navier–Stokes shows the other side: when the formal statement and the prose diverge, the formal check proves something, but perhaps not the thing announced.[27]</li>
+<li><strong>Checked is not understood.</strong> The formal proofs are millions of lines (or tens of thousands after rewriting). Mathematicians are now writing guides to explain <em>why</em> the proofs work.[33] The Clay rules exist for exactly this gap: they require publication, two years, and general acceptance before a prize.[30]</li>
+<li><strong>Labs disagree with each other in public.</strong> OpenAI’s Navier–Stokes claim drew an independent challenge from academic mathematicians;[27] its ERH proof was checked independently by a mathematician running a rival lab’s coding tool, Claude Code.[35] This is healthy. A claim’s evidence label should follow the independent checks, not the press release.</li>
+</ol>
+<p>For the methods behind these results, see <a href="../02-Frontier-Labs/Approaches-Compared" class="internal alias" data-slug="02-Frontier-Labs/Approaches-Compared">Approaches Compared</a> and the lab pages under <a href="../02-Frontier-Labs/Frontier-Labs-in-Mathematics" class="internal alias" data-slug="02-Frontier-Labs/Frontier-Labs-in-Mathematics">Frontier Labs in Mathematics</a>. For problems that may fall next, see <a href="../04-Susceptible-Open-Problems/Open-Problems-Susceptible-to-AI" class="internal alias" data-slug="04-Susceptible-Open-Problems/Open-Problems-Susceptible-to-AI">Open Problems Susceptible to AI</a>. For machine learning finding patterns in number theory, see <a href="../05-Hidden-Structure-in-Number-Theory/Murmurations-and-ML-Discovery" class="internal alias" data-slug="05-Hidden-Structure-in-Number-Theory/Murmurations-and-ML-Discovery">Murmurations and ML Discovery</a>.</p>
+<h2 id="sources">Sources<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#sources" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>[7] <a href="https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level" class="external">https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>
+> “Our system achieved a final score of 28 points”
+> “First, the problems were manually translated into formal mathematical language for our systems to understand.”
+> “Our systems solved one problem within minutes and took up to three days to solve the others.”
+> “olutions were scored according to the IMO’s point-awarding rules by prominent mathematicians Prof Sir Timothy Gowers”
+> “Dr Joseph Myers, a two-time IMO gold medalist and Chair of the IMO 2024 Problem Selection Committee”
+> “the gold-medal threshold starts at 29 points”
+[8] <a href="https://deepmind.google/blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models" class="external">https://deepmind.google/blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>
+> “FunSearch discovered new solutions for the cap set problem, a longstanding open problem in mathematics.”
+> “we used it to discover more effective algorithms for the “bin-packing” problem”
+> “in a paper published in Nature, we introduce FunSearch”
+> “We collaborated with Jordan Ellenberg”
+> “This represents the largest increase in the size of cap sets in the past 20 years.”
+[9] <a href="https://arxiv.org/abs/2511.02864" class="external">https://arxiv.org/abs/2511.02864<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>
+> “we considered a list of 67 problems spanning mathematical analysis, combinatorics, geometry, and number theory. The system rediscovered the best known solutions in most of the cases and discovered improved solutions in several.”
+> “Authors:Bogdan Georgiev, Javier Gómez-Serrano, Terence Tao, Adam Zsolt Wagner”
+> “last revised 22 Dec 2025 (this version, v3)”
+> “In some instances, AlphaEvolve is also able to generalize results for a finite number of input values into a formula valid for all input values.”
+[14] <a href="https://arxiv.org/pdf/2510.01346" class="external">https://arxiv.org/pdf/2510.01346<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>
+> “Our formal solutions to five of the six IMO 2025 problems are available on GitHub”
+> “we only consider a problem to be solved if our system produces a complete proof using the Lean 4 proof language and its mathematical library Mathlib, without gaps or unsound axioms like sorryAx”
+[20] <a href="https://www.nature.com/articles/s41586-021-04086-x" class="external">https://www.nature.com/articles/s41586-021-04086-x<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Davies et al., Advancing mathematics by guiding human intuition with AI (Nature, 2021)
+> “Published: 01 December 2021”
+> “discovering and proving one of the first relationships between algebraic and geometric invariants in knot theory and conjecturing a resolution to the combinatorial invariance conjecture for symmetric groups”
+[21] <a href="https://www.nature.com/articles/s41586-022-05172-4" class="external">https://www.nature.com/articles/s41586-022-05172-4<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Fawzi et al., Discovering faster matrix multiplication algorithms with reinforcement learning (Nature, 2022)
+> “Published: 05 October 2022”
+> “AlphaTensor discovers from scratch many provably correct matrix multiplication algorithms that improve over existing algorithms in terms of number of scalar multiplications”
+> “improve over Strassen’s two-level algorithm for multiplying 4 × 4 matrices for the first time, to our knowledge, since its inception in 1969”
+[22] <a href="https://arxiv.org/abs/2605.22763" class="external">https://arxiv.org/abs/2605.22763<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Tsoukalas et al., Advancing Mathematics Research with AI-Driven Formal Proof Search (arXiv 2605.22763)
+> “Our most capable agent autonomously resolved 9 of 353 open Erdős problems at the per-problem cost of a few hundred dollars, proved 44/492 OEIS conjectures”
+> “Submitted on 21 May 2026”
+[23] <a href="https://openai.com/index/model-disproves-discrete-geometry-conjecture" class="external">https://openai.com/index/model-disproves-discrete-geometry-conjecture<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — OpenAI, An OpenAI model has disproved a central conjecture in discrete geometry (20 May 2026)
+> “May 20, 2026 Research Milestone An OpenAI model has disproved a central conjecture in discrete geometry”
+> “the key ingredients of the construction come from a very different part of mathematics known as algebraic number theory”
+> “if a human had written the paper and submitted it to the Annals of Mathematics and I had been asked for a quick opinion, I would have recommended acceptance without any hesitation”
+> “a forthcoming refinement due to Princeton mathematics professor Will Sawin has shown one can take”
+[24] <a href="https://cdn.openai.com/pdf/00191fd2-3b93-47a3-aff3-6e8bcf787959/unit-distance-proof.pdf" class="external">https://cdn.openai.com/pdf/00191fd2-3b93-47a3-aff3-6e8bcf787959/unit-distance-proof.pdf<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Alon, Bloom, Gowers, Litt, Sawin, Shankar, Tsimerman, Wang, Wood, Remarks on the disproof of the unit distance conjecture
+> “We present a short, digested, human-verified version of the recent OpenAI-generated counterexample to the Erdős unit distance conjecture”
+[25] <a href="https://1stproof.org/third-batch-press-release.html" class="external">https://1stproof.org/third-batch-press-release.html<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — First Proof, Third Batch press release (14 October 2026)
+> “First Proof tested five AI systems on ten research mathematics problems”
+> “The ProofCouncil harness and the underlying OpenAI model each answered two more problems correctly than in the previous batch, reaching 9 of 10 and 7 of 10 respectively”
+> “Thirty expert reviewers met at Carnegie Mellon’s Institute for Computer-Aided Reasoning in Mathematics (ICARM) on October 8 and 9 to grade the anonymized solutions for correctness, exposition, and attribution of prior work”
+> “which were known to have solutions of at most 12 pages”
+> “ProofCouncil and OpenAI respectively cost <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">1</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">888</span><span class="mord mathnormal">an</span><span class="mord mathnormal">d</span></span></span></span>36”
+[26] <a href="https://openai.com/index/navier-stokes-solution" class="external">https://openai.com/index/navier-stokes-solution<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — OpenAI, On the Navier–Stokes Millennium Prize Problem (8 September 2026)
+> “Our system produced an analytical proof and a Lean formalization that an initially smooth fluid at rest can develop a singularity in a finite time”
+> “The fluid has a smooth force applied to it”
+> “establishing statement “C” (and also “D”) in the official Millennium Prize formulation”
+> “W e do not intend to claim the Millennium Prize for this result”
+> “our agents surprised us by resolving this question. The specific variant of the question that they resolved was the unforced version, where no external force is applied to the fluid”
+> “Nearly 100 agents worked together for approximately 50 hours to produce our Euler regularity disproof”
+> “In the Euler case, Alpöge and Buckmaster proved a result with external forcing, while OpenAI’s system proved a result without external forcing”
+> “Levent Alpöge, an Anthropic employee, and Tristan Buckmaster, a math professor at NYU”
+> “Following an investigation, we have confirmed that Buckmaster’s Codex prompts over the two months preceding this announcement and paper on September 8, 2026, could not have influenced the system in any way”
+[27] <a href="https://www.kcl.ac.uk/news/openais-navier-stokes-proof-called-into-question" class="external">https://www.kcl.ac.uk/news/openais-navier-stokes-proof-called-into-question<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — King’s College London, OpenAI’s Navier-Stokes proof called into question
+> “the version of OpenAI’s Navier-Stokes proof written in a programming language designed to verify mathematical proofs does not fully match the proof published for human mathematicians”
+> “While the finding does not yet establish that OpenAI’s original proof is incorrect, or that its claimed mathematical result is wrong, it suggests that the written proof and its computer-verified version make different mathematical claims”
+> “the written proof makes a claim that is stronger than the corresponding claim in the computer-checked version”
+> “Our paper uses tools from the SCI hierarchy and logic to prove fundamental limits on what any AI autoformaliser can do”
+[28] <a href="https://www.siam.org/publications/siam-news/articles/openai-s-navier-stokes-construction-what-c-infty-forcing-changes" class="external">https://www.siam.org/publications/siam-news/articles/openai-s-navier-stokes-construction-what-c-infty-forcing-changes<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — SIAM News, OpenAI’s Navier-Stokes Construction: What C-infinity Forcing Changes
+> “If correct, OpenAI’s construction establishes (C) and (D) but does not settle the unforced questions in (A) and (B)”
+> “Charles Fefferman’s formulation asks for a proof of any one of these four statements”
+[29] <a href="https://www.claymath.org/news/millennium-prize-problems-update" class="external">https://www.claymath.org/news/millennium-prize-problems-update<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Clay Mathematics Institute, Millennium Prize Problems Update (4 December 2026)
+> “The announcement by Levent Alpöge on 20 November 2026 that a proof of the Riemann Hypothesis had been found and formally verified is a moment of enormous historic significance”
+> “The journey from this announcement to the required state of rigorous human understanding will undoubtedly be arduous”
+> “On 10 September 2026, CMI released a statement recognising the excitement surrounding the claims that the Navier-Stokes problem has been settled”
+[30] <a href="https://www.claymath.org/millennium-problems/rules" class="external">https://www.claymath.org/millennium-problems/rules<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Clay Mathematics Institute, Rules for the Millennium Prize Problems
+> “the proposed solution must be published in a Qualifying Outlet (see §6), and (ii) at least two years must have passed since publication, and (iii) the proposed solution must have received general acceptance in the global mathematics community”
+[31] <a href="https://alpo.ge/remark.pdf" class="external">https://alpo.ge/remark.pdf<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Levent Alpöge, announcement note (20 November 2026)
+> “I believe I have, working with Claude, discovered a proof”
+> “resolving the so-called Generalized Riemann Hypothesis”
+> “Claude and I have also formalized the arguments without assumptions”
+[32] <a href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis" class="external">https://leanprover-community.github.io/blog/posts/riemann-hypothesis<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Lean FRO and Mathlib Initiative, Lean verification of the Riemann Hypothesis (21 November 2026)
+> “Levent Alpöge released a proof of the Riemann Hypothesis as a Lean library comprising 17 million lines of code”
+> “We hereby certify that both the statement and the proof of the Riemann Hypothesis are correct”
+> “both confirming that the theorem proved in Alpöge’s library is exactly Mathlib’s statement of the Riemann Hypothesis”
+> “We look forward to all the activity in the mathematical community that will help explain the new ideas in this proof”
+[33] <a href="https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh" class="external">https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Michael Rubinstein, Alpöge/Claude proof of the Generalized Riemann Hypothesis
+> “On 25 November Luke Sernau, with colleagues at Anthropic and Claude, released a much shorter Lean proof of the same theorems”
+> “about 76,000 lines (compact edition)”
+> “(M) itself is not proved there”
+> “found with Anthropic’s Claude, of the Riemann Hypothesis and of the Generalized Riemann Hypothesis”
+> “Andrew Sutherland (MIT): RH Lean proof, verification files”
+> “was accepted by all six kernels”
+> “A status dashboard recording who has checked what”
+[34] <a href="https://github.com/openai/math/tree/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026" class="external">https://github.com/openai/math/tree/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — OpenAI, The extended Riemann hypothesis for Dedekind zeta functions (11 December 2026 edition)
+> “For every number field K , each zero of the Dedekind zeta function ζ K ( s ) with 0 &lt; Re s &lt; 1 has real part 1/2. The case K = ℚ gives the Riemann hypothesis”
+[35] <a href="https://www.math.uwaterloo.ca/~mrubinst/openai_erh" class="external">https://www.math.uwaterloo.ca/~mrubinst/openai_erh<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — Michael Rubinstein, OpenAI’s proof of the Extended Riemann Hypothesis
+> “On 12 December 2026 OpenAI released a manuscript”
+> “Status (12 December 2026): complete; every check passed”
+> “It is a separate matter, discussed on that page, to read those statements and confirm that they say what the Riemann Hypothesis and its extension say”
+> “That page records a check run with Claude Code on University of Waterloo compute servers”
+> “dated 11 December 2026, 145 pages”
+> “the two statements on Hecke and Artin L -functions”
+[36] <a href="https://github.com/openai/math/blob/main/README.md" class="external">https://github.com/openai/math/blob/main/README.md<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> — OpenAI, openai/math repository README
+> “In our view, these manuscripts are best understood as a form of raw research data, rather than polished academic papers”
+> “Some of the unformalized results could have issues”
+> “proof of the Hodge Conjecture for CM abelian varieties”</p></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-9" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#-solved-by-frontier-labs" data-for="-solved-by-frontier-labs">🏆 Solved by Frontier Labs</a></li><li class="depth-1"><a href="#the-registry" data-for="the-registry">The registry</a></li><li class="depth-2"><a href="#reading-the-status-labels" data-for="reading-the-status-labels">Reading the status labels</a></li><li class="depth-1"><a href="#what-the-2026-results-change" data-for="what-the-2026-results-change">What the 2026 results change</a></li><li class="depth-1"><a href="#sources" data-for="sources">Sources</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="../01-Map-of-Mathematics/Map-of-Mathematics" class="internal">Map of Mathematics</a></li><li><a href="../01-Map-of-Mathematics/Reading-Guide-for-Engineers" class="internal">Reading Guide for Engineers</a></li><li><a href="../02-Frontier-Labs/Anthropic" class="internal">Anthropic</a></li><li><a href="../02-Frontier-Labs/Frontier-Labs-in-Mathematics" class="internal">Frontier Labs in Mathematics</a></li><li><a href="../02-Frontier-Labs/OpenAI" class="internal">OpenAI</a></li><li><a href="../04-Susceptible-Open-Problems/Open-Problems-Susceptible-to-AI" class="internal">Open Problems Susceptible to AI</a></li><li><a href="../06-Sweeps-and-Horizon/Weekly-Sweep-Schedule" class="internal">Weekly Sweep Schedule</a></li><li><a href="../Glossary" class="internal">Glossary</a></li><li><a href="../" class="internal">Mathematics</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://roydsouza.github.io/">Roy Peter D'Souza</a></li></ul></footer></div></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module">function f(i,e){if(!i)return;function r(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function t(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}i?.addEventListener("click",r),window.addCleanup(()=>i?.removeEventListener("click",r)),document.addEventListener("keydown",t),window.addCleanup(()=>document.removeEventListener("keydown",t))}function y(i){for(;i.firstChild;)i.removeChild(i.firstChild)}var h=class{constructor(e,r){this.container=e;this.content=r;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),r=this.onMouseMove.bind(this),t=this.onMouseUp.bind(this),o=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",r),document.addEventListener("mouseup",t),window.addEventListener("resize",o),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",r),()=>document.removeEventListener("mouseup",t),()=>window.removeEventListener("resize",o))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let r=this.createButton("+",()=>this.zoom(.1)),t=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(t),e.appendChild(o),e.appendChild(r),this.container.appendChild(e)}createButton(e,r){let t=document.createElement("button");return t.textContent=e,t.className="mermaid-control-button",t.addEventListener("click",r),window.addCleanup(()=>t.removeEventListener("click",r)),t}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}zoom(e){let r=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),t=this.content.getBoundingClientRect(),o=t.width/2,n=t.height/2,c=r-this.scale;this.currentPan.x-=o*c,this.currentPan.y-=n*c,this.scale=r,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){this.scale=1;let e=this.content.querySelector("svg");this.currentPan={x:e.getBoundingClientRect().width/2,y:e.getBoundingClientRect().height/2},this.updateTransform()}},C=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],E;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;E||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let r=E.default,t=new WeakMap;for(let n of e)t.set(n,n.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let a=t.get(s);a&&(s.innerHTML=a)}let n=C.reduce((s,a)=>(s[a]=window.getComputedStyle(document.documentElement).getPropertyValue(a),s),{}),c=document.documentElement.getAttribute("saved-theme")==="dark";r.initialize({startOnLoad:!1,securityLevel:"loose",theme:c?"dark":"base",themeVariables:{fontFamily:n["--codeFont"],primaryColor:n["--light"],primaryTextColor:n["--darkgray"],primaryBorderColor:n["--tertiary"],lineColor:n["--darkgray"],secondaryColor:n["--secondary"],tertiaryColor:n["--tertiary"],clusterBkg:n["--light"],edgeLabelBackground:n["--highlight"]}}),await r.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let n=0;n<e.length;n++){let v=function(){let g=l.querySelector("#mermaid-space"),m=l.querySelector(".mermaid-content");if(!m)return;y(m);let w=c.querySelector("svg").cloneNode(!0);m.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new h(g,m)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},c=e[n],s=c.parentElement,a=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(a),L=a.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),f(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript"></script><script src="../postscript.js" type="module"></script></html>
