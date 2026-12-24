@@ -1,115 +1,115 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml"><url>
     <loc>https://roydsouza.github.io/hash-cryptography/01-Start-Here/How-to-Read-the-Maths</loc>
-    <lastmod>2026-12-21T15:49:06.256Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.443Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/01-Start-Here/Signatures-from-a-Hash-in-Five-Minutes</loc>
-    <lastmod>2026-12-21T15:49:06.256Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.443Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/01-Start-Here/Welcome</loc>
-    <lastmod>2026-12-21T15:49:06.257Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.444Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Adoption/Adoption-Trends</loc>
-    <lastmod>2026-12-21T15:49:06.257Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.444Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Attacks/Attacks</loc>
-    <lastmod>2026-12-21T15:49:06.257Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.444Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Attacks/Multi-Target-Attacks</loc>
-    <lastmod>2026-12-21T15:49:06.257Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.444Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Attacks/Quantum-Attacks-on-Hashes</loc>
-    <lastmod>2026-12-21T15:49:06.257Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.444Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Attacks/State-Reuse-and-Faults</loc>
-    <lastmod>2026-12-21T15:49:06.257Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.444Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Community/Community</loc>
-    <lastmod>2026-12-21T15:49:06.258Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.445Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Community/Conferences</loc>
-    <lastmod>2026-12-21T15:49:06.258Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.445Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Community/Mailing-Lists-and-Forums</loc>
-    <lastmod>2026-12-21T15:49:06.258Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.445Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Community/Standards-Bodies</loc>
-    <lastmod>2026-12-21T15:49:06.258Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.445Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Connections/Bitcoin,-Ethereum-and-Beyond</loc>
-    <lastmod>2026-12-21T15:49:06.258Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.445Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Foundations/Few-Time-Signatures</loc>
-    <lastmod>2026-12-21T15:49:06.258Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.445Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Foundations/Foundations</loc>
-    <lastmod>2026-12-21T15:49:06.258Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.446Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Foundations/Hash-Functions</loc>
-    <lastmod>2026-12-21T15:49:06.259Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.446Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Foundations/Merkle-Trees</loc>
-    <lastmod>2026-12-21T15:49:06.259Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.446Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Foundations/One-Time-Signatures</loc>
-    <lastmod>2026-12-21T15:49:06.259Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.446Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Foundations/Stateful-and-Stateless</loc>
-    <lastmod>2026-12-21T15:49:06.259Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.446Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Foundations/Winternitz-Chains</loc>
-    <lastmod>2026-12-21T15:49:06.259Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.446Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Glossary</loc>
-    <lastmod>2026-12-21T15:49:06.259Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.447Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/History/Seminal-Papers</loc>
-    <lastmod>2026-12-21T15:49:06.260Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.447Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/History/Timeline</loc>
-    <lastmod>2026-12-21T15:49:06.260Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.447Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Learning/Exercises</loc>
-    <lastmod>2026-12-21T15:49:06.260Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.448Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Learning/Explorer-Track</loc>
-    <lastmod>2026-12-21T15:49:06.260Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.448Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Learning/Learning-Programs</loc>
-    <lastmod>2026-12-21T15:49:06.261Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.448Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Learning/Practitioner-Track</loc>
-    <lastmod>2026-12-21T15:49:06.261Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.448Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Learning/Reading-List</loc>
-    <lastmod>2026-12-21T15:49:06.261Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.448Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Learning/Researcher-Track</loc>
-    <lastmod>2026-12-21T15:49:06.261Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.448Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/People/People</loc>
-    <lastmod>2026-12-21T15:49:06.261Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.448Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Progress/Watch-List</loc>
-    <lastmod>2026-12-21T15:49:06.262Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.449Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Schemes/Hash-Based-Proofs-and-Certificates</loc>
-    <lastmod>2026-12-21T15:49:06.262Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.449Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Schemes/SHRINCS-and-Blockchain-Schemes</loc>
-    <lastmod>2026-12-21T15:49:06.262Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.449Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Schemes/SLH-DSA-(SPHINCS+)</loc>
-    <lastmod>2026-12-21T15:49:06.262Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.449Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Schemes/Schemes</loc>
-    <lastmod>2026-12-21T15:49:06.262Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.449Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Schemes/XMSS-and-LMS</loc>
-    <lastmod>2026-12-21T15:49:06.262Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.450Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/Sources</loc>
-    <lastmod>2026-12-21T15:49:06.263Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.450Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/hash-cryptography/</loc>
-    <lastmod>2026-12-21T15:49:06.260Z</lastmod>
+    <lastmod>2026-12-24T15:20:32.447Z</lastmod>
   </url></urlset>
