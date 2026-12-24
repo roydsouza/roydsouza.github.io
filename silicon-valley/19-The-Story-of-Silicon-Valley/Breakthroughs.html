@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><title>Breakthroughs</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Silicon Valley"/><meta property="og:title" content="Breakthroughs"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Breakthroughs"/><meta name="twitter:description" content="⚡ Breakthroughs: How the Valley Invented the Future, One Year at a Time 🏠 Dashboard · 📜 The Story · 🏢 The Companies · ⚡ Breakthroughs What this page is for The inventions that came out of (or were perfected in) the Bay Area, in order: from a three-legged transistor to machines that write poetry."/><meta property="og:description" content="⚡ Breakthroughs: How the Valley Invented the Future, One Year at a Time 🏠 Dashboard · 📜 The Story · 🏢 The Companies · ⚡ Breakthroughs What this page is for The inventions that came out of (or were perfected in) the Bay Area, in order: from a three-legged transistor to machines that write poetry."/><meta property="og:image:alt" content="⚡ Breakthroughs: How the Valley Invented the Future, One Year at a Time 🏠 Dashboard · 📜 The Story · 🏢 The Companies · ⚡ Breakthroughs What this page is for The inventions that came out of (or were perfected in) the Bay Area, in order: from a three-legged transistor to machines that write poetry."/><meta property="og:image" content="https://roydsouza.github.io/silicon-valley/static/og-image.png"/><meta property="og:image:url" content="https://roydsouza.github.io/silicon-valley/static/og-image.png"/><meta name="twitter:image" content="https://roydsouza.github.io/silicon-valley/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="roydsouza.github.io/silicon-valley"/><meta property="og:url" content="https://roydsouza.github.io/silicon-valley/19-The-Story-of-Silicon-Valley/Breakthroughs"/><meta property="twitter:url" content="https://roydsouza.github.io/silicon-valley/19-The-Story-of-Silicon-Valley/Breakthroughs"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="⚡ Breakthroughs: How the Valley Invented the Future, One Year at a Time 🏠 Dashboard · 📜 The Story · 🏢 The Companies · ⚡ Breakthroughs What this page is for The inventions that came out of (or were perfected in) the Bay Area, in order: from a three-legged transistor to machines that write poetry."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" spa-preserve/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  padding: 2rem;
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}</style><script src="../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://roydsouza.github.io/silicon-valley/index.xml"/></head><body data-slug="19-The-Story-of-Silicon-Valley/Breakthroughs"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">Silicon Valley</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-816"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-816" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../19-The-Story-of-Silicon-Valley/">19 The Story of Silicon Valley</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>Breakthroughs</a></div></nav><h1 class="article-title">Breakthroughs</h1><p show-comma="true" class="content-meta"><time datetime="2026-12-24T05:27:19.465Z">Dec 23, 2026</time><span>5 min read</span></p></div></div><article class="popover-hint"><h1 id="-breakthroughs-how-the-valley-invented-the-future-one-year-at-a-time">⚡ Breakthroughs: How the Valley Invented the Future, One Year at a Time<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-breakthroughs-how-the-valley-invented-the-future-one-year-at-a-time" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<p><img src="../assets/banners/banner-sv-story.jpg" alt="Breakthroughs"/></p>
+<p><a href="../" class="internal alias" data-slug="index">🏠 Dashboard</a> · <a href="../19-The-Story-of-Silicon-Valley/The-Story-of-Silicon-Valley" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/The-Story-of-Silicon-Valley">📜 The Story</a> · <a href="../19-The-Story-of-Silicon-Valley/Companies/The-Companies" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/Companies/The-Companies">🏢 The Companies</a> · <strong>⚡ Breakthroughs</strong></p>
+<blockquote class="callout note" data-callout="note">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>What this page is for </p></div>
+                  
+                </div>
+<div class="callout-content">
+<p>The inventions that came out of (or were perfected in) the Bay Area, in order: from a three-legged transistor to machines that write poetry. Each row links to the company or person behind it.</p>
+</div>
+</blockquote>
+<h2 id="-the-silicon-age">⚡ The silicon age<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-the-silicon-age" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Year</th><th>Breakthrough</th><th>What happened</th></tr></thead><tbody><tr><td><strong>1947</strong></td><td>🔬 <strong>The transistor</strong></td><td>Bardeen, Brattain and Shockley invent it at Bell Labs (Nobel Prize, 1956). Shockley then brings it west.<sup><a href="#user-content-fn-tr" id="user-content-fnref-tr" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup></td></tr><tr><td><strong>1956</strong></td><td>🏚️ <strong>Silicon arrives</strong></td><td>Shockley Semiconductor opens in Mountain View: the first company in the valley to work on silicon devices. <a href="../19-The-Story-of-Silicon-Valley/Luminaries/William-Shockley" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/Luminaries/William-Shockley">William Shockley</a><sup><a href="#user-content-fn-ssl" id="user-content-fnref-ssl" data-footnote-ref aria-describedby="footnote-label" class="internal alias">2</a></sup></td></tr><tr><td><strong>1956</strong></td><td>📼 <strong>Videotape</strong></td><td>Ampex, founded in San Carlos in 1944, demonstrates the VR-1000, the first practical videotape recorder.<sup><a href="#user-content-fn-amp" id="user-content-fnref-amp" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup></td></tr><tr><td><strong>1956</strong></td><td>💽 <strong>The hard disk</strong></td><td>IBM’s San Jose lab builds the RAMAC 305, the first commercial computer with a moving-head hard disk.<sup><a href="#user-content-fn-ramac" id="user-content-fnref-ramac" data-footnote-ref aria-describedby="footnote-label" class="internal alias">4</a></sup></td></tr><tr><td><strong>1957</strong></td><td>🏭 <strong>Fairchild</strong></td><td>The Traitorous Eight leave Shockley and found Fairchild Semiconductor. <a href="../19-The-Story-of-Silicon-Valley/Chapter-3---The-Traitorous-Eight" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/Chapter-3---The-Traitorous-Eight">Chapter 3</a><sup><a href="#user-content-fn-fc" id="user-content-fnref-fc" data-footnote-ref aria-describedby="footnote-label" class="internal alias">5</a></sup></td></tr><tr><td><strong>1959</strong></td><td>🧩 <strong>The planar process and the integrated circuit</strong></td><td>Jean Hoerni’s planar process (“one of the most important single advances in semiconductor technology”) and <a href="../19-The-Story-of-Silicon-Valley/Luminaries/Robert-Noyce" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/Luminaries/Robert-Noyce">Robert Noyce</a>’s planar IC, at Fairchild.<sup><a href="#user-content-fn-pp" id="user-content-fnref-pp" data-footnote-ref aria-describedby="footnote-label" class="internal alias">6</a></sup><sup><a href="#user-content-fn-ic" id="user-content-fnref-ic" data-footnote-ref aria-describedby="footnote-label" class="internal alias">7</a></sup></td></tr></tbody></table></div>
+<h2 id="️-the-personal-computer">🖱️ The personal computer<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#️-the-personal-computer" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Year</th><th>Breakthrough</th><th>What happened</th></tr></thead><tbody><tr><td><strong>1968</strong></td><td>🖱️ <strong>The Mother of All Demos</strong></td><td><a href="../19-The-Story-of-Silicon-Valley/Luminaries/Douglas-Engelbart" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/Luminaries/Douglas-Engelbart">Douglas Engelbart</a> shows the mouse, hypertext and more in San Francisco on December 9, 1968.<sup><a href="#user-content-fn-moad" id="user-content-fnref-moad" data-footnote-ref aria-describedby="footnote-label" class="internal alias">8</a></sup></td></tr><tr><td><strong>1969</strong></td><td>🌐 <strong>ARPANET</strong></td><td>The first message crosses the network that became the internet on October 29, 1969, from UCLA to the Stanford Research Institute (SRI) in Menlo Park.<sup><a href="#user-content-fn-arpa" id="user-content-fnref-arpa" data-footnote-ref aria-describedby="footnote-label" class="internal alias">9</a></sup></td></tr><tr><td><strong>1971</strong></td><td>💾 <strong>The microprocessor</strong></td><td>The Intel 4004, the first commercial microprocessor. <a href="../19-The-Story-of-Silicon-Valley/Companies/Intel" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/Companies/Intel">Intel</a><sup><a href="#user-content-fn-in" id="user-content-fnref-in" data-footnote-ref aria-describedby="footnote-label" class="internal alias">10</a></sup></td></tr><tr><td><strong>1972</strong></td><td>🕹️ <strong>Pong</strong></td><td>Allan Alcorn builds it at <a href="../19-The-Story-of-Silicon-Valley/Luminaries/Nolan-Bushnell" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/Luminaries/Nolan-Bushnell">Nolan Bushnell</a>’s Atari; the prototype goes into Andy Capp’s Tavern.<sup><a href="#user-content-fn-pong" id="user-content-fnref-pong" data-footnote-ref aria-describedby="footnote-label" class="internal alias">11</a></sup></td></tr><tr><td><strong>1973</strong></td><td>🖥️ <strong>Xerox PARC: the Alto and Ethernet</strong></td><td>PARC’s Alto pioneers the graphical interface, mouse and networking; Bob Metcalfe names Ethernet in a May 22, 1973 memo. The laser printer is invented there too.<sup><a href="#user-content-fn-alto" id="user-content-fnref-alto" data-footnote-ref aria-describedby="footnote-label" class="internal alias">12</a></sup><sup><a href="#user-content-fn-eth" id="user-content-fnref-eth" data-footnote-ref aria-describedby="footnote-label" class="internal alias">13</a></sup><sup><a href="#user-content-fn-lp" id="user-content-fnref-lp" data-footnote-ref aria-describedby="footnote-label" class="internal alias">14</a></sup></td></tr><tr><td><strong>1977</strong></td><td>🍎 <strong>The Apple II</strong></td><td>Wozniak’s Apple II goes on sale on June 10, 1977, and sells 6 million. <a href="../19-The-Story-of-Silicon-Valley/Companies/Apple" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/Companies/Apple">Apple</a><sup><a href="#user-content-fn-a2" id="user-content-fnref-a2" data-footnote-ref aria-describedby="footnote-label" class="internal alias">15</a></sup></td></tr></tbody></table></div>
+<h2 id="-the-internet">🌐 The internet<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-the-internet" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Year</th><th>Breakthrough</th><th>What happened</th></tr></thead><tbody><tr><td><strong>1984</strong></td><td>🌐 <strong>Routers</strong></td><td>Cisco’s founders pioneer multiprotocol routers. <a href="../19-The-Story-of-Silicon-Valley/Companies/Cisco" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/Companies/Cisco">Cisco</a><sup><a href="#user-content-fn-cs" id="user-content-fnref-cs" data-footnote-ref aria-describedby="footnote-label" class="internal alias">16</a></sup></td></tr><tr><td><strong>1994</strong></td><td>🧭 <strong>The web browser goes commercial</strong></td><td><a href="../19-The-Story-of-Silicon-Valley/Luminaries/Jim-Clark" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/Luminaries/Jim-Clark">Jim Clark</a> and <a href="../19-The-Story-of-Silicon-Valley/Luminaries/Marc-Andreessen" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/Luminaries/Marc-Andreessen">Marc Andreessen</a> found Netscape in Mountain View; its IPO on August 9, 1995 is a huge success.<sup><a href="#user-content-fn-ns" id="user-content-fnref-ns" data-footnote-ref aria-describedby="footnote-label" class="internal alias">17</a></sup></td></tr><tr><td><strong>1998</strong></td><td>🔍 <strong>Search</strong></td><td>Google’s PageRank. <a href="../19-The-Story-of-Silicon-Valley/Companies/Google-and-Alphabet" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/Companies/Google-and-Alphabet">Google and Alphabet</a><sup><a href="#user-content-fn-g" id="user-content-fnref-g" data-footnote-ref aria-describedby="footnote-label" class="internal alias">18</a></sup></td></tr><tr><td><strong>1999</strong></td><td>🟩 <strong>The GPU</strong></td><td>Nvidia coins the term with the GeForce 256, “the world’s first graphics processing unit”. <a href="../19-The-Story-of-Silicon-Valley/Companies/Nvidia" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/Companies/Nvidia">Nvidia</a><sup><a href="#user-content-fn-gpu" id="user-content-fnref-gpu" data-footnote-ref aria-describedby="footnote-label" class="internal alias">19</a></sup></td></tr></tbody></table></div>
+<h2 id="-mobile-social-and-the-sharing-economy">📱 Mobile, social and the sharing economy<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-mobile-social-and-the-sharing-economy" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Year</th><th>Breakthrough</th><th>What happened</th></tr></thead><tbody><tr><td><strong>2004</strong></td><td>👍 <strong>Social networks</strong></td><td>Facebook moves to Palo Alto. <a href="../19-The-Story-of-Silicon-Valley/Companies/Meta" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/Companies/Meta">Meta</a><sup><a href="#user-content-fn-fb" id="user-content-fnref-fb" data-footnote-ref aria-describedby="footnote-label" class="internal alias">20</a></sup></td></tr><tr><td><strong>2005</strong></td><td>🚘 <strong>Self-driving cars</strong></td><td>Stanford’s <em>Stanley</em> wins the DARPA Grand Challenge; its team starts Google’s car project in 2009. <a href="../19-The-Story-of-Silicon-Valley/Companies/Waymo" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/Companies/Waymo">Waymo</a><sup><a href="#user-content-fn-wm" id="user-content-fnref-wm" data-footnote-ref aria-describedby="footnote-label" class="internal alias">21</a></sup></td></tr><tr><td><strong>2007</strong></td><td>📱 <strong>The smartphone, remade</strong></td><td>The iPhone, the first phone with multi-touch; the App Store follows in 2008. <a href="../19-The-Story-of-Silicon-Valley/Companies/Apple" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/Companies/Apple">Apple</a><sup><a href="#user-content-fn-iph" id="user-content-fnref-iph" data-footnote-ref aria-describedby="footnote-label" class="internal alias">22</a></sup></td></tr><tr><td><strong>2007</strong></td><td>🎬 <strong>Streaming</strong></td><td>Netflix starts streaming, after a decade of DVDs by mail. <a href="../19-The-Story-of-Silicon-Valley/Companies/Netflix" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/Companies/Netflix">Netflix</a><sup><a href="#user-content-fn-nf" id="user-content-fnref-nf" data-footnote-ref aria-describedby="footnote-label" class="internal alias">23</a></sup></td></tr><tr><td><strong>2009</strong></td><td>🚕 <strong>Ride-hailing</strong></td><td>Uber launches in San Francisco; Lyft follows in 2012. <a href="../19-The-Story-of-Silicon-Valley/Companies/Uber" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/Companies/Uber">Uber</a><sup><a href="#user-content-fn-ub" id="user-content-fnref-ub" data-footnote-ref aria-describedby="footnote-label" class="internal alias">24</a></sup><sup><a href="#user-content-fn-ly" id="user-content-fnref-ly" data-footnote-ref aria-describedby="footnote-label" class="internal alias">25</a></sup></td></tr></tbody></table></div>
+<h2 id="-the-ai-age">🧠 The AI age<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-the-ai-age" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Year</th><th>Breakthrough</th><th>What happened</th></tr></thead><tbody><tr><td><strong>2012</strong></td><td>🧠 <strong>Deep learning on GPUs</strong></td><td>AlexNet, trained on two Nvidia GTX 580 gaming GPUs, wins ImageNet, the image database led by <a href="../19-The-Story-of-Silicon-Valley/Luminaries/Fei-Fei-Li" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/Luminaries/Fei-Fei-Li">Fei-Fei Li</a>.<sup><a href="#user-content-fn-alex" id="user-content-fnref-alex" data-footnote-ref aria-describedby="footnote-label" class="internal alias">26</a></sup><sup><a href="#user-content-fn-li" id="user-content-fnref-li" data-footnote-ref aria-describedby="footnote-label" class="internal alias">27</a></sup></td></tr><tr><td><strong>2013</strong></td><td>🥡 <strong>Food delivery</strong></td><td>DoorDash starts as PaloAltoDelivery.com; Uber Eats arrives in 2014. <a href="../19-The-Story-of-Silicon-Valley/Companies/DoorDash" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/Companies/DoorDash">DoorDash</a><sup><a href="#user-content-fn-dd" id="user-content-fnref-dd" data-footnote-ref aria-describedby="footnote-label" class="internal alias">28</a></sup></td></tr><tr><td><strong>2016</strong></td><td>👻 <strong>Cloud kitchens</strong></td><td>CloudKitchens (later bought by Uber co-founder Travis Kalanick) builds delivery-only “ghost kitchens”, which boom in the 2020 pandemic.<sup><a href="#user-content-fn-ck" id="user-content-fnref-ck" data-footnote-ref aria-describedby="footnote-label" class="internal alias">29</a></sup><sup><a href="#user-content-fn-gk" id="user-content-fnref-gk" data-footnote-ref aria-describedby="footnote-label" class="internal alias">30</a></sup></td></tr><tr><td><strong>2017</strong></td><td>⚡ <strong>The transformer</strong></td><td>Eight Google researchers publish “Attention Is All You Need”, introducing the transformer, now the main architecture of modern AI. Cited more than 150,000 times.<sup><a href="#user-content-fn-att" id="user-content-fnref-att" data-footnote-ref aria-describedby="footnote-label" class="internal alias">31</a></sup></td></tr><tr><td><strong>2018</strong></td><td>🤖 <strong>Robotaxis</strong></td><td>Waymo One launches in Phoenix, fully driverless from 2020. <a href="../19-The-Story-of-Silicon-Valley/Companies/Waymo" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/Companies/Waymo">Waymo</a><sup><a href="#user-content-fn-wm" id="user-content-fnref-wm-2" data-footnote-ref aria-describedby="footnote-label" class="internal alias">21</a></sup></td></tr><tr><td><strong>2022</strong></td><td>💬 <strong>ChatGPT</strong></td><td>100 million users in two months. <a href="../19-The-Story-of-Silicon-Valley/Companies/OpenAI" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/Companies/OpenAI">OpenAI</a><sup><a href="#user-content-fn-gpt" id="user-content-fnref-gpt" data-footnote-ref aria-describedby="footnote-label" class="internal alias">32</a></sup></td></tr><tr><td><strong>2023</strong></td><td>🧡 <strong>Claude</strong></td><td>Anthropic, founded by former OpenAI researchers, releases Claude, trained with Constitutional AI. <a href="../19-The-Story-of-Silicon-Valley/Companies/Anthropic" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/Companies/Anthropic">Anthropic</a><sup><a href="#user-content-fn-cl" id="user-content-fnref-cl" data-footnote-ref aria-describedby="footnote-label" class="internal alias">33</a></sup><sup><a href="#user-content-fn-an" id="user-content-fnref-an" data-footnote-ref aria-describedby="footnote-label" class="internal alias">34</a></sup></td></tr></tbody></table></div>
+<h2 id="-relics-of-the-revolution">📸 Relics of the revolution<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-relics-of-the-revolution" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><img src="../assets/photos/breakthroughs/bt-transistor-inventors.jpg" alt="Bardeen, Shockley and Brattain, 1948"/>
+<em>📸 Bardeen, Shockley and Brattain, 1948: AT&amp;T on <a href="https://commons.wikimedia.org/wiki/File:Bardeen_Shockley_Brattain_1948.JPG" class="external">Wikimedia Commons<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> (Public domain).</em></p>
+<p><img src="../assets/photos/breakthroughs/bt-shockley-bldg.jpg" alt="The Shockley lab site, 391 San Antonio Road"/>
+<em>📸 The Shockley lab site, 391 San Antonio Road: Dicklyon on <a href="https://commons.wikimedia.org/wiki/File:ShockleyBldg.jpg" class="external">Wikimedia Commons<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> (Public domain).</em></p>
+<p><img src="../assets/photos/breakthroughs/bt-fairchild-plaque.jpg" alt="The integrated-circuit plaque at Fairchild's Palo Alto site"/>
+<em>📸 The integrated-circuit plaque at Fairchild’s Palo Alto site: Dicklyon on <a href="https://commons.wikimedia.org/wiki/File:IC_Plaque.jpg" class="external">Wikimedia Commons<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> (free use).</em></p>
+<p><img src="../assets/photos/breakthroughs/bt-ramac.jpg" alt="The RAMAC's disk drive"/>
+<em>📸 The RAMAC’s disk drive: vnunet.com on <a href="https://commons.wikimedia.org/wiki/File:IBM_350_RAMAC.jpg" class="external">Wikimedia Commons<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> (CC BY-SA 2.5).</em></p>
+<p><img src="../assets/photos/breakthroughs/bt-engelbart.jpg" alt="Douglas Engelbart, 1968"/>
+<em>📸 Douglas Engelbart, 1968: SRI International on <a href="https://commons.wikimedia.org/wiki/File:SRI_Douglas_Engelbart_1968.jpg" class="external">Wikimedia Commons<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> (CC BY-SA 3.0).</em></p>
+<p><img src="../assets/photos/breakthroughs/bt-first-mouse.jpg" alt="The first computer mouse"/>
+<em>📸 The first computer mouse: SRI International on <a href="https://commons.wikimedia.org/wiki/File:SRI_Computer_Mouse.jpg" class="external">Wikimedia Commons<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> (CC BY-SA 3.0).</em></p>
+<p><img src="../assets/photos/breakthroughs/bt-arpanet-imp.jpg" alt="An ARPANET interface message processor"/>
+<em>📸 An ARPANET interface message processor: unknown on <a href="https://commons.wikimedia.org/wiki/File:1969_ARPANET_BBN_IMP.jpg" class="external">Wikimedia Commons<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> (Public domain).</em></p>
+<p><img src="../assets/photos/breakthroughs/bt-parc-1977.jpg" alt="Xerox PARC, 1977"/>
+<em>📸 Xerox PARC, 1977: Dicklyon on <a href="https://commons.wikimedia.org/wiki/File:Xerox_PARC_in_1977.jpg" class="external">Wikimedia Commons<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> (CC BY-SA 4.0).</em></p>
+<p><img src="../assets/photos/breakthroughs/bt-alto.jpg" alt="A Xerox Alto"/>
+<em>📸 A Xerox Alto: Bc4040 on <a href="https://commons.wikimedia.org/wiki/File:Xero_Alto_Computer.jpg" class="external">Wikimedia Commons<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> (CC BY 4.0).</em></p>
+<p><img src="../assets/photos/breakthroughs/bt-pong.jpg" alt="The Pong prototype"/>
+<em>📸 The Pong prototype: Frmorrison on <a href="https://commons.wikimedia.org/wiki/File:Pong_prototype.jpg" class="external">Wikimedia Commons<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> (CC BY-SA 4.0).</em></p>
+<p><img src="../assets/photos/breakthroughs/bt-apple-ii.jpg" alt="An Apple II"/>
+<em>📸 An Apple II: Rama and Musée Bolo on <a href="https://commons.wikimedia.org/wiki/File:Apple_II-IMG_7064.jpg" class="external">Wikimedia Commons<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> (CC BY-SA 2.0 fr).</em></p>
+<p><img src="../assets/photos/breakthroughs/bt-delivery-robot.jpg" alt="A delivery robot in Redwood City"/>
+<em>📸 A delivery robot in Redwood City: Christopher Down on <a href="https://commons.wikimedia.org/wiki/File:Man_and_delivery_robot_waiting_at_pedestrian_crosing_in_Redwood_City%2C_California.jpg" class="external">Wikimedia Commons<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> (CC BY 4.0).</em></p>
+<blockquote class="callout tip" data-callout="tip">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>See the real things </p></div>
+                  
+                </div>
+<div class="callout-content">
+<p>Many of these objects (the RAMAC, an Alto, an Apple I, Google’s first server rack) are at the <strong>Computer History Museum</strong> in Mountain View. See <a href="../19-The-Story-of-Silicon-Valley/The-Pilgrimage" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/The-Pilgrimage">🛐 The Pilgrimage</a>.</p>
+</div>
+</blockquote>
+<blockquote class="callout info" data-callout="info">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>More </p></div>
+                  
+                </div>
+<div class="callout-content">
+<p><a href="../19-The-Story-of-Silicon-Valley/Companies/The-Companies" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/Companies/The-Companies">🏢 The Companies</a> · <a href="../19-The-Story-of-Silicon-Valley/Immigrants-Who-Built-Silicon-Valley" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/Immigrants-Who-Built-Silicon-Valley">🌏 Immigrants Who Built Silicon Valley</a> · <a href="../19-The-Story-of-Silicon-Valley/Luminaries/Luminaries" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/Luminaries/Luminaries">⭐ Luminaries</a> · <a href="../19-The-Story-of-Silicon-Valley/A-Pictorial-History" class="internal alias" data-slug="19-The-Story-of-Silicon-Valley/A-Pictorial-History">🖼️ A Pictorial History</a></p>
+</div>
+</blockquote>
+<blockquote class="callout quote" data-callout="quote">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>Just for fun </p></div>
+                  
+                </div>
+<div class="callout-content">
+<p>Silicon Valley’s breakthroughs in one line: the transistor made computers small, the internet made them talk, the smartphone put them in your pocket, and AI made them talk back.</p>
+</div>
+</blockquote>
+<h2 id="-our-notes">📝 Our notes<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#-our-notes" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li></li>
+</ul>
+<section data-footnotes class="footnotes"><h2 class="sr-only" id="footnote-label">Footnotes<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#footnote-label" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ol>
+<li id="user-content-fn-tr">
+<p>Wikipedia, Transistor: <a href="https://en.wikipedia.org/wiki/Transistor" class="external">https://en.wikipedia.org/wiki/Transistor<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-tr" data-footnote-backref aria-label="Back to reference 1" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-ssl">
+<p>Wikipedia, Shockley Semiconductor Laboratory: <a href="https://en.wikipedia.org/wiki/Shockley_Semiconductor_Laboratory" class="external">https://en.wikipedia.org/wiki/Shockley_Semiconductor_Laboratory<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-ssl" data-footnote-backref aria-label="Back to reference 2" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-amp">
+<p>Wikipedia, Ampex: <a href="https://en.wikipedia.org/wiki/Ampex" class="external">https://en.wikipedia.org/wiki/Ampex<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-amp" data-footnote-backref aria-label="Back to reference 3" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-ramac">
+<p>Wikipedia, IBM 305 RAMAC: <a href="https://en.wikipedia.org/wiki/IBM_305_RAMAC" class="external">https://en.wikipedia.org/wiki/IBM_305_RAMAC<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-ramac" data-footnote-backref aria-label="Back to reference 4" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-fc">
+<p>Wikipedia, Fairchild Semiconductor: <a href="https://en.wikipedia.org/wiki/Fairchild_Semiconductor" class="external">https://en.wikipedia.org/wiki/Fairchild_Semiconductor<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-fc" data-footnote-backref aria-label="Back to reference 5" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-pp">
+<p>Wikipedia, Planar process: <a href="https://en.wikipedia.org/wiki/Planar_process" class="external">https://en.wikipedia.org/wiki/Planar_process<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-pp" data-footnote-backref aria-label="Back to reference 6" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-ic">
+<p>Wikipedia, Integrated circuit: <a href="https://en.wikipedia.org/wiki/Integrated_circuit" class="external">https://en.wikipedia.org/wiki/Integrated_circuit<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-ic" data-footnote-backref aria-label="Back to reference 7" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-moad">
+<p>Wikipedia, The Mother of All Demos: <a href="https://en.wikipedia.org/wiki/The_Mother_of_All_Demos" class="external">https://en.wikipedia.org/wiki/The_Mother_of_All_Demos<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-moad" data-footnote-backref aria-label="Back to reference 8" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-arpa">
+<p>Wikipedia, ARPANET: <a href="https://en.wikipedia.org/wiki/ARPANET" class="external">https://en.wikipedia.org/wiki/ARPANET<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-arpa" data-footnote-backref aria-label="Back to reference 9" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-in">
+<p>Wikipedia, Intel: <a href="https://en.wikipedia.org/wiki/Intel" class="external">https://en.wikipedia.org/wiki/Intel<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-in" data-footnote-backref aria-label="Back to reference 10" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-pong">
+<p>Wikipedia, Pong: <a href="https://en.wikipedia.org/wiki/Pong" class="external">https://en.wikipedia.org/wiki/Pong<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-pong" data-footnote-backref aria-label="Back to reference 11" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-alto">
+<p>Wikipedia, Xerox Alto: <a href="https://en.wikipedia.org/wiki/Xerox_Alto" class="external">https://en.wikipedia.org/wiki/Xerox_Alto<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-alto" data-footnote-backref aria-label="Back to reference 12" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-eth">
+<p>Wikipedia, Ethernet: <a href="https://en.wikipedia.org/wiki/Ethernet" class="external">https://en.wikipedia.org/wiki/Ethernet<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-eth" data-footnote-backref aria-label="Back to reference 13" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-lp">
+<p>Wikipedia, Laser printer: <a href="https://en.wikipedia.org/wiki/Laser_printer" class="external">https://en.wikipedia.org/wiki/Laser_printer<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-lp" data-footnote-backref aria-label="Back to reference 14" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-a2">
+<p>Wikipedia, Apple II: <a href="https://en.wikipedia.org/wiki/Apple_II" class="external">https://en.wikipedia.org/wiki/Apple_II<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-a2" data-footnote-backref aria-label="Back to reference 15" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-cs">
+<p>Wikipedia, Cisco: <a href="https://en.wikipedia.org/wiki/Cisco" class="external">https://en.wikipedia.org/wiki/Cisco<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-cs" data-footnote-backref aria-label="Back to reference 16" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-ns">
+<p>Wikipedia, Netscape: <a href="https://en.wikipedia.org/wiki/Netscape" class="external">https://en.wikipedia.org/wiki/Netscape<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-ns" data-footnote-backref aria-label="Back to reference 17" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-g">
+<p>Wikipedia, Google: <a href="https://en.wikipedia.org/wiki/Google" class="external">https://en.wikipedia.org/wiki/Google<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-g" data-footnote-backref aria-label="Back to reference 18" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-gpu">
+<p>Wikipedia, Graphics processing unit: <a href="https://en.wikipedia.org/wiki/Graphics_processing_unit" class="external">https://en.wikipedia.org/wiki/Graphics_processing_unit<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-gpu" data-footnote-backref aria-label="Back to reference 19" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-fb">
+<p>Wikipedia, History of Facebook: <a href="https://en.wikipedia.org/wiki/History_of_Facebook" class="external">https://en.wikipedia.org/wiki/History_of_Facebook<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-fb" data-footnote-backref aria-label="Back to reference 20" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-wm">
+<p>Wikipedia, Waymo: <a href="https://en.wikipedia.org/wiki/Waymo" class="external">https://en.wikipedia.org/wiki/Waymo<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-wm" data-footnote-backref aria-label="Back to reference 21" class="data-footnote-backref internal alias">↩</a> <a href="#user-content-fnref-wm-2" data-footnote-backref aria-label="Back to reference 21-2" class="data-footnote-backref internal">↩<sup>2</sup></a></p>
+</li>
+<li id="user-content-fn-iph">
+<p>Wikipedia, IPhone: <a href="https://en.wikipedia.org/wiki/IPhone" class="external">https://en.wikipedia.org/wiki/IPhone<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-iph" data-footnote-backref aria-label="Back to reference 22" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-nf">
+<p>Wikipedia, Netflix: <a href="https://en.wikipedia.org/wiki/Netflix" class="external">https://en.wikipedia.org/wiki/Netflix<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-nf" data-footnote-backref aria-label="Back to reference 23" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-ub">
+<p>Wikipedia, Uber: <a href="https://en.wikipedia.org/wiki/Uber" class="external">https://en.wikipedia.org/wiki/Uber<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-ub" data-footnote-backref aria-label="Back to reference 24" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-ly">
+<p>Wikipedia, Lyft: <a href="https://en.wikipedia.org/wiki/Lyft" class="external">https://en.wikipedia.org/wiki/Lyft<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-ly" data-footnote-backref aria-label="Back to reference 25" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-alex">
+<p>Wikipedia, AlexNet: <a href="https://en.wikipedia.org/wiki/AlexNet" class="external">https://en.wikipedia.org/wiki/AlexNet<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-alex" data-footnote-backref aria-label="Back to reference 26" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-li">
+<p>Wikipedia, Fei-Fei Li: <a href="https://en.wikipedia.org/wiki/Fei-Fei_Li" class="external">https://en.wikipedia.org/wiki/Fei-Fei_Li<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-li" data-footnote-backref aria-label="Back to reference 27" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-dd">
+<p>Wikipedia, DoorDash: <a href="https://en.wikipedia.org/wiki/DoorDash" class="external">https://en.wikipedia.org/wiki/DoorDash<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-dd" data-footnote-backref aria-label="Back to reference 28" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-ck">
+<p>Wikipedia, CloudKitchens: <a href="https://en.wikipedia.org/wiki/CloudKitchens" class="external">https://en.wikipedia.org/wiki/CloudKitchens<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-ck" data-footnote-backref aria-label="Back to reference 29" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-gk">
+<p>Wikipedia, Ghost kitchen: <a href="https://en.wikipedia.org/wiki/Ghost_kitchen" class="external">https://en.wikipedia.org/wiki/Ghost_kitchen<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-gk" data-footnote-backref aria-label="Back to reference 30" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-att">
+<p>Wikipedia, Attention Is All You Need: <a href="https://en.wikipedia.org/wiki/Attention_Is_All_You_Need" class="external">https://en.wikipedia.org/wiki/Attention_Is_All_You_Need<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-att" data-footnote-backref aria-label="Back to reference 31" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-gpt">
+<p>Wikipedia, ChatGPT: <a href="https://en.wikipedia.org/wiki/ChatGPT" class="external">https://en.wikipedia.org/wiki/ChatGPT<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-gpt" data-footnote-backref aria-label="Back to reference 32" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-cl">
+<p>Wikipedia, Claude (language model): <a href="https://en.wikipedia.org/wiki/Claude_(language_model)" class="external">https://en.wikipedia.org/wiki/Claude_(language_model)<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-cl" data-footnote-backref aria-label="Back to reference 33" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-an">
+<p>Wikipedia, Anthropic: <a href="https://en.wikipedia.org/wiki/Anthropic" class="external">https://en.wikipedia.org/wiki/Anthropic<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-an" data-footnote-backref aria-label="Back to reference 34" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+</ol>
+</section></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-762" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#-breakthroughs-how-the-valley-invented-the-future-one-year-at-a-time" data-for="-breakthroughs-how-the-valley-invented-the-future-one-year-at-a-time">⚡ Breakthroughs: How the Valley Invented the Future, One Year at a Time</a></li><li class="depth-1"><a href="#-the-silicon-age" data-for="-the-silicon-age">⚡ The silicon age</a></li><li class="depth-1"><a href="#️-the-personal-computer" data-for="️-the-personal-computer">🖱️ The personal computer</a></li><li class="depth-1"><a href="#-the-internet" data-for="-the-internet">🌐 The internet</a></li><li class="depth-1"><a href="#-mobile-social-and-the-sharing-economy" data-for="-mobile-social-and-the-sharing-economy">📱 Mobile, social and the sharing economy</a></li><li class="depth-1"><a href="#-the-ai-age" data-for="-the-ai-age">🧠 The AI age</a></li><li class="depth-1"><a href="#-relics-of-the-revolution" data-for="-relics-of-the-revolution">📸 Relics of the revolution</a></li><li class="depth-1"><a href="#-our-notes" data-for="-our-notes">📝 Our notes</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="../19-The-Story-of-Silicon-Valley/Companies/Airbnb" class="internal">Airbnb</a></li><li><a href="../19-The-Story-of-Silicon-Valley/Companies/Anthropic" class="internal">Anthropic</a></li><li><a href="../19-The-Story-of-Silicon-Valley/Companies/Apple" class="internal">Apple</a></li><li><a href="../19-The-Story-of-Silicon-Valley/Companies/Cisco" class="internal">Cisco</a></li><li><a href="../19-The-Story-of-Silicon-Valley/Companies/DoorDash" class="internal">DoorDash</a></li><li><a href="../19-The-Story-of-Silicon-Valley/Companies/Google-and-Alphabet" class="internal">Google and Alphabet</a></li><li><a href="../19-The-Story-of-Silicon-Valley/Companies/HP" class="internal">HP</a></li><li><a href="../19-The-Story-of-Silicon-Valley/Companies/Intel" class="internal">Intel</a></li><li><a href="../19-The-Story-of-Silicon-Valley/Companies/Meta" class="internal">Meta</a></li><li><a href="../19-The-Story-of-Silicon-Valley/Companies/Netflix" class="internal">Netflix</a></li><li><a href="../19-The-Story-of-Silicon-Valley/Companies/Nvidia" class="internal">Nvidia</a></li><li><a href="../19-The-Story-of-Silicon-Valley/Companies/OpenAI" class="internal">OpenAI</a></li><li><a href="../19-The-Story-of-Silicon-Valley/Companies/Oracle" class="internal">Oracle</a></li><li><a href="../19-The-Story-of-Silicon-Valley/Companies/Salesforce" class="internal">Salesforce</a></li><li><a href="../19-The-Story-of-Silicon-Valley/Companies/SpaceX" class="internal">SpaceX</a></li><li><a href="../19-The-Story-of-Silicon-Valley/Companies/Stripe" class="internal">Stripe</a></li><li><a href="../19-The-Story-of-Silicon-Valley/Companies/Tesla" class="internal">Tesla</a></li><li><a href="../19-The-Story-of-Silicon-Valley/Companies/The-Companies" class="internal">The Companies</a></li><li><a href="../19-The-Story-of-Silicon-Valley/Companies/Uber" class="internal">Uber</a></li><li><a href="../19-The-Story-of-Silicon-Valley/Companies/Waymo" class="internal">Waymo</a></li><li><a href="../19-The-Story-of-Silicon-Valley/Immigrants-Who-Built-Silicon-Valley" class="internal">Immigrants Who Built Silicon Valley</a></li><li><a href="../19-The-Story-of-Silicon-Valley/The-Story-of-Silicon-Valley" class="internal">The Story of Silicon Valley</a></li><li><a href="../" class="internal">Silicon Valley</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://roydsouza.github.io/">Roy Peter D'Souza</a></li></ul></footer></div></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module">function f(i,e){if(!i)return;function r(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function t(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}i?.addEventListener("click",r),window.addCleanup(()=>i?.removeEventListener("click",r)),document.addEventListener("keydown",t),window.addCleanup(()=>document.removeEventListener("keydown",t))}function y(i){for(;i.firstChild;)i.removeChild(i.firstChild)}var h=class{constructor(e,r){this.container=e;this.content=r;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),r=this.onMouseMove.bind(this),t=this.onMouseUp.bind(this),o=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",r),document.addEventListener("mouseup",t),window.addEventListener("resize",o),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",r),()=>document.removeEventListener("mouseup",t),()=>window.removeEventListener("resize",o))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let r=this.createButton("+",()=>this.zoom(.1)),t=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(t),e.appendChild(o),e.appendChild(r),this.container.appendChild(e)}createButton(e,r){let t=document.createElement("button");return t.textContent=e,t.className="mermaid-control-button",t.addEventListener("click",r),window.addCleanup(()=>t.removeEventListener("click",r)),t}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}zoom(e){let r=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),t=this.content.getBoundingClientRect(),o=t.width/2,n=t.height/2,c=r-this.scale;this.currentPan.x-=o*c,this.currentPan.y-=n*c,this.scale=r,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){this.scale=1;let e=this.content.querySelector("svg");this.currentPan={x:e.getBoundingClientRect().width/2,y:e.getBoundingClientRect().height/2},this.updateTransform()}},C=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],E;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;E||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let r=E.default,t=new WeakMap;for(let n of e)t.set(n,n.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let a=t.get(s);a&&(s.innerHTML=a)}let n=C.reduce((s,a)=>(s[a]=window.getComputedStyle(document.documentElement).getPropertyValue(a),s),{}),c=document.documentElement.getAttribute("saved-theme")==="dark";r.initialize({startOnLoad:!1,securityLevel:"loose",theme:c?"dark":"base",themeVariables:{fontFamily:n["--codeFont"],primaryColor:n["--light"],primaryTextColor:n["--darkgray"],primaryBorderColor:n["--tertiary"],lineColor:n["--darkgray"],secondaryColor:n["--secondary"],tertiaryColor:n["--tertiary"],clusterBkg:n["--light"],edgeLabelBackground:n["--highlight"]}}),await r.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let n=0;n<e.length;n++){let v=function(){let g=l.querySelector("#mermaid-space"),m=l.querySelector(".mermaid-content");if(!m)return;y(m);let w=c.querySelector("svg").cloneNode(!0);m.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new h(g,m)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},c=e[n],s=c.parentElement,a=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(a),L=a.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),f(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="../postscript.js" type="module"></script></html>
