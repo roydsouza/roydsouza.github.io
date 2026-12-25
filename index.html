@@ -48,6 +48,8 @@
       background: linear-gradient(180deg, #fffaf0 0%, #e9dcc0 100%);
       -webkit-background-clip: text; background-clip: text; color: transparent;
     }
+    .byline { margin: 0.85rem auto 0; max-width: 36rem; font-size: clamp(0.8rem, 2.1vw, 0.95rem); font-weight: 600;
+      letter-spacing: 0.08em; color: var(--gold); text-wrap: balance; }
     .rule { width: 4.5rem; height: 3px; margin: 1.4rem auto 1.2rem; border-radius: 2px;
       background: linear-gradient(90deg, transparent, var(--gold), transparent); }
     .lede { font-family: var(--serif); font-style: italic; color: #ddd4c2; font-size: clamp(1.08rem, 2.6vw, 1.32rem);
@@ -165,6 +167,7 @@
   <div class="wrap">
     <header>
       <h1>Roy Peter D'Souza</h1>
+      <p class="byline">Applied cryptographer and recovering cypherpunk. Retired, but his threat model now includes squirrels.</p>
       <div class="rule" aria-hidden="true"></div>
       <p class="lede">Open notebooks on the questions worth a lifetime: where AI is taking us, how biology is being rewritten, the locks that hold the internet together, a problem no one can solve, money remade in code, the game of kings, an ancient path, a heart and a gut to look after, and a garden to come home to.</p>
     </header>
