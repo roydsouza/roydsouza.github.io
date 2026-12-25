@@ -1,130 +1,130 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml"><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/01-Start-Here/How-to-Read-the-Maths</loc>
-    <lastmod>2026-12-18T16:50:19.328Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.779Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/01-Start-Here/Lattices-in-Five-Minutes</loc>
-    <lastmod>2026-12-18T16:50:19.328Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.779Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/01-Start-Here/Welcome</loc>
-    <lastmod>2026-12-18T16:50:19.328Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.780Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Adoption/Adoption-Trends</loc>
-    <lastmod>2026-12-18T16:50:19.328Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.780Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Attacks/Attacks-and-Parameters</loc>
-    <lastmod>2026-12-18T16:50:19.329Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.780Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Attacks/Choosing-Parameters</loc>
-    <lastmod>2026-12-18T16:50:19.329Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.781Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Attacks/Implementation-Attacks</loc>
-    <lastmod>2026-12-18T16:50:19.329Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.781Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Attacks/Lattice-Reduction</loc>
-    <lastmod>2026-12-18T16:50:19.329Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.781Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Attacks/Quantum-Attacks</loc>
-    <lastmod>2026-12-18T16:50:19.329Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.781Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Attacks/Sieving-and-Enumeration</loc>
-    <lastmod>2026-12-18T16:50:19.329Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.782Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Community/Community</loc>
-    <lastmod>2026-12-18T16:50:19.330Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.782Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Community/Conferences</loc>
-    <lastmod>2026-12-18T16:50:19.330Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.782Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Community/Mailing-Lists-and-Forums</loc>
-    <lastmod>2026-12-18T16:50:19.330Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.782Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Community/Standards-Bodies</loc>
-    <lastmod>2026-12-18T16:50:19.330Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.783Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Connections/Bitcoin,-Ethereum-and-Beyond</loc>
-    <lastmod>2026-12-18T16:50:19.330Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.783Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Foundations/Foundations</loc>
-    <lastmod>2026-12-18T16:50:19.330Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.783Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Foundations/Gaussians-and-Noise</loc>
-    <lastmod>2026-12-18T16:50:19.330Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.783Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Foundations/Hard-Problems</loc>
-    <lastmod>2026-12-18T16:50:19.331Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.784Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Foundations/Lattices-101</loc>
-    <lastmod>2026-12-18T16:50:19.331Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.784Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Foundations/Learning-With-Errors</loc>
-    <lastmod>2026-12-18T16:50:19.331Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.784Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Foundations/NTRU</loc>
-    <lastmod>2026-12-18T16:50:19.331Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.785Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Foundations/Rings-and-Modules</loc>
-    <lastmod>2026-12-18T16:50:19.332Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.785Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Foundations/Worst-Case-to-Average-Case</loc>
-    <lastmod>2026-12-18T16:50:19.332Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.785Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Glossary</loc>
-    <lastmod>2026-12-18T16:50:19.332Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.785Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/History/Seminal-Papers</loc>
-    <lastmod>2026-12-18T16:50:19.332Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.785Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/History/Timeline</loc>
-    <lastmod>2026-12-18T16:50:19.332Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.786Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Learning/Exercises</loc>
-    <lastmod>2026-12-18T16:50:19.333Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.786Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Learning/Explorer-Track</loc>
-    <lastmod>2026-12-18T16:50:19.333Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.787Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Learning/Learning-Programs</loc>
-    <lastmod>2026-12-18T16:50:19.333Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.787Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Learning/Practitioner-Track</loc>
-    <lastmod>2026-12-18T16:50:19.334Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.787Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Learning/Reading-List</loc>
-    <lastmod>2026-12-18T16:50:19.334Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.787Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Learning/Researcher-Track</loc>
-    <lastmod>2026-12-18T16:50:19.334Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.787Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/People/People</loc>
-    <lastmod>2026-12-18T16:50:19.334Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.788Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Progress/Watch-List</loc>
-    <lastmod>2026-12-18T16:50:19.334Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.788Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Schemes/Beyond-the-Standards</loc>
-    <lastmod>2026-12-18T16:50:19.334Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.788Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Schemes/FN-DSA-(Falcon)</loc>
-    <lastmod>2026-12-18T16:50:19.335Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.788Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Schemes/FrodoKEM-and-NTRU-Prime</loc>
-    <lastmod>2026-12-18T16:50:19.335Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.789Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Schemes/Fully-Homomorphic-Encryption</loc>
-    <lastmod>2026-12-18T16:50:19.335Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.789Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Schemes/ML-DSA-(Dilithium)</loc>
-    <lastmod>2026-12-18T16:50:19.335Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.789Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Schemes/ML-KEM-(Kyber)</loc>
-    <lastmod>2026-12-18T16:50:19.335Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.789Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Schemes/Schemes</loc>
-    <lastmod>2026-12-18T16:50:19.336Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.790Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/Sources</loc>
-    <lastmod>2026-12-18T16:50:19.336Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.790Z</lastmod>
   </url><url>
     <loc>https://roydsouza.github.io/lattice-cryptography/</loc>
-    <lastmod>2026-12-18T16:50:19.333Z</lastmod>
+    <lastmod>2026-12-25T18:25:58.786Z</lastmod>
   </url></urlset>
